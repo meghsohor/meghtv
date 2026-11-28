@@ -366,54 +366,6 @@
     ]
   },
   {
-    "id": "Film1Action.nl@SD",
-    "name": "Film1 Action",
-    "country": "NL",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://86.87.15.10:8008/play/a01l/index.m3u8"
-    ]
-  },
-  {
-    "id": "Film1Drama.nl@SD",
-    "name": "Film1 Drama",
-    "country": "NL",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://86.87.15.10:8008/play/a01k/index.m3u8"
-    ]
-  },
-  {
-    "id": "Film1Family.nl@SD",
-    "name": "Film1 Family",
-    "country": "NL",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://86.87.15.10:8008/play/a01m/index.m3u8"
-    ]
-  },
-  {
-    "id": "Film1Premiere.nl@SD",
-    "name": "Film1 Premiere",
-    "country": "NL",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://86.87.15.10:8008/play/a01n/index.m3u8"
-    ]
-  },
-  {
     "id": "FomixTV.nl@HD",
     "name": "FomixTV (1080p)",
     "country": "NL",

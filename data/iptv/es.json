@@ -2955,19 +2955,6 @@
     ]
   },
   {
-    "id": "AXNMovies.es@SD",
-    "name": "AXN Movies",
-    "country": "ES",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://sultanios.alwaysdata.net/vavo.php?ID=2493319111",
-      "https://cdn.stmify.com/zapitv/stream/AXN_MOVIES/axn_white.mpd"
-    ]
-  },
-  {
     "id": "Antena3.es@National",
     "name": "Antena 3 (1080p)",
     "country": "ES",
@@ -3411,13 +3398,14 @@
   },
   {
     "id": "EWTNEspana.es@SD",
-    "name": "EWTN Espana",
+    "name": "EWTN Espana (1080p)",
     "country": "ES",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://1211313014.rsc.cdn77.org/1211313014/index.m3u8",
       "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/q6xkg9py/480/chunklist.m3u8"
     ]
   },
@@ -3862,6 +3850,19 @@
     "visible": true,
     "urls": [
       "https://k20.usastreams.com:8081/tenerifeplus/index.m3u8"
+    ]
+  },
+  {
+    "id": "GaliciaTVAmerica.es@SD",
+    "name": "Galicia TV America (480p)",
+    "country": "ES",
+    "categories": [
+      "general",
+      "public"
+    ],
+    "visible": true,
+    "urls": [
+      "http://200.59.191.177:8000/play/a0p7/index.m3u8"
     ]
   }
 ]

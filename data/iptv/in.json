@@ -6103,6 +6103,7 @@
       "https://fta.ektv.in/live/182/master.m3u8",
       "https://mumt06.tangotv.in/qYyB8fXVPTCNEWS/index.m3u8",
       "https://streams.tangotv.in/PTCNEWS/ORIGIN/index.m3u8",
+      "https://ptc.cdn.runn.tv/ptc_newsCDN/master/playlist.m3u8",
       "https://cdn.pishow.tv/ott/live/1502/master.m3u8",
       "http://51.75.127.199:3141/ptcnews/index.m3u8"
     ]
@@ -9037,6 +9038,7 @@
     "visible": true,
     "urls": [
       "https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8",
+      "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8",
       "http://51.75.127.199:3141/b4ubhojpuri/index.m3u8"
     ]
   },
@@ -12572,6 +12574,30 @@
     "visible": true,
     "urls": [
       "http://103.16.24.4:8083/10.m3u8"
+    ]
+  },
+  {
+    "id": "OmShanti.in@SD",
+    "name": "Om Shanti",
+    "country": "IN",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8"
+    ]
+  },
+  {
+    "id": "RepublicBusiness.in@SD",
+    "name": "Republic Business (576p) [Geo-blocked]",
+    "country": "IN",
+    "categories": [
+      "business"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8"
     ]
   }
 ]

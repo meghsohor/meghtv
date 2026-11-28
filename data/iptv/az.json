@@ -30,18 +30,6 @@
     ]
   },
   {
-    "id": "BakuTV.az@SD",
-    "name": "Baku TV",
-    "country": "AZ",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rtmp.baku.tv/hls/bakutv.m3u8"
-    ]
-  },
-  {
     "id": "CBCSport.az@HD",
     "name": "CBC Sport HD [Geo-blocked]",
     "country": "AZ",
@@ -52,31 +40,6 @@
     "urls": [
       "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
       "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ELTV.az@SD",
-    "name": "EL TV [Not 24/7]",
-    "country": "AZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.eltv.az/live/eltv/playlist.m3u8",
-      "http://85.132.53.162:1935/live/eltv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "IctimaiTV.az@SD",
-    "name": "İctimai TV [Geo-blocked]",
-    "country": "AZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.itv.az/itv.m3u8"
     ]
   },
   {
@@ -92,18 +55,6 @@
     ]
   },
   {
-    "id": "KapazTV.az@SD",
-    "name": "Kapaz TV [Geo-blocked]",
-    "country": "AZ",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://85.132.78.122:8050/hls/stream/index.m3u8"
-    ]
-  },
-  {
     "id": "KNMusicTV.az@SD",
     "name": "KN Music TV (1080p)",
     "country": "AZ",
@@ -113,18 +64,6 @@
     "visible": true,
     "urls": [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "VilayetTV.az@SD",
-    "name": "Vilayet TV",
-    "country": "AZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://nl.livekadeh.com/hls2/vilayet.m3u8"
     ]
   },
   {
@@ -139,18 +78,6 @@
       "https://xezer.tvstream.az/hls/stream/index.m3u8",
       "https://xezer.tvstream.az/hls/stream/main_stream.m3u8",
       "https://www.xezerxeber.az/stream/index.m3u8"
-    ]
-  },
-  {
-    "id": "AyazTV.az@HD",
-    "name": "Ayaz TV HD",
-    "country": "AZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8"
     ]
   },
   {
@@ -176,42 +103,6 @@
     "visible": true,
     "urls": [
       "https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8"
-    ]
-  },
-  {
-    "id": "BakuTV.az@HD",
-    "name": "Baku TV HD",
-    "country": "AZ",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rtmp.baku.tv/hls/bakutv_1080p.m3u8"
-    ]
-  },
-  {
-    "id": "RealTV.az@HD",
-    "name": "Real TV",
-    "country": "AZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.118.50.218:80/realtv/video.m3u8"
-    ]
-  },
-  {
-    "id": "ShowPlusTV.az@HD",
-    "name": "Show Plus TV",
-    "country": "AZ",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rtmp.showplus.tv/hls/myshow.m3u8"
     ]
   },
   {

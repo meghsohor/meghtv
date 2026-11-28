@@ -207,7 +207,8 @@
     "visible": true,
     "urls": [
       "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8",
-      "http://181.78.8.199:8000/play/a09k/index.m3u8"
+      "http://181.78.8.199:8000/play/a09k/index.m3u8",
+      "http://200.59.191.177:8000/play/a0lh/index.m3u8"
     ]
   },
   {
@@ -524,7 +525,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdnbarinas.tvzamora.com/showven/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
+      "http://200.59.191.177:8000/play/a0lf/index.m3u8"
     ]
   },
   {
@@ -659,7 +661,8 @@
     "visible": true,
     "urls": [
       "http://38.134.250.110:8000/play/a02i/index.m3u8",
-      "http://181.78.8.199:8000/play/a09j/index.m3u8"
+      "http://181.78.8.199:8000/play/a09j/index.m3u8",
+      "http://200.59.191.177:8000/play/a00k/index.m3u8"
     ]
   },
   {
@@ -831,6 +834,7 @@
     "visible": true,
     "urls": [
       "http://181.78.8.199:8000/play/a0if/index.m3u8",
+      "http://200.59.191.177:8000/play/a0li/index.m3u8",
       "https://venevision-ioriver-cdn.encoders.immergo.tv/3/streamPlaylist.m3u8"
     ]
   },
@@ -1001,6 +1005,28 @@
     "visible": true,
     "urls": [
       "http://200.59.191.177:8000/play/a0la/index.m3u8"
+    ]
+  },
+  {
+    "id": "ConexionTV.ve@HD",
+    "name": "Conexion TV (1080p)",
+    "country": "VE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://stream.conexion.com.ve:3468/hybrid/play.m3u8"
+    ]
+  },
+  {
+    "id": "VenezolanadeTelevision.ve@SD",
+    "name": "Venezolana de Television (480p)",
+    "country": "VE",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://200.59.191.177:8000/play/a0l5/index.m3u8"
     ]
   }
 ]

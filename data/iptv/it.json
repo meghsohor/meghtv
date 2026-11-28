@@ -865,13 +865,14 @@
   },
   {
     "id": "LaNuovaTV.it@SD",
-    "name": "La Nuova TV (720p)",
+    "name": "La Nuova TV (1080p)",
     "country": "IT",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8",
       "https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8"
     ]
   },
@@ -3547,18 +3548,6 @@
     "visible": true,
     "urls": [
       "http://95.141.36.9:8080/stream/180/index.m3u8"
-    ]
-  },
-  {
-    "id": "Boomerang.it@SD",
-    "name": "Boomerang",
-    "country": "IT",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://sultanios.alwaysdata.net/vavo.php?ID=2705627802"
     ]
   },
   {

@@ -218,13 +218,13 @@
   },
   {
     "id": "TVSE.ro@SD",
-    "name": "Exploris (576p) [Not 24/7]",
+    "name": "TV SE (576i)",
     "country": "RO",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://89.38.8.130:39419",
-      "http://91.235.165.117:8001/play/a00p/index.m3u8"
+      "http://91.235.165.117:8001/play/a00p/index.m3u8",
+      "http://89.38.8.130:39419"
     ]
   },
   {
@@ -2096,42 +2096,6 @@
     ]
   },
   {
-    "id": "DigiSport1.ro@HD",
-    "name": "Digi Sport 1 HD",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://sultanios.alwaysdata.net/vavo.php?ID=3174529991"
-    ]
-  },
-  {
-    "id": "DigiSport2.ro@HD",
-    "name": "Digi Sport 2 HD",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://sultanios.alwaysdata.net/vavo.php?ID=867728420"
-    ]
-  },
-  {
-    "id": "DigiSport3.ro@HD",
-    "name": "Digi Sport 3 HD",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://sultanios.alwaysdata.net/vavo.php?ID=4279401658"
-    ]
-  },
-  {
     "id": "DigiSport4.ro@SD",
     "name": "Digi Sport 4 (576i)",
     "country": "RO",
@@ -2142,18 +2106,6 @@
     "urls": [
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
       "http://sultanios.alwaysdata.net/vavo.php?ID=4124538275"
-    ]
-  },
-  {
-    "id": "E.ro@SD",
-    "name": "E!",
-    "country": "RO",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://sultanios.alwaysdata.net/vavo.php?ID=3166915380"
     ]
   },
   {

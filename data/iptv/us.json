@@ -327,8 +327,8 @@
     "visible": true,
     "urls": [
       "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8",
-      "https://d3ehdya3kqqd52.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannelV2/455.m3u8?ads.vf=z_DyaXIqL6G",
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8"
+      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8",
+      "https://d3ehdya3kqqd52.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannelV2/455.m3u8?ads.vf=z_DyaXIqL6G"
     ]
   },
   {
@@ -4510,16 +4510,16 @@
   },
   {
     "id": "HumorMill.us@SD",
-    "name": "Humor Mill (1080p)",
+    "name": "Humor Mill (1080p) [Not 24/7]",
     "country": "US",
     "categories": [
       "comedy"
     ],
     "visible": true,
     "urls": [
-      "https://damkf751d85s1.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HumorMill-DistroTV/152.m3u8?ads.vf=3I7CXmxz7vK",
       "https://damkf751d85s1.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HumorMill-PLEX/152.m3u8",
-      "https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8"
+      "https://du1gyxfing4ke.cloudfront.net/scheduler/scheduleMaster/152.m3u8",
+      "https://damkf751d85s1.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HumorMill-DistroTV/152.m3u8?ads.vf=3I7CXmxz7vK"
     ]
   },
   {
@@ -9551,18 +9551,6 @@
     ]
   },
   {
-    "id": "GunAzTV.us@SD",
-    "name": "GunAz TV",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tv.gunaz.tv/hls/live.m3u8"
-    ]
-  },
-  {
     "id": "HallmarkMoviesMore.us@SD",
     "name": "Hallmark Movies & More (1080p)",
     "country": "US",
@@ -10969,7 +10957,7 @@
   },
   {
     "id": "MTVLive.us@SD",
-    "name": "MTV Live (720p)",
+    "name": "MTV Live (1080p)",
     "country": "US",
     "categories": [
       "music"
@@ -11423,6 +11411,7 @@
     "urls": [
       "http://212.5.144.156:8080/nickjr/index.m3u8",
       "http://tvsen7.aynascope.net/nickjr/index.m3u8",
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMjkiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU1Mzc2NjY0OTZ9",
       "https://tvnow.hostless.app/nick-jr.m3u8"
     ]
   },
@@ -12036,6 +12025,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
       "http://23.237.104.106:8080/USA_REELZ/index.m3u8"
     ]
   },
@@ -23664,7 +23654,7 @@
   },
   {
     "id": "CartoonNetworkLatinAmerica.us@Brazil",
-    "name": "Cartoon Network Latin America Brazil (720p) [Geo-blocked]",
+    "name": "Cartoon Network Latin America Brazil",
     "country": "US",
     "categories": [
       "animation",
@@ -23672,6 +23662,8 @@
     ],
     "visible": true,
     "urls": [
+      "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+      "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8",
       "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8",
       "http://45.162.64.114/CARTOON_NETWORK/index.m3u8"
     ]
@@ -24132,6 +24124,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://181.78.12.119:16123/play/ch19/index.m3u8",
       "https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8"
     ]
@@ -26450,6 +26443,44 @@
     "visible": true,
     "urls": [
       "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "EWTN.us@LatinAmerica",
+    "name": "EWTN Latin America (480p)",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.167.1.138:8000/play/a01m",
+      "http://45.228.234.9:8000/play/a06v/index.m3u8",
+      "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FINTECHTV.us@HD",
+    "name": "FINTECH.TV (1080p)",
+    "country": "US",
+    "categories": [
+      "business"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ftv247iovescdn1.fintech.tv/hls/main.m3u8"
+    ]
+  },
+  {
+    "id": "RealLifeNetwork.us@HD",
+    "name": "Real Life Network (1080p)",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8"
     ]
   }
 ]

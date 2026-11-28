@@ -1248,5 +1248,15 @@
     "urls": [
       "https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8"
     ]
+  },
+  {
+    "id": "PTVHome.pk@SD",
+    "name": "PTV Home",
+    "country": "PK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62"
+    ]
   }
 ]

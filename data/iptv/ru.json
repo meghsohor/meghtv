@@ -108,13 +108,13 @@
     "visible": true,
     "urls": [
       "https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8",
-      "http://s1.merlive.am/telekafe/index.m3u8",
       "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8",
       "http://88.212.15.50/live/test_telecafe_tv/playlist.m3u8",
       "http://s7.merlive.am/telekafe/index.m3u8",
       "http://stream.mcquack.net/314/index.m3u8",
       "https://fs.uplink.kz/telecafe/mono.m3u8?token=onlinetv",
       "http://31.148.48.15/Telekafe/index.m3u8",
+      "http://s1.merlive.am/telekafe/index.m3u8",
       "http://88.212.15.17/live/test_telecafe_tv/playlist.m3u8",
       "http://88.212.15.19/live/test_telecafe_tv/playlist.m3u8",
       "http://str2.iptvhd.ru:8080/Telekafe/index.m3u8"
@@ -216,8 +216,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://s1.merlive.am/black/index.m3u8",
       "http://stream.mcquack.net/263/index.m3u8",
+      "http://s1.merlive.am/black/index.m3u8",
       "http://116.90.120.149:8000/play/a0s4/index.m3u8",
       "http://str2.iptvhd.ru:8080/Sony_Turbo/index.m3u8"
     ]
@@ -1269,9 +1269,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://s1.merlive.am/Kinoujas/index.m3u8",
+      "http://s7.merlive.am/Kinoujas/index.m3u8",
       "http://stream.mcquack.net/278/index.m3u8",
       "https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv",
+      "http://s1.merlive.am/Kinoujas/index.m3u8",
       "http://str2.iptvhd.ru:8080/kinoujas_tv/index.m3u8"
     ]
   },
@@ -1951,6 +1952,7 @@
     "visible": true,
     "urls": [
       "http://flussonic.linkintel.ru/ntv/index.m3u8",
+      "http://s7.merlive.am/ntvhd/index.m3u8",
       "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https",
       "https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8",
       "https://cdn.ntv.ru/ntv0/playlist.m3u8",
@@ -1959,11 +1961,12 @@
   },
   {
     "id": "NTVLaw.ru@SD",
-    "name": "НТВ Право (576p)",
+    "name": "NTV Law (576p)",
     "country": "RU",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://s7.merlive.am/ntvpravo/index.m3u8",
       "https://cdn.ntv.ru/th_pravo/playlist.m3u8",
       "http://hls127.freeott.top:8080/NTV_PRAVO_TV/video.m3u8",
       "http://str2.iptvhd.ru:8080/ntvpravo/index.m3u8"
@@ -1979,6 +1982,7 @@
     "visible": true,
     "urls": [
       "http://5.188.159.128:8070/ntvmir_TV/index.m3u8",
+      "http://s7.merlive.am/NTVMir/index.m3u8",
       "https://streaming.thestream.cyou/live/213.m3u8",
       "https://fs.uplink.kz/ntv_mir/mono.m3u8?token=onlinetv",
       "http://str2.iptvhd.ru:8080/NTV_Mir/index.m3u8"
@@ -1993,6 +1997,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://s7.merlive.am/NTVSerial/index.m3u8",
       "http://stream.mcquack.net/301/index.m3u8",
       "https://cdn.ntv.ru/th_serial/playlist.m3u8",
       "http://str2.iptvhd.ru:8080/ntvserial/index.m3u8"
@@ -2305,6 +2310,7 @@
       "http://31.148.48.15/REN-TV/index.m3u8",
       "http://185.23.80.23:8080/REN/index.m3u8",
       "http://flussonic.linkintel.ru/ren_tv/index.m3u8",
+      "http://s7.merlive.am/RENTV/index.m3u8",
       "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8",
       "http://45.145.32.13:20440/ren_tv/index.m3u8?token=test",
       "https://streaming.televizor-24-tochka.ru/live/14.m3u8"
@@ -2840,6 +2846,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://s7.merlive.am/ruskiroman/index.m3u8",
       "http://stream.mcquack.net/266/index.m3u8",
       "https://vod.tuva.ru/rusroman/index.m3u8",
       "http://31.148.48.15/Russkiy_Roman_HD/index.m3u8",
@@ -3172,9 +3179,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://s1.merlive.am/starsinema/index.m3u8",
       "http://s7.merlive.am/starsinema/index.m3u8",
-      "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8"
+      "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
+      "http://s1.merlive.am/starsinema/index.m3u8"
     ]
   },
   {
@@ -3356,11 +3363,11 @@
     "visible": true,
     "urls": [
       "http://flussonic.linkintel.ru/tiji/index.m3u8",
-      "http://s1.merlive.am/TiJi/index.m3u8",
       "http://s7.merlive.am/TiJi/index.m3u8",
       "http://stream.mcquack.net/111/index.m3u8",
       "https://live-3.otcnet.ru/Tiji/index.m3u8",
       "https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8",
+      "http://s1.merlive.am/TiJi/index.m3u8",
       "http://str2.iptvhd.ru:8080/TiJi/index.m3u8"
     ]
   },
@@ -3374,6 +3381,7 @@
     "visible": true,
     "urls": [
       "http://45.153.24.78/TNT/index.m3u8",
+      "http://s7.merlive.am/tnthd/index.m3u8",
       "http://str2.iptvhd.ru:8080/TNTHD/index.m3u8"
     ]
   },
@@ -3589,6 +3597,7 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
+      "http://s7.merlive.am/vgostyaxuskazki/index.m3u8",
       "http://stream.mcquack.net/93/index.m3u8",
       "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv",
       "http://str2.iptvhd.ru:8080/v_gostyax_u_skaski/index.m3u8"
@@ -3874,8 +3883,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://s1.merlive.am/Jivaiapriroda/index.m3u8",
-      "http://stream.mcquack.net/225/index.m3u8"
+      "http://stream.mcquack.net/225/index.m3u8",
+      "http://s1.merlive.am/Jivaiapriroda/index.m3u8"
     ]
   },
   {
@@ -4836,6 +4845,7 @@
     "urls": [
       "http://176.118.197.101/TNT4/index.m3u8",
       "http://flussonic.linkintel.ru/tnt4/index.m3u8",
+      "http://s7.merlive.am/TNT4/index.m3u8",
       "http://stream.mcquack.net/106/index.m3u8",
       "http://31.148.48.15/TNT4/index.m3u8",
       "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8"
@@ -5184,8 +5194,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://s1.merlive.am/matchplaneta/index.m3u8",
-      "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv"
+      "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv",
+      "http://s1.merlive.am/matchplaneta/index.m3u8"
     ]
   },
   {
@@ -5482,9 +5492,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://s1.merlive.am/TerraHD/index.m3u8",
+      "http://s7.merlive.am/TerraHD/index.m3u8",
       "http://31.148.48.15/Terra/index.m3u8",
       "http://31.148.48.15/Terra_HD/index.m3u8",
+      "http://s1.merlive.am/TerraHD/index.m3u8",
       "http://str2.iptvhd.ru:8080/TERRA_HD/index.m3u8"
     ]
   },

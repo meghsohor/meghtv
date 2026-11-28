@@ -4733,13 +4733,14 @@
   },
   {
     "id": "CuriosityNOW.de@EN",
-    "name": "Curiosity Now (1080p)",
+    "name": "Curiosity NOW EN (1080p)",
     "country": "DE",
     "categories": [
       "documentary"
     ],
     "visible": true,
     "urls": [
+      "https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8",
       "https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8"
     ]
   },
