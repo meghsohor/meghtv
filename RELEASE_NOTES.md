@@ -4,7 +4,6 @@
 - **Remote keys.** With the menu closed, Left/Right bring up the player controls and move between them, Pause and Stop included, and Up/Down open the menu. Back always closes the menu; Left goes back up a level, from a list to its category, then to the tab.
 - **The menu remembers where you were.** It opens on the row you left it on, or on the channel that's playing, and keeps the list where it was.
 - **New look for the lists.** Channels sit on rounded glass rows, and ones that didn't play are faint, so they're easy to spot. On TV only the focused channel shows its star; favourites always do.
-- **Channel name always shown on TV** while a channel is on.
 - **Clearer buttons.** All popup buttons look alike, and the selected one is filled, so it's easy to see which one OK presses.
 - **On first launch the menu stays open** until you pick a channel.
 

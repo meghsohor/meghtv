@@ -47,7 +47,7 @@ internal enum class TrackKind(val title: String, val trackType: Int) {
       when (this) {
         Quality -> MeghIcons.Quality
         Subtitles -> MeghIcons.Captions
-        Audio -> MeghIcons.Headphones
+        Audio -> MeghIcons.AudioTrack
       }
 }
 

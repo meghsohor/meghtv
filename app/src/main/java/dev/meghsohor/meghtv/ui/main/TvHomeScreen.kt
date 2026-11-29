@@ -360,10 +360,10 @@ fun TvHomeScreen(repository: MeghTVRepository, modifier: Modifier = Modifier) {
         onNextChannel = viewModel::onChannelUp,
         modifier = Modifier.fillMaxSize(),
       )
-      // Always on TV. On touch with the panel or controls, and while a channel loads and on the error and stopped
-      // screens, so it says which channel that is; LIVE is greyed until it plays.
+      // With the panel or controls, and while a channel loads and on the error and stopped screens, so it says which
+      // channel that is; LIVE is greyed until it plays. Not kept up while playing: it covered sports scoreboards.
       val notPlaying = playbackFailed || channelLoading || playbackStopped
-      if (!touchMode || panelOpen || playerControlsVisible || notPlaying) {
+      if (panelOpen || playerControlsVisible || notPlaying) {
         NowPlayingBadge(channel = currentChannel, live = !liveState.behind && !notPlaying, modifier = Modifier.align(Alignment.TopStart).padding(16.dp))
       }
     } else {

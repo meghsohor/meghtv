@@ -36,9 +36,8 @@ object MeghIcons {
   val Info = line("Info", "M12,2a10,10 0,1 0,0,20a10,10 0,1 0,0,-20z", "M12,16v-4", "M12,8h0.01")
   val Check = line("Check", "M20,6L9,17l-5,-5")
   val Captions = line("Captions", roundRect(3f, 5f, 18f, 14f, 2f), "M7,15h4", "M15,15h2", "M7,11h2", "M13,11h4")
-  val Headphones =
-    line("Headphones", "M3,14h3a2,2 0,0 1,2,2v3a2,2 0,0 1,-2,2H5a2,2 0,0 1,-2,-2v-7a9,9 0,0 1,18,0v7a2,2 0,0 1,-2,2h-1a2,2 0,0 1,-2,-2v-3a2,2 0,0 1,2,-2h3")
-  // Lucide "settings-2": stands for picture quality.
+  // A sound wave, not a speaker: the phone's mute button already uses the speaker.
+  val AudioTrack = line("AudioTrack", "M2,10v3", "M6,6v11", "M10,3v18", "M14,8v7", "M18,5v13", "M22,10v3")
   val Sources =
     line(
       "Sources",
@@ -48,6 +47,7 @@ object MeghIcons {
       "M5.6,5.6a9,9 0,0 0,0,12.8",
       "M18.4,5.6a9,9 0,0 1,0,12.8",
     )
+  // Lucide "settings-2": stands for picture quality.
   val Quality = line("Quality", "M20,7h-9", "M14,17H5", "M17,14a3,3 0,1 0,0,6a3,3 0,1 0,0,-6z", "M7,4a3,3 0,1 0,0,6a3,3 0,1 0,0,-6z")
   val Delete =
     line(
