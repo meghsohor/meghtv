@@ -1224,5 +1224,15 @@
     "urls": [
       "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel"
     ]
+  },
+  {
+    "id": "VTV3.vn@SD",
+    "name": "VTV3 (576p)",
+    "country": "VN",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8"
+    ]
   }
 ]

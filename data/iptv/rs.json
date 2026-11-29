@@ -392,5 +392,17 @@
     "urls": [
       "https://live.jefimija.eu/hls/stream.m3u8"
     ]
+  },
+  {
+    "id": "BelleAmie.rs@SD",
+    "name": "Belle Amie (1080p)",
+    "country": "RS",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://93.86.254.37:52935/live/web/playlist.m3u8"
+    ]
   }
 ]

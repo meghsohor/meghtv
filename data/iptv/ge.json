@@ -25,18 +25,6 @@
     ]
   },
   {
-    "id": "Adjarasport1.ge@SD",
-    "name": "Adjarasport 1",
-    "country": "GE",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/dvrfl05/gin-adjara/index.m3u8"
-    ]
-  },
-  {
     "id": "ApsuaTV.ge@SD",
     "name": "Apsua TV (1080p)",
     "country": "GE",
@@ -58,18 +46,6 @@
     "visible": false,
     "urls": [
       "https://tv.nucast.tv/lb/ge/bmg/index.m3u8"
-    ]
-  },
-  {
-    "id": "ComedyTV.ge@SD",
-    "name": "Comedy TV",
-    "country": "GE",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "http://31.146.5.178:8087/play/a00b/index.m3u8"
     ]
   },
   {
@@ -110,18 +86,6 @@
     ]
   },
   {
-    "id": "GDSTV.ge@SD",
-    "name": "GDS TV",
-    "country": "GE",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://31.146.5.178:8087/play/a00a/index.m3u8"
-    ]
-  },
-  {
     "id": "ImediTV.ge@SD",
     "name": "Imedi TV (1080p)",
     "country": "GE",
@@ -132,30 +96,6 @@
     "urls": [
       "https://tv.cdn.xsg.ge/imedihd/index.m3u8",
       "http://nue01-edge01.itdc.ge/imedihd/mpegts"
-    ]
-  },
-  {
-    "id": "MtavariArkhi.ge@SD",
-    "name": "Mtavari Arkhi",
-    "country": "GE",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/dvrfl05/gin-mtavariarxi/index.m3u8"
-    ]
-  },
-  {
-    "id": "ObieqtiviTV.ge@SD",
-    "name": "Obieqtivi TV",
-    "country": "GE",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8"
     ]
   },
   {
@@ -203,18 +143,6 @@
     "visible": true,
     "urls": [
       "http://nue01-edge01.itdc.ge/pirvelitv/mpegts"
-    ]
-  },
-  {
-    "id": "TVC.ge@SD",
-    "name": "TVC (1080p)",
-    "country": "GE",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://31.146.5.178:8087/play/a009/index.m3u8"
     ]
   },
   {

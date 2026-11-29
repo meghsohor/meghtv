@@ -439,7 +439,8 @@
     "visible": true,
     "urls": [
       "https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8",
-      "https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8"
+      "https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8",
+      "https://streaming.hostpannel.lat/hls/video_156/index.m3u8"
     ]
   },
   {
@@ -871,7 +872,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8"
+      "https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8",
+      "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8"
     ]
   },
   {

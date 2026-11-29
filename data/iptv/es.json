@@ -460,19 +460,6 @@
     ]
   },
   {
-    "id": "AragonTVInternacional.es@SD",
-    "name": "Aragon TV Internacional (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general",
-      "public"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cartv.streaming.aranova.es/hls/live/aragontv_canal1.m3u8"
-    ]
-  },
-  {
     "id": "AXNCEE.es@Hungary",
     "name": "AXN CEE",
     "country": "ES",
@@ -523,18 +510,6 @@
     ]
   },
   {
-    "id": "BarcaTV.es@SD",
-    "name": "Barca TV",
-    "country": "ES",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/dvrfl06/astv/astv-barca/index.m3u8"
-    ]
-  },
-  {
     "id": "BCNGospelTV.es@HD",
     "name": "BCN Gospel TV HD (720p)",
     "country": "ES",
@@ -556,16 +531,6 @@
     "visible": true,
     "urls": [
       "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "BiosferaTV.es@SD",
-    "name": "Biosfera TV (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tvdatta.com:3021/live/biosferatvlive.m3u8"
     ]
   },
   {
@@ -595,19 +560,6 @@
     ]
   },
   {
-    "id": "Canal1MarMenorTorrePacheco.es@SD",
-    "name": "Canal 1 Mar Menor-Torre Pacheco (1080p)",
-    "country": "ES",
-    "categories": [
-      "general",
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://directo.tuwebtv.es/canal1.m3u8"
-    ]
-  },
-  {
     "id": "Canal3TVBiar.es@SD",
     "name": "Canal 3 Biar (480p) [Not 24/7]",
     "country": "ES",
@@ -617,30 +569,6 @@
     "visible": true,
     "urls": [
       "https://avantstreaming.es/hls/canal3.m3u8"
-    ]
-  },
-  {
-    "id": "Canal4Catalunya.es@SD",
-    "name": "Canal 4 Catalunya (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://limited35.todostreaming.es/live/mitjans-livestream.m3u8"
-    ]
-  },
-  {
-    "id": "Canal4Mallorca.es@SD",
-    "name": "Canal 4 Mallorca (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://limited35.todostreaming.es/live/mitjans-livestream1.m3u8"
     ]
   },
   {
@@ -743,18 +671,6 @@
     ]
   },
   {
-    "id": "CanalCoinTV.es@SD",
-    "name": "Canal Coín (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://canalcoin.garjim.es/hls/directo.m3u8"
-    ]
-  },
-  {
     "id": "CanalDiocesano.es@SD",
     "name": "Canal Diocesano (576p)",
     "country": "ES",
@@ -772,19 +688,6 @@
     "visible": true,
     "urls": [
       "https://secure5.todostreaming.es/live/division-alm.m3u8"
-    ]
-  },
-  {
-    "id": "CanalExtremadura.es@SD",
-    "name": "Canal Extremadura (576p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general",
-      "public"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnlive.codev8.net/canalextremaduralive/smil:channel1DVR.smil/playlist.m3u8?DVR="
     ]
   },
   {
@@ -822,18 +725,6 @@
     "visible": false,
     "urls": [
       "https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8"
-    ]
-  },
-  {
-    "id": "CanalReusTV.es@SD",
-    "name": "Canal Reus TV (720p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/canalreustvlive/smil:live.smil/playlist.m3u8"
     ]
   },
   {
@@ -1120,18 +1011,6 @@
     ]
   },
   {
-    "id": "CugatTV.es@SD",
-    "name": "Cugat TV (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/cugatcatlive/smil:rtmp01.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "DiezTVLasVillas.es@SD",
     "name": "Diez TV Las Villas (1080p)",
     "country": "ES",
@@ -1177,18 +1056,6 @@
     "visible": true,
     "urls": [
       "https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8"
-    ]
-  },
-  {
-    "id": "El9TV.es@SD",
-    "name": "El 9 TV (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/9tvlive/smil:live.smil/playlist.m3u8?DVR="
     ]
   },
   {
@@ -1393,18 +1260,6 @@
     ]
   },
   {
-    "id": "Fibwi.es@SD",
-    "name": "Fibwi (1080p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://hostcdn3.fibwi.com/fibwi_diario/index.fmp4.m3u8"
-    ]
-  },
-  {
     "id": "FuerteventuraTV.es@SD",
     "name": "Fuerteventura TV (1080p)",
     "country": "ES",
@@ -1473,18 +1328,6 @@
     "visible": true,
     "urls": [
       "https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6433/master.m3u8"
-    ]
-  },
-  {
-    "id": "HuelvaTV.es@SD",
-    "name": "Huelva TV (720p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5d8d85cf2c308.streamlock.net:1936/huelvatv/htvdirecto/playlist.m3u8"
     ]
   },
   {
@@ -1649,18 +1492,6 @@
     ]
   },
   {
-    "id": "LaUrbanTV.es@SD",
-    "name": "La Urban TV (1080p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://urbanrevolution.es:8443/live/TV/playlist.m3u8"
-    ]
-  },
-  {
     "id": "LancelotTV.es@SD",
     "name": "Lancelot TV (404p)",
     "country": "ES",
@@ -1697,18 +1528,6 @@
     ]
   },
   {
-    "id": "LogosTVEstudio.es@SD",
-    "name": "Logos TV Estudio (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streamer1.streamhost.org/salive/logosdirectaH/playlist.m3u8"
-    ]
-  },
-  {
     "id": "LogosTVKids.es@SD",
     "name": "Logos TV Kids (720p) [Not 24/7]",
     "country": "ES",
@@ -1719,18 +1538,6 @@
     "visible": true,
     "urls": [
       "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "LogosTVSalud.es@SD",
-    "name": "Logos TV Salud (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streamer1.streamhost.org/salive/logossaludH/playlist.m3u8"
     ]
   },
   {
@@ -1891,18 +1698,6 @@
     ]
   },
   {
-    "id": "OlotTV.es@SD",
-    "name": "Olot TV (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/playlist.m3u8?DVR="
-    ]
-  },
-  {
     "id": "Onda15TV.es@SD",
     "name": "Onda 15 TV (224p)",
     "country": "ES",
@@ -2011,18 +1806,6 @@
     ]
   },
   {
-    "id": "PirineusTV.es@SD",
-    "name": "Pirineus TV (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://s153.ipcamlive.com/streams/99pic5fsknh2gnvhx/stream.m3u8"
-    ]
-  },
-  {
     "id": "PlatziTV.es@SD",
     "name": "Platzi TV (1080p)",
     "country": "ES",
@@ -2044,16 +1827,6 @@
     "visible": true,
     "urls": [
       "https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8"
-    ]
-  },
-  {
-    "id": "PopularTVMelilla.es@SD",
-    "name": "Popular TV Melilla (1080p) [Not 24/7]",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://5940924978228.streamlock.net:1935/8009/8009/playlist.m3u8"
     ]
   },
   {
@@ -2220,16 +1993,6 @@
     "visible": true,
     "urls": [
       "https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8"
-    ]
-  },
-  {
-    "id": "RTVElVendrell.es@SD",
-    "name": "RTV El Vendrell (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/tvvendrelllive/smil:live.smil/playlist.m3u8"
     ]
   },
   {
@@ -2439,16 +2202,6 @@
     ]
   },
   {
-    "id": "Telemotril.es@SD",
-    "name": "Telemotril (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://5940924978228.streamlock.net/8431/8431/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Teleonuba.es@SD",
     "name": "Teleonuba (1080p)",
     "country": "ES",
@@ -2567,16 +2320,6 @@
     ]
   },
   {
-    "id": "TVBergueda.es@SD",
-    "name": "TV Berguedà (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/berguedatvlive/smil:migracion.smil/playlist.m3u8?DVR="
-    ]
-  },
-  {
     "id": "TVCostaBrava.es@SD",
     "name": "TV Costa Brava (1080p)",
     "country": "ES",
@@ -2607,18 +2350,6 @@
     ]
   },
   {
-    "id": "TVRipolles.es@SD",
-    "name": "TV Ripollès (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/tvripolleslive/smil:live.smil/playlist.m3u8?DVR="
-    ]
-  },
-  {
     "id": "TVSabadellValles.es@SD",
     "name": "TV Sabadell-Vallès (1080p)",
     "country": "ES",
@@ -2640,16 +2371,6 @@
     "visible": true,
     "urls": [
       "https://emision.arpamedia.es:4343/hls/tvsanvicenteweb.m3u8"
-    ]
-  },
-  {
-    "id": "TVCentroAndalucia.es@SD",
-    "name": "TVCentro Andalucía (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://5fa5de1a545ae.streamlock.net/8052/8052/playlist.m3u8"
     ]
   },
   {
@@ -2835,16 +2556,6 @@
     ]
   },
   {
-    "id": "VallesVisio.es@SD",
-    "name": "Vallès Visió (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/vallesvisiotvlive/smil:live.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "VentdelnordTV.es@SD",
     "name": "Ventdelnord TV (404p)",
     "country": "ES",
@@ -2862,16 +2573,6 @@
     "visible": true,
     "urls": [
       "https://streaming.proceso.info:8888/vision6-web/stream.m3u8"
-    ]
-  },
-  {
-    "id": "Vivamovil.es@SD",
-    "name": "Vivamóvil (720p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://5d8d85cf2c308.streamlock.net:1936/AlcalaTV/endirecto/playlist.m3u8"
     ]
   },
   {
@@ -2933,16 +2634,6 @@
     ]
   },
   {
-    "id": "Tac12.es@SD",
-    "name": "Tac12",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://ingest1-video.streaming-pro.com/tac12_ABR/stream/tacdotze/srtweb_1080/chunks.m3u8"
-    ]
-  },
-  {
     "id": "SundanceTV.es@SD",
     "name": "Sundance TV",
     "country": "ES",
@@ -2952,20 +2643,6 @@
     "visible": true,
     "urls": [
       "https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd"
-    ]
-  },
-  {
-    "id": "Antena3.es@National",
-    "name": "Antena 3 (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ignac16.github.io/voxel-tv-streams/a3.mpd",
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3.mpd",
-      "https://cdn.stmify.com/zapitv/stream/ANTENA_3/test.mpd"
     ]
   },
   {
@@ -3531,18 +3208,6 @@
     ]
   },
   {
-    "id": "LaSexta.es@SD",
-    "name": "La Sexta (1080p)",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la6.mpd"
-    ]
-  },
-  {
     "id": "Nova.es@SD",
     "name": "Nova (1080p)",
     "country": "ES",
@@ -3567,30 +3232,6 @@
     ]
   },
   {
-    "id": "Neox.es@SD",
-    "name": "Neox (1080p)",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/neox.mpd"
-    ]
-  },
-  {
-    "id": "LaSexta.es@HD",
-    "name": "La Sexta HD (1080p)",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ignac16.github.io/voxel-tv-streams/la6.mpd"
-    ]
-  },
-  {
     "id": "Nova.es@HD",
     "name": "Nova HD (1080p)",
     "country": "ES",
@@ -3600,18 +3241,6 @@
     "visible": true,
     "urls": [
       "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
-    ]
-  },
-  {
-    "id": "Neox.es@HD",
-    "name": "Neox HD (1080p)",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ignac16.github.io/voxel-tv-streams/neox.mpd"
     ]
   },
   {
@@ -3639,18 +3268,6 @@
     ]
   },
   {
-    "id": "Kidz.es@SD",
-    "name": "Kidz (1080p) [Geo-blocked]",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://c82fe9a663ed758d6c517fb44c28ba73.4gfbw5.channel-assembly.mediatailor.eu-west-1.amazonaws.com/v1/channel/648c271d2bfab0e4177a0d61/648c271d2bfab0e4177a0d61/3.m3u8"
-    ]
-  },
-  {
     "id": "AXN.es@SD",
     "name": "AXN (1080p)",
     "country": "ES",
@@ -3673,7 +3290,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8"
+      "https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8",
+      "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
     ]
   },
   {
@@ -3685,7 +3303,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8"
+      "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8",
+      "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
     ]
   },
   {
@@ -3863,6 +3482,64 @@
     "visible": true,
     "urls": [
       "http://200.59.191.177:8000/play/a0p7/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANoveTV.es@SD",
+    "name": "A Nove TV",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cloud.streamingconnect.tv/hls/anove/anove.m3u8"
+    ]
+  },
+  {
+    "id": "BurrianaTeVe.es@SD",
+    "name": "BurrianaTeVe (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8"
+    ]
+  },
+  {
+    "id": "TEF.es@SD",
+    "name": "TEF",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://tef.servertv.online:3268/live/teflive.m3u8"
+    ]
+  },
+  {
+    "id": "VinxTV.es@SD",
+    "name": "Vinx TV (1080p)",
+    "country": "ES",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8"
+    ]
+  },
+  {
+    "id": "Squirrel2.es@SD",
+    "name": "Squirrel 2 (576p)",
+    "country": "ES",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
     ]
   }
 ]

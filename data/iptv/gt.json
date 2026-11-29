@@ -800,15 +800,15 @@
   },
   {
     "id": "Canal13Chiquimula.gt@HD",
-    "name": "Canal 13 Chiquimula (1080p)",
+    "name": "Canal 13 Chiquimula (720p)",
     "country": "GT",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://www.tl.com.gt/live.php?file=0.m3u8",
-      "https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8"
+      "https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8",
+      "https://www.tl.com.gt/live.php?file=0.m3u8"
     ]
   }
 ]

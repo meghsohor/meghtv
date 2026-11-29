@@ -1682,18 +1682,6 @@
     ]
   },
   {
-    "id": "PulaTV.do@SD",
-    "name": "Pula TV (1080p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fox.hostlagarto.com:8081/pulatv/index.m3u8"
-    ]
-  },
-  {
     "id": "PuntaCanaTV.do@SD",
     "name": "Punta Cana TV (720p) [Not 24/7]",
     "country": "DO",
@@ -1775,18 +1763,6 @@
     "visible": true,
     "urls": [
       "https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "RedSocialCodiTV.do@SD",
-    "name": "Red Social Codi TV (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mp.panelchs.com:1936/8040/8040/playlist.m3u8"
     ]
   },
   {
@@ -1966,18 +1942,6 @@
     "visible": true,
     "urls": [
       "https://ss2.tvrdomi.com:1936/supertv55/supertv55/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Supremateve.do@HD",
-    "name": "Supremateve (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ss2.tvrdomi.com:1936/supremateve/supremateve/playlist.m3u8"
     ]
   },
   {
@@ -2484,18 +2448,6 @@
     ]
   },
   {
-    "id": "TVDaja.do@SD",
-    "name": "TV Daja (1080p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://edge.essastream.com/dajatv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVExitos.do@SD",
     "name": "TV Éxitos (720p)",
     "country": "DO",
@@ -2787,18 +2739,6 @@
     ]
   },
   {
-    "id": "TeleviaductoCanal3.do@SD",
-    "name": "Televiaducto Canal 3 (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.castr.com/5da89a909db964293ad13301/live_fcf05c9091cd11f1af7f414b985a2475/index.fmp4.m3u8"
-    ]
-  },
-  {
     "id": "TeleviaductoCanal14.do@SD",
     "name": "Televiaducto Canal 14 (720p) [Not 24/7]",
     "country": "DO",
@@ -2809,30 +2749,6 @@
     "urls": [
       "https://stream.castr.com/5ec16b5935bd933ad25fdd37/live_a193cbb0a9f711f199075bad3dcd9dda/index.fmp4.m3u8",
       "https://stream.castr.com/5ec16b5935bd933ad25fdd37/live_62c23ce08a8b11f1a955e58b585fd65f/index.fmp4.m3u8"
-    ]
-  },
-  {
-    "id": "MocaVisionCanal48.do@SD",
-    "name": "Moca Vision Canal 48 (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.castr.com/5da89a909db964293ad13301/live_aa3888e0926511f1af7f414b985a2475/index.fmp4.m3u8"
-    ]
-  },
-  {
-    "id": "TNECanal58.do@SD",
-    "name": "TNE Canal 58 (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.castr.com/5da89a909db964293ad13301/live_85f2053091cd11f1a5e59d9ec0f6bd3a/index.fmp4.m3u8"
     ]
   },
   {

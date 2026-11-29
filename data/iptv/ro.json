@@ -1969,7 +1969,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0"
+      "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
+      "http://89.45.22.101:8011/play/a001/index.m3u8"
     ]
   },
   {
@@ -2721,6 +2722,18 @@
     "visible": true,
     "urls": [
       "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vnature/usergenrnd2g9eqk.m3u8"
+    ]
+  },
+  {
+    "id": "Exploris.ro@SD",
+    "name": "Exploris (576i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://89.38.8.130:39419"
     ]
   }
 ]

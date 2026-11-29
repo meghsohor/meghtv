@@ -2997,6 +2997,7 @@
     "visible": true,
     "urls": [
       "https://cdn78-at.azotosolutions.com/cdnedge39/Canale4/master.m3u8",
+      "https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8",
       "https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8",
       "https://streams2.sofast.tv/vglive-sk-469239/index.m3u8"
     ]
@@ -3011,6 +3012,7 @@
     "visible": true,
     "urls": [
       "https://cdn78-at.azotosolutions.com/cdnedge39/Canale2/master.m3u8",
+      "https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8",
       "https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8",
       "https://streams2.sofast.tv/vglive-sk-231198/index.m3u8"
     ]
