@@ -60,8 +60,11 @@ import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.common.Tracks
 import androidx.media3.common.VideoSize
+import androidx.media3.datasource.DefaultDataSource
+import androidx.media3.datasource.DefaultHttpDataSource
 import androidx.media3.exoplayer.DefaultRenderersFactory
 import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.media3.ui.PlayerView
 import androidx.media3.ui.R as Media3R
 import dev.meghsohor.meghtv.theme.MeghBackground
@@ -82,7 +85,7 @@ private const val VolumeKey = "volume"
 /** Behind live by less than this after a pause isn't worth a Go live button. */
 private const val GoLiveMinBehindMs = 3_000L
 
-enum class PlayerCommand { TogglePlayPause, Play, Pause, Stop, ShowControls, HideControls, GoLive, FocusTrackControls }
+enum class PlayerCommand { TogglePlayPause, Play, Pause, Stop, ShowControls, ShowControlsOnLoad, HideControls, GoLive, FocusTrackControls }
 
 /** [available]: at least one of Source, Quality, Subtitles or Audio has a choice, so the remote can reach it. [focused]: one has D-pad focus. */
 /** [pickerOpen]: a Source, Quality, Subtitles or Audio picker is up. */
@@ -130,7 +133,10 @@ fun VideoPlayer(
   val context = LocalContext.current
   val player = remember {
     // Low-end TV chips can fail to open their preferred hardware decoder for a stream's profile.
+    // Many sources redirect between http and https, which Media3 refuses by default.
+    val http = DefaultHttpDataSource.Factory().setAllowCrossProtocolRedirects(true)
     ExoPlayer.Builder(context, DefaultRenderersFactory(context).setEnableDecoderFallback(true))
+      .setMediaSourceFactory(DefaultMediaSourceFactory(DefaultDataSource.Factory(context, http)))
       .setAudioAttributes(AudioAttributes.Builder().setUsage(C.USAGE_MEDIA).setContentType(C.AUDIO_CONTENT_TYPE_MOVIE).build(), true)
       .setHandleAudioBecomingNoisy(true)
       .build()
@@ -163,6 +169,7 @@ fun VideoPlayer(
   var sourceLoading by remember { mutableStateOf(false) }
   // Sources that failed on this channel, marked in the Source picker; one is unmarked when it plays, all on Retry or a switch.
   var failedSources by remember { mutableStateOf(emptySet<String>()) }
+  var playControlsFocused by remember { mutableStateOf(false) }
   var trackControlsFocused by remember { mutableStateOf(false) }
   val trackControlsFocus = remember { FocusRequester() }
   var playerView by remember { mutableStateOf<PlayerView?>(null) }
@@ -372,7 +379,7 @@ fun VideoPlayer(
   }
 
   val behind = isLive && playbackError == null && !stopped && (!playing || behindLiveMs >= GoLiveMinBehindMs)
-  // On TV only once playing again: while paused the controls stay up, and Right must still open the panel.
+  // On TV only once playing again: while paused the controls stay up, and Right must still reach their buttons.
   val goLiveOffered = behind && (touchControls || playing)
   val currentOnLiveStateChange by rememberUpdatedState(onLiveStateChange)
   LaunchedEffect(behind, goLiveOffered) { currentOnLiveStateChange(LiveState(behind, goLiveOffered)) }
@@ -432,11 +439,10 @@ fun VideoPlayer(
   val sourceBadge = if (sources.size > 1 && sourceNumber > 0) "$sourceNumber/${sources.size}" else null
   val currentOnTrackControlsChange by rememberUpdatedState(onTrackControlsChange)
   val trackControlsShown = controlsVisible && playbackError == null && !stopped
-  // On TV Stop is in that row, so it can always be reached; on touch it sits by play/pause.
-  val trackControlsReachable = trackControlsShown && (enabledKinds.isNotEmpty() || sourceBadge != null || !touchControls)
   val pickerOpen = openMenu != null || sourcesOpen
-  LaunchedEffect(trackControlsReachable, trackControlsFocused, pickerOpen) {
-    currentOnTrackControlsChange(TrackControlsState(trackControlsReachable, trackControlsReachable && trackControlsFocused, pickerOpen))
+  val controlsFocused = trackControlsShown && (playControlsFocused || trackControlsFocused)
+  LaunchedEffect(trackControlsShown, controlsFocused, pickerOpen) {
+    currentOnTrackControlsChange(TrackControlsState(trackControlsShown, controlsFocused, pickerOpen))
   }
   DisposableEffect(Unit) { onDispose { currentOnTrackControlsChange(TrackControlsState()) } }
   // An open picker holds the controls up, so the button it came from is still there to return to. So does a loading
@@ -467,11 +473,17 @@ fun VideoPlayer(
     joinedLiveEdge()
   }
 
+  // A channel step (the remote's Channel Up/Down, or the phone arrows from the error screen) shows the controls with the
+  // next channel, so its name shows while it loads and until they hide. Holds the channel stepped from, so a step that
+  // went nowhere doesn't bring them up on that channel's next source.
+  val showControlsAfter = remember { arrayOfNulls<String>(1) }
+  val currentChannelId by rememberUpdatedState(channelId)
   LaunchedEffect(player, playerCommands) {
     playerCommands.collect { command ->
       when (command) {
         PlayerCommand.HideControls -> playerView?.hideController()
         PlayerCommand.ShowControls -> if (currentControlsAllowed && playbackError == null && !stopped) playerView?.showController()
+        PlayerCommand.ShowControlsOnLoad -> showControlsAfter[0] = currentChannelId
         PlayerCommand.Play -> setPlaying(true)
         PlayerCommand.Pause -> setPlaying(false)
         PlayerCommand.Stop -> stopPlayback()
@@ -488,8 +500,6 @@ fun VideoPlayer(
 
   // The channel attempt and playbackError belong to; a switch resets them here, so it loads once, at the first mirror.
   val loadedFor = remember { arrayOfNulls<Pair<String, List<String>>>(1) }
-  // A step from the error screen: its arrows go with the error, so the controls bring them back while the next one loads.
-  val showControlsOnLoad = remember { booleanArrayOf(false) }
   LaunchedEffect(channelId, playOrder, attempt, retryTick) {
     val key = channelId to playOrder
     if (loadedFor[0] != key) {
@@ -558,8 +568,9 @@ fun VideoPlayer(
         return@LaunchedEffect
       }
       player.playWhenReady = true
-      if (showControlsOnLoad[0]) {
-        showControlsOnLoad[0] = false
+      val steppedFrom = showControlsAfter[0]
+      if (steppedFrom != null && steppedFrom != channelId) {
+        showControlsAfter[0] = null
         if (controlsAllowed) playerView?.showController()
       }
     }
@@ -624,6 +635,7 @@ fun VideoPlayer(
         onTogglePlay = { setPlaying(!player.playWhenReady) },
         onStop = ::stopPlayback,
         onGoLive = if (goLiveOffered) ::goLive else null,
+        goLiveArrow = !controlsFocused,
         touchControls = touchControls,
         muted = muted || volume == 0f,
         volume = volume,
@@ -640,6 +652,8 @@ fun VideoPlayer(
           if (it > 0f) muted = false
         },
         onTouch = ::keepControlsAlive,
+        focusRequester = trackControlsFocus,
+        onFocusChange = { playControlsFocused = it },
         // Excluded from the edge back-swipe zone, which swallowed taps on play/pause.
         modifier = Modifier.align(Alignment.BottomStart).height(60.dp).systemGestureExclusion().padding(start = controlsEdgeInset),
       )
@@ -650,10 +664,8 @@ fun VideoPlayer(
         sourceBadge = sourceBadge,
         enabledKinds = enabledKinds,
         qualityBadge = qualityBadge(videoHeight),
-        focusRequester = trackControlsFocus,
         onOpenSources = { sourcesOpen = true },
         onOpen = { openMenu = it },
-        onStop = if (touchControls) null else ::stopPlayback,
         onFocusChange = { trackControlsFocused = it },
         onActivity = ::keepControlsAlive,
         modifier = Modifier.align(Alignment.BottomEnd).height(60.dp).systemGestureExclusion().padding(end = controlsEdgeInset),
@@ -679,7 +691,7 @@ fun VideoPlayer(
       }
     }
 
-    // Also from the error screen; a pick there clears it and plays the pick.
+    // From the controls' Source button.
     if (sourcesOpen) {
       TrackPickerDialog(
         "Source",
@@ -730,7 +742,6 @@ fun VideoPlayer(
           pendingUrl[0] = null
           retryTick++ // re-runs the load effect even at the first mirror
         },
-        onSources = if (sources.size > 1) ({ sourcesOpen = true }) else null,
         endPadding = overlayEndPadding,
         focusRetry = controlsAllowed,
         modifier = Modifier.fillMaxSize(),
@@ -753,11 +764,11 @@ fun VideoPlayer(
         previous = previousChannelName,
         next = nextChannelName,
         onPrevious = {
-          if (overlayUp) showControlsOnLoad[0] = true
+          if (overlayUp) showControlsAfter[0] = channelId
           onPreviousChannel()
         },
         onNext = {
-          if (overlayUp) showControlsOnLoad[0] = true
+          if (overlayUp) showControlsAfter[0] = channelId
           onNextChannel()
         },
         onTouch = ::keepControlsAlive,
