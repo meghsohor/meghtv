@@ -85,7 +85,7 @@ private const val VolumeKey = "volume"
 /** Behind live by less than this after a pause isn't worth a Go live button. */
 private const val GoLiveMinBehindMs = 3_000L
 
-enum class PlayerCommand { TogglePlayPause, Play, Pause, Stop, ShowControls, HideControls, GoLive, FocusTrackControls }
+enum class PlayerCommand { TogglePlayPause, Play, Pause, Stop, ShowControls, ShowControlsOnLoad, HideControls, GoLive, FocusTrackControls }
 
 /** [available]: at least one of Source, Quality, Subtitles or Audio has a choice, so the remote can reach it. [focused]: one has D-pad focus. */
 /** [pickerOpen]: a Source, Quality, Subtitles or Audio picker is up. */
@@ -473,11 +473,17 @@ fun VideoPlayer(
     joinedLiveEdge()
   }
 
+  // A channel step (the remote's Channel Up/Down, or the phone arrows from the error screen) shows the controls with the
+  // next channel, so its name shows while it loads and until they hide. Holds the channel stepped from, so a step that
+  // went nowhere doesn't bring them up on that channel's next source.
+  val showControlsAfter = remember { arrayOfNulls<String>(1) }
+  val currentChannelId by rememberUpdatedState(channelId)
   LaunchedEffect(player, playerCommands) {
     playerCommands.collect { command ->
       when (command) {
         PlayerCommand.HideControls -> playerView?.hideController()
         PlayerCommand.ShowControls -> if (currentControlsAllowed && playbackError == null && !stopped) playerView?.showController()
+        PlayerCommand.ShowControlsOnLoad -> showControlsAfter[0] = currentChannelId
         PlayerCommand.Play -> setPlaying(true)
         PlayerCommand.Pause -> setPlaying(false)
         PlayerCommand.Stop -> stopPlayback()
@@ -494,8 +500,6 @@ fun VideoPlayer(
 
   // The channel attempt and playbackError belong to; a switch resets them here, so it loads once, at the first mirror.
   val loadedFor = remember { arrayOfNulls<Pair<String, List<String>>>(1) }
-  // A step from the error screen: its arrows go with the error, so the controls bring them back while the next one loads.
-  val showControlsOnLoad = remember { booleanArrayOf(false) }
   LaunchedEffect(channelId, playOrder, attempt, retryTick) {
     val key = channelId to playOrder
     if (loadedFor[0] != key) {
@@ -564,8 +568,9 @@ fun VideoPlayer(
         return@LaunchedEffect
       }
       player.playWhenReady = true
-      if (showControlsOnLoad[0]) {
-        showControlsOnLoad[0] = false
+      val steppedFrom = showControlsAfter[0]
+      if (steppedFrom != null && steppedFrom != channelId) {
+        showControlsAfter[0] = null
         if (controlsAllowed) playerView?.showController()
       }
     }
@@ -759,11 +764,11 @@ fun VideoPlayer(
         previous = previousChannelName,
         next = nextChannelName,
         onPrevious = {
-          if (overlayUp) showControlsOnLoad[0] = true
+          if (overlayUp) showControlsAfter[0] = channelId
           onPreviousChannel()
         },
         onNext = {
-          if (overlayUp) showControlsOnLoad[0] = true
+          if (overlayUp) showControlsAfter[0] = channelId
           onNextChannel()
         },
         onTouch = ::keepControlsAlive,

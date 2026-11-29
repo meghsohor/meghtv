@@ -91,7 +91,6 @@ private const val SplashMs = 3_000L
 private const val SplashFadeMs = 400
 private const val PanelAutoHideDelayMs = 7000L
 private const val SameBackPressWindowMs = 200L
-private const val ChannelNameShowMs = 5_000L
 private val PanelNavigationKeys =
   setOf(Key.DirectionUp, Key.DirectionDown, Key.DirectionLeft, Key.DirectionRight, Key.DirectionCenter, Key.Enter, Key.NumPadEnter)
 
@@ -284,10 +283,12 @@ fun TvHomeScreen(repository: MeghTVRepository, modifier: Modifier = Modifier) {
         }
         when (event.key) {
           Key.ChannelUp -> {
+            playerCommands.tryEmit(PlayerCommand.ShowControlsOnLoad)
             viewModel.onChannelUp()
             true
           }
           Key.ChannelDown -> {
+            playerCommands.tryEmit(PlayerCommand.ShowControlsOnLoad)
             viewModel.onChannelDown()
             true
           }
@@ -362,18 +363,9 @@ fun TvHomeScreen(repository: MeghTVRepository, modifier: Modifier = Modifier) {
         modifier = Modifier.fillMaxSize(),
       )
       // With the panel or controls, and while a channel loads and on the error and stopped screens, so it says which
-      // channel that is; LIVE is greyed until it plays. On TV also for a few seconds after a switch starts playing, since
-      // the remote's Channel Up/Down doesn't bring up the controls.
-      var justSwitched by remember { mutableStateOf(false) }
-      LaunchedEffect(currentChannel.id) { justSwitched = true }
-      LaunchedEffect(justSwitched, channelLoading) {
-        if (justSwitched && !channelLoading) {
-          delay(ChannelNameShowMs)
-          justSwitched = false
-        }
-      }
+      // channel that is; LIVE is greyed until it plays.
       val notPlaying = playbackFailed || channelLoading || playbackStopped
-      if (panelOpen || playerControlsVisible || notPlaying || (justSwitched && !touchMode)) {
+      if (panelOpen || playerControlsVisible || notPlaying) {
         NowPlayingBadge(channel = currentChannel, live = !liveState.behind && !notPlaying, modifier = Modifier.align(Alignment.TopStart).padding(16.dp))
       }
     } else {
