@@ -7,7 +7,7 @@ This branch holds the channel list that MeghTV downloads. It shares no history w
 - `data/gone.json`: channels missing from iptv-org, with the day each went missing. The sync keeps it.
 - `data/custom/channels.json`, `data/custom/categories.json`: channels and categories added by hand.
 
-Every push to this branch publishes the list to GitHub Pages:
+Every push to this branch publishes the list to GitHub Pages, through `publish-site.yml` on `main`, which also publishes the landing page:
 - `https://meghsohor.github.io/meghtv/manifest.json`: `updatedAt`, plus the checksum and size of the list. The app checks this.
 - `https://meghsohor.github.io/meghtv/channels.json`: the list itself. Hidden entries and empty menus are left out, and the custom list is applied on top.
 

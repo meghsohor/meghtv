@@ -1,5 +1,7 @@
 name: Publish channels
 
+# Publishing is done by publish-site.yml on main, the only workflow that deploys Pages: every deploy also carries
+# the landing page, so a deploy from here alone would remove it.
 on:
   push:
     branches: [channels]
@@ -10,37 +12,13 @@ on:
         type: boolean
         default: false
 
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: publish-channels
-  cancel-in-progress: false
-
 jobs:
   publish:
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Build the list
-        id: build
-        env:
-          FORCE: ${{ inputs.force && '--force' || '' }}
-        run: python3 scripts/build_channels.py --out site --live https://meghsohor.github.io/meghtv $FORCE
-
-      - name: Upload
-        if: steps.build.outputs.changed == 'true'
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-
-      - name: Deploy
-        id: deploy
-        if: steps.build.outputs.changed == 'true'
-        uses: actions/deploy-pages@v5
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: meghsohor/meghtv/.github/workflows/publish-site.yml@main
+    with:
+      force: ${{ inputs.force == true }}
+      list_required: true
