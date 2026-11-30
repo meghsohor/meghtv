@@ -2423,5 +2423,19 @@
     "urls": [
       "https://tv.alterna.ar/live.m3u8"
     ]
+  },
+  {
+    "id": "Primired.ar@HD",
+    "name": "Primired (1080p) [Not 24/7]",
+    "country": "AR",
+    "categories": [
+      "entertainment",
+      "series",
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+    ]
   }
 ]

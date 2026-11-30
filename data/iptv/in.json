@@ -7416,36 +7416,6 @@
     ]
   },
   {
-    "id": "Sonic.in@SD",
-    "name": "Sonic (576p)",
-    "country": "IN",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.185.24.134:3001/SONIC/index.m3u8",
-      "http://116.90.120.149:8000/play/a12e/index.m3u8",
-      "http://103.151.60.162:2122/play/a02v/index.m3u8?hls"
-    ]
-  },
-  {
-    "id": "NickJr.in@SD",
-    "name": "Nick Jr. (576p)",
-    "country": "IN",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.135.253.32:8080/NICK-Jr/index.m3u8",
-      "http://103.185.24.134:3001/NICK-JR/index.m3u8",
-      "http://116.90.120.149:8000/play/a12d/index.m3u8",
-      "http://202.70.146.135:8000/play/a02n/index.m3u8",
-      "http://103.151.60.162:2122/play/a00s/index.m3u8?hls"
-    ]
-  },
-  {
     "id": "ColorsBangla.in@HD",
     "name": "Colors Bangla HD (1080p)",
     "country": "IN",
@@ -8710,19 +8680,6 @@
     ]
   },
   {
-    "id": "JayaPlus.in@SD",
-    "name": "Jaya Plus (576p)",
-    "country": "IN",
-    "categories": [
-      "culture",
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumbai-edge.smartplaytv.in/JayaPLus/index.m3u8"
-    ]
-  },
-  {
     "id": "Captain.in@SD",
     "name": "Captain (576p)",
     "country": "IN",
@@ -9718,20 +9675,6 @@
     ]
   },
   {
-    "id": "DiscoveryChannel.in@HD",
-    "name": "Discovery Channel HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.135.253.32:8080/DISCOVERY/index.m3u8",
-      "http://116.90.120.149:8000/play/a11a/index.m3u8",
-      "https://drk6xq0vhn.gpcdn.net/live/discovery_hd_abr/index.m3u8"
-    ]
-  },
-  {
     "id": "PrarthanaLife.in@SD",
     "name": "Prarthana Life (720p)",
     "country": "IN",
@@ -9764,21 +9707,6 @@
     "visible": true,
     "urls": [
       "https://stream.d6-pro.com/Tunes6music/live/video.m3u8"
-    ]
-  },
-  {
-    "id": "Pogo.in@SD",
-    "name": "Pogo (576p)",
-    "country": "IN",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.135.253.32:8080/POGO/index.m3u8",
-      "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8",
-      "http://103.151.60.162:2122/play/a01e/index.m3u8?hls"
     ]
   },
   {
@@ -10816,33 +10744,6 @@
     ]
   },
   {
-    "id": "CartoonNetworkHDPlus.in@HD",
-    "name": "Cartoon Network HD+ (1080p)",
-    "country": "IN",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.135.253.32:8080/CN-NETWORK/index.m3u8",
-      "http://116.90.120.149:8000/play/a114/index.m3u8"
-    ]
-  },
-  {
-    "id": "Eurosport.in@HD",
-    "name": "Eurosport HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a118/index.m3u8",
-      "https://livetv.shamon-cable.net:8443/Eurosport-HD/index.m3u8"
-    ]
-  },
-  {
     "id": "JalshaMovies.in@SD",
     "name": "Jalsha Movies (1080p)",
     "country": "IN",
@@ -11424,162 +11325,6 @@
     ]
   },
   {
-    "id": "Andpictures.in@HD",
-    "name": "&pictures HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a132/index.m3u8"
-    ]
-  },
-  {
-    "id": "AndTV.in@HD",
-    "name": "&TV HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a133/index.m3u8"
-    ]
-  },
-  {
-    "id": "AndxplorHD.in@HD",
-    "name": "&xplor HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11o/index.m3u8"
-    ]
-  },
-  {
-    "id": "DiscoveryScience.in@SD",
-    "name": "Discovery Science (576p)",
-    "country": "IN",
-    "categories": [
-      "science"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11b/index.m3u8"
-    ]
-  },
-  {
-    "id": "DiscoveryTurbo.in@SD",
-    "name": "Discovery Turbo (576p)",
-    "country": "IN",
-    "categories": [
-      "auto"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11d/index.m3u8"
-    ]
-  },
-  {
-    "id": "DisneyChannel.in@SD",
-    "name": "Disney Channel (576p)",
-    "country": "IN",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a124/index.m3u8"
-    ]
-  },
-  {
-    "id": "DisneyChannel.in@HD",
-    "name": "Disney Channel HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11r/index.m3u8"
-    ]
-  },
-  {
-    "id": "InvestigationDiscovery.in@SD",
-    "name": "Investigation Discovery (576p)",
-    "country": "IN",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a119/index.m3u8"
-    ]
-  },
-  {
-    "id": "MNX.in@SD",
-    "name": "MNX (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11e/index.m3u8"
-    ]
-  },
-  {
-    "id": "MNX.in@HD",
-    "name": "MNX HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11m/index.m3u8"
-    ]
-  },
-  {
-    "id": "MoviesNowPlus.in@HD",
-    "name": "Movies Now + (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11k/index.m3u8"
-    ]
-  },
-  {
-    "id": "NationalGeographic.in@HD",
-    "name": "National Geographic HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a115/index.m3u8"
-    ]
-  },
-  {
-    "id": "NationalGeographicWild.in@HD",
-    "name": "National Geographic Wild HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11h/index.m3u8"
-    ]
-  },
-  {
     "id": "NickHDPlus.in@HD",
     "name": "Nick HD+ (1080p)",
     "country": "IN",
@@ -11589,18 +11334,6 @@
     "visible": true,
     "urls": [
       "http://116.90.120.149:8000/play/a11j/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonyBBCEarth.in@HD",
-    "name": "Sony BBC Earth HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a130/index.m3u8"
     ]
   },
   {
@@ -11626,18 +11359,6 @@
     "urls": [
       "https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8",
       "http://116.90.120.149:8000/play/a123/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonyPix.in@HD",
-    "name": "Sony Pix HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a138/index.m3u8"
     ]
   },
   {
@@ -11677,102 +11398,6 @@
     ]
   },
   {
-    "id": "SonySportsTen1.in@SD",
-    "name": "Sony Sports Ten 1 (576p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a126/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonySportsTen1.in@HD",
-    "name": "Sony Sports Ten 1 HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11t/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonySportsTen2.in@HD",
-    "name": "Sony Sports Ten 2 HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a137/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonySportsTen5.in@SD",
-    "name": "Sony Sports Ten 5 (576p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a117/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarGold2.in@SD",
-    "name": "Star Gold 2 (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a12b/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarGold.in@HD",
-    "name": "Star Gold HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a12a/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarGoldRomance.in@SD",
-    "name": "Star Gold Romance (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a12c/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarGoldSelect.in@HD",
-    "name": "Star Gold Select HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a131/index.m3u8"
-    ]
-  },
-  {
     "id": "StarMovies.in@HD",
     "name": "Star Movies HD (1080p)",
     "country": "IN",
@@ -11785,114 +11410,6 @@
     ]
   },
   {
-    "id": "StarMoviesSelect.in@HD",
-    "name": "Star Movies Select HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a139/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarSports1.in@HD",
-    "name": "Star Sports 1 HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11x/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarSports1Hindi.in@HD",
-    "name": "Star Sports 1 Hindi HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a122/index.m3u8"
-    ]
-  },
-  {
-    "id": "StarSports2.in@HD",
-    "name": "Star Sports 2 HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a120/index.m3u8"
-    ]
-  },
-  {
-    "id": "TLC.in@HD",
-    "name": "TLC HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11g/index.m3u8"
-    ]
-  },
-  {
-    "id": "Unite8Sports1.in@SD",
-    "name": "Unite8 Sports 1 (576p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11l/index.m3u8"
-    ]
-  },
-  {
-    "id": "Unite8Sports1.in@HD",
-    "name": "Unite8 Sports 1 HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a125/index.m3u8"
-    ]
-  },
-  {
-    "id": "Unite8Sports2.in@HD",
-    "name": "Unite8 Sports 2 HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a129/index.m3u8"
-    ]
-  },
-  {
-    "id": "ZeeClassic.in@SD",
-    "name": "Zee Classic (576p)",
-    "country": "IN",
-    "categories": [
-      "classic"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a121/index.m3u8"
-    ]
-  },
-  {
     "id": "ZeePower.in@HD",
     "name": "Zee Power HD (1080p)",
     "country": "IN",
@@ -11902,30 +11419,6 @@
     "visible": true,
     "urls": [
       "http://116.90.120.149:8000/play/a11p/index.m3u8"
-    ]
-  },
-  {
-    "id": "ZeeTalkies.in@HD",
-    "name": "Zee Talkies HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a116/index.m3u8"
-    ]
-  },
-  {
-    "id": "ZeeThirai.in@HD",
-    "name": "Zee Thirai HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a11q/index.m3u8"
     ]
   },
   {
@@ -12622,6 +12115,30 @@
     "visible": true,
     "urls": [
       "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8"
+    ]
+  },
+  {
+    "id": "MalabarChannelLive.in@SD",
+    "name": "Malabar Channel Live (720p)",
+    "country": "IN",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8"
+    ]
+  },
+  {
+    "id": "Nattuvartha.in@SD",
+    "name": "Nattuvartha (1080p)",
+    "country": "IN",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
     ]
   }
 ]

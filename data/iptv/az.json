@@ -145,19 +145,6 @@
     ]
   },
   {
-    "id": "ARBGunes.az@HD",
-    "name": "ARB Gunesh [Geo-blocked]",
-    "country": "AZ",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.118.50.218/arbgunesh/video.m3u8",
-      "http://185.118.50.218:80/arbgunesh/video.m3u8"
-    ]
-  },
-  {
     "id": "AnewZTV.az",
     "name": "AnewZ TV",
     "country": "AZ",

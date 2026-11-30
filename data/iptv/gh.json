@@ -127,5 +127,17 @@
     "urls": [
       "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8"
     ]
+  },
+  {
+    "id": "AmenuveveTV.gh@SD",
+    "name": "Amenuveve TV (1080p)",
+    "country": "GH",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8"
+    ]
   }
 ]

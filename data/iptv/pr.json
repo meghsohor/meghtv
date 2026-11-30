@@ -73,30 +73,6 @@
     ]
   },
   {
-    "id": "DNJTV.pr@SD",
-    "name": "DNJ TV (720p)",
-    "country": "PR",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cloud2.streaminglivehd.com:1936/dnjv2/dnjv2/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "FamiliaVisionHD.pr@SD",
-    "name": "Familia Visión HD (1080p) [Not 24/7]",
-    "country": "PR",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://584097344c1f0.streamlock.net/29/stream/playlist.m3u8"
-    ]
-  },
-  {
     "id": "FarodeSantidadTV.pr@SD",
     "name": "Faro de Santidad TV (720p)",
     "country": "PR",
@@ -118,31 +94,6 @@
     "visible": true,
     "urls": [
       "https://stream.eleden.com/livelax/ngrp:livelax_all/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NGRadioTV.pr@SD",
-    "name": "NG Radio TV (360p)",
-    "country": "PR",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://67acccf130420.streamlock.net/ngradiotv/ngradiotv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NuevaVidaFM.pr@SD",
-    "name": "Nueva Vida TV (720p)",
-    "country": "PR",
-    "categories": [
-      "religious",
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.nuevavidafm.net:3937/live/nuevavidalive.m3u8"
     ]
   },
   {
@@ -205,18 +156,6 @@
     ]
   },
   {
-    "id": "TheRetroChannel.pr@SD",
-    "name": "The Retro Channel (1080p) [Not 24/7]",
-    "country": "PR",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Triunfo969FM.pr@SD",
     "name": "Triunfo 96.9 FM TV (360p)",
     "country": "PR",
@@ -226,18 +165,6 @@
     "visible": true,
     "urls": [
       "https://59825a54e4454.streamlock.net:8443/william652/william652/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "WECN.pr@SD",
-    "name": "WECN (Único TV) (720p)",
-    "country": "PR",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://59825a54e4454.streamlock.net:8443/pastorairisn394/pastorairisn394/chunklist_w239411719.m3u8"
     ]
   },
   {

@@ -1524,16 +1524,6 @@
     ]
   },
   {
-    "id": "TRT1.tr@SD",
-    "name": "TRT 1 (1440p)",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tv-trt1.medya.trt.com.tr/master.m3u8"
-    ]
-  },
-  {
     "id": "TRT2.tr@SD",
     "name": "TRT 2 (1440p) [Geo-blocked]",
     "country": "TR",
@@ -2428,6 +2418,40 @@
     "visible": true,
     "urls": [
       "https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8"
+    ]
+  },
+  {
+    "id": "MojTV.tr@SD",
+    "name": "Moj TV (1080p)",
+    "country": "TR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://mojhls.wns.live/hls/stream.m3u8"
+    ]
+  },
+  {
+    "id": "KayiTV.tr@SD",
+    "name": "Kayi TV (1080p)",
+    "country": "TR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8"
+    ]
+  },
+  {
+    "id": "ShowTV.tr@SD",
+    "name": "Show TV (1080p) [Geo-blocked]",
+    "country": "TR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8"
     ]
   }
 ]

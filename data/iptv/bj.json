@@ -143,5 +143,17 @@
     "urls": [
       "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8"
     ]
+  },
+  {
+    "id": "DaabaaruTV.bj@SD",
+    "name": "Daabaaru TV (1080p)",
+    "country": "BJ",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.daabaaru.bj/hls/live.m3u8"
+    ]
   }
 ]

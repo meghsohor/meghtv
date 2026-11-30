@@ -1933,5 +1933,17 @@
     "urls": [
       "https://dokagents.site/live/filmmania/mono.m3u8"
     ]
+  },
+  {
+    "id": "HirTV.hu@SD",
+    "name": "Hir TV",
+    "country": "HU",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8"
+    ]
   }
 ]
