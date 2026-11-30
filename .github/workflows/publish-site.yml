@@ -1,0 +1,120 @@
+name: Publish site
+
+# The only workflow that deploys GitHub Pages. A deploy replaces the whole site, so each one carries both the
+# channel list (built from the channels branch) and the landing page (web/ on main).
+on:
+  # The daily sync and pushes to the channels branch; list_required makes a list that can't be built fail the run.
+  workflow_call:
+    inputs:
+      force:
+        type: boolean
+        default: false
+      list_required:
+        type: boolean
+        default: false
+  # A new release changes the Download button. A release event itself runs on the tag, which the
+  # github-pages environment doesn't allow, so this follows the release workflow instead.
+  workflow_run:
+    workflows: ["Release APK"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - scripts/build_site.py
+      - .github/workflows/publish-site.yml
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Publish the list even if it has under half the channels of the live one
+        type: boolean
+        default: false
+
+jobs:
+  publish:
+    # The release workflow's name alone could match another branch's or a fork's workflow.
+    if: >-
+      github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    # Callers must not use this group: a caller holding it would wait on this job forever.
+    concurrency:
+      group: publish-site
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
+    env:
+      LIVE_URL: https://meghsohor.github.io/meghtv
+      # Artifacts belong to the run, so a re-run needs its own name or the deploy finds two.
+      ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          path: main
+
+      - uses: actions/checkout@v7
+        with:
+          ref: channels
+          path: channels
+
+      - name: Build the list
+        id: list
+        # A forced run is about the list, so it fails like a sync does rather than keeping the live one.
+        continue-on-error: ${{ !inputs.list_required && !inputs.force }}
+        working-directory: channels
+        env:
+          FORCE: ${{ inputs.force && '--force' || '' }}
+        run: python3 scripts/build_channels.py --out ../site --live "$LIVE_URL" ${FORCE:+"$FORCE"}
+
+      # A page or release run still deploys when the list can't be built, with the list that is live.
+      - name: Keep the live list
+        if: steps.list.outcome == 'failure'
+        run: python3 main/scripts/build_site.py live-list site --live "$LIVE_URL"
+
+      - name: Build the page
+        id: page
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 main/scripts/build_site.py page main/web site --live "$LIVE_URL"
+
+      # The list still deploys when the page can't be built (the release API is down, an APK is still uploading).
+      - name: Keep the live page
+        if: steps.page.outcome == 'failure'
+        run: python3 main/scripts/build_site.py live-page main/web site --live "$LIVE_URL"
+
+      - name: Check the list is there
+        run: test -s site/channels.json && test -s site/manifest.json
+
+      - name: Upload
+        if: steps.list.outputs.changed == 'true' || steps.page.outputs.page_changed == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+          name: ${{ env.ARTIFACT_NAME }}
+
+      - name: Deploy
+        id: deploy
+        if: steps.list.outputs.changed == 'true' || steps.page.outputs.page_changed == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: ${{ env.ARTIFACT_NAME }}
+
+      # Right after an upload, GitHub sometimes doesn't list the artifact yet.
+      - name: Wait before retrying
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy (retry)
+        id: deploy-retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: ${{ env.ARTIFACT_NAME }}

@@ -57,55 +57,13 @@ jobs:
           git push --quiet origin HEAD:channels
 
   # A push made with GITHUB_TOKEN starts no workflows, so "Publish channels" won't run for it; this job does the same.
-  # It runs every day, so a failed publish is retried; the build skips the deploy when the live list is current.
+  # It runs every day, so a failed publish is retried; nothing deploys when the live list and page are current.
   publish:
     needs: sync
-    runs-on: ubuntu-latest
     permissions:
       contents: read
       pages: write
       id-token: write
-    concurrency:
-      group: publish-channels
-      cancel-in-progress: false
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url || steps.deploy-retry.outputs.page_url }}
-    env:
-      # Artifacts belong to the run, so a re-run needs its own name or the deploy finds two.
-      ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: channels
-
-      - name: Build the list
-        id: build
-        run: python3 scripts/build_channels.py --out site --live https://meghsohor.github.io/meghtv
-
-      - name: Upload
-        if: steps.build.outputs.changed == 'true'
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
-          name: ${{ env.ARTIFACT_NAME }}
-
-      - name: Deploy
-        id: deploy
-        if: steps.build.outputs.changed == 'true'
-        continue-on-error: true
-        uses: actions/deploy-pages@v5
-        with:
-          artifact_name: ${{ env.ARTIFACT_NAME }}
-
-      # Right after an upload, GitHub sometimes doesn't list the artifact yet.
-      - name: Wait before retrying
-        if: steps.deploy.outcome == 'failure'
-        run: sleep 30
-
-      - name: Deploy (retry)
-        id: deploy-retry
-        if: steps.deploy.outcome == 'failure'
-        uses: actions/deploy-pages@v5
-        with:
-          artifact_name: ${{ env.ARTIFACT_NAME }}
+    uses: ./.github/workflows/publish-site.yml
+    with:
+      list_required: true
