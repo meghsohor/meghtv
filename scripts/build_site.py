@@ -24,6 +24,9 @@ import urllib.request
 from pathlib import Path
 
 PLACEHOLDER = re.compile(r"__[A-Z_]+__")
+# The page also fills these into a JSON-LD <script>, where HTML escaping does nothing; these characters need none.
+SAFE_TAG = re.compile(r"v?[0-9][0-9A-Za-z.\-]*")
+SAFE_URL = re.compile(r"https://github\.com/[0-9A-Za-z._/\-]+")
 # Pages caches each file for up to 10 minutes, so a new manifest can arrive before its list.
 LIVE_LIST_WAIT_SECONDS = 600
 
@@ -68,9 +71,13 @@ def latest_release(repo: str) -> dict[str, str]:
     apks = [a for a in release["assets"] if a["name"].endswith(".apk")]
     if len(apks) != 1:
         sys.exit(f"{release['tag_name']} has {len(apks)} APK files, expected one")
+    tag, url = release["tag_name"], apks[0]["browser_download_url"]
+    if not SAFE_TAG.fullmatch(tag) or not SAFE_URL.fullmatch(url):
+        sys.exit(f"unexpected release tag or APK URL: {tag!r} {url!r}")
     return {
-        "__VERSION__": release["tag_name"],
-        "__APK_URL__": apks[0]["browser_download_url"],
+        "__VERSION__": tag,
+        "__VERSION_NUMBER__": tag.removeprefix("v"),
+        "__APK_URL__": url,
         "__APK_SIZE__": f"{apks[0]['size'] / 1_000_000:.1f} MB",
     }
 
@@ -96,9 +103,9 @@ def page_hash(site: Path, files: list[Path]) -> str:
 
 
 def fill(index: str, values: dict[str, str]) -> str:
-    for key, value in values.items():
-        index = index.replace(key, html.escape(value))
-    left = sorted(set(PLACEHOLDER.findall(index)))
+    # One pass, so a filled-in value is never searched for placeholders itself.
+    index = PLACEHOLDER.sub(lambda m: html.escape(values.get(m.group(), m.group())), index)
+    left = sorted(set(key for key in PLACEHOLDER.findall(index) if key not in values))
     if left:
         sys.exit(f"unfilled placeholders: {', '.join(left)}")
     return index

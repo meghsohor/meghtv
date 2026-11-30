@@ -1,5 +1,6 @@
 import hashlib
 import json
+import re
 import tempfile
 import unittest
 import urllib.error
@@ -12,12 +13,12 @@ LIVE = "https://example.test/site"
 RELEASE = {
     "tag_name": "v1.4.0",
     "assets": [
-        {"name": "MeghTV-v1.4.0.apk", "browser_download_url": "https://example.test/MeghTV-v1.4.0.apk", "size": 3_703_152},
+        {"name": "MeghTV-v1.4.0.apk", "browser_download_url": "https://github.com/o/r/releases/download/v1.4.0/MeghTV-v1.4.0.apk", "size": 3_703_152},
         {"name": "notes.txt", "browser_download_url": "https://example.test/notes.txt", "size": 1},
     ],
 }
 LISTING = {"channels": [{"id": str(i)} for i in range(1234)], "countries": [{"code": "FR"}], "categories": [{"id": "news"}, {"id": "music"}]}
-TEMPLATE = "<a href=\"__APK_URL__\">Download __VERSION__ (__APK_SIZE__)</a> __CHANNELS__ / __COUNTRIES__ / __CATEGORIES__"
+TEMPLATE = "<a href=\"__APK_URL__\">Download __VERSION__ (__APK_SIZE__)</a> __CHANNELS__ / __COUNTRIES__ / __CATEGORIES__ __VERSION_NUMBER__"
 
 
 def not_found(url):
@@ -51,7 +52,7 @@ class SiteTest(unittest.TestCase):
     def test_page_is_filled_from_the_release_and_the_list(self):
         self.build({})
         index = (self.site / "index.html").read_text(encoding="utf-8")
-        self.assertEqual(index, '<a href="https://example.test/MeghTV-v1.4.0.apk">Download v1.4.0 (3.7 MB)</a> 1,234 / 1 / 2')
+        self.assertEqual(index, '<a href="https://github.com/o/r/releases/download/v1.4.0/MeghTV-v1.4.0.apk">Download v1.4.0 (3.7 MB)</a> 1,234 / 1 / 2 1.4.0')
         self.assertTrue((self.site / "img" / "a.svg").exists())
         self.set_output.assert_called_once_with("page_changed", "true")
 
@@ -74,6 +75,35 @@ class SiteTest(unittest.TestCase):
             with patch.object(build_site, "fetch", return_value=json.dumps({**RELEASE, "assets": assets}).encode()):
                 with self.assertRaises(SystemExit):
                     build_site.latest_release("owner/repo")
+
+    def test_a_release_with_unexpected_characters_is_refused(self):
+        for tag, url in (('v1.4.0"<', RELEASE["assets"][0]["browser_download_url"]), ("v1.4.0", "https://evil.test/a.apk"), ("v1.4.0", "https://github.com/o/r/a.apk?x=\"")):
+            release = {"tag_name": tag, "assets": [{"name": "a.apk", "browser_download_url": url, "size": 1}]}
+            with patch.object(build_site, "fetch", return_value=json.dumps(release).encode()):
+                with self.assertRaises(SystemExit):
+                    build_site.latest_release("owner/repo")
+
+    def test_release_tags_that_name_a_version_are_accepted(self):
+        for tag, number in (("v1.5.0-rc1", "1.5.0-rc1"), ("2.0.0", "2.0.0")):
+            release = {"tag_name": tag, "assets": [{"name": "a.apk", "browser_download_url": f"https://github.com/o/r/releases/download/{tag}/a.apk", "size": 1}]}
+            with patch.object(build_site, "fetch", return_value=json.dumps(release).encode()):
+                self.assertEqual(build_site.latest_release("owner/repo")["__VERSION_NUMBER__"], number)
+        release = {"tag_name": "latest", "assets": RELEASE["assets"]}
+        with patch.object(build_site, "fetch", return_value=json.dumps(release).encode()):
+            with self.assertRaises(SystemExit):
+                build_site.latest_release("owner/repo")
+
+    def test_a_filled_value_is_not_filled_again(self):
+        self.assertEqual(build_site.fill("__APK_URL__ __CHANNELS__", {"__APK_URL__": "https://github.com/a/__CHANNELS__.apk", "__CHANNELS__": "5"}), "https://github.com/a/__CHANNELS__.apk 5")
+
+    def test_the_real_page_fills_completely_with_valid_structured_data(self):
+        web = Path(__file__).resolve().parent.parent / "web"
+        with patch.object(build_site, "fetch", return_value=json.dumps(RELEASE).encode()):
+            values = {**build_site.latest_release("owner/repo"), **build_site.list_counts(self.site)}
+        index = build_site.fill((web / "index.html").read_text(encoding="utf-8"), values)
+        self.assertEqual(build_site.PLACEHOLDER.findall(index), [])
+        ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', index, re.S).group(1))
+        self.assertEqual((ld["softwareVersion"], ld["downloadUrl"]), ("1.4.0", RELEASE["assets"][0]["browser_download_url"]))
 
     def test_a_partly_copied_live_page_is_rebuilt_next_time(self):
         live = {"index.html": b"<html>", "page.sha256": b"abc\n"}

@@ -79,8 +79,8 @@ Physical keyboard/mouse input to the emulator's own window does not work on this
 
 ## Landing page (`web/`)
 
-- `web/` on `main` is the page at `https://meghsohor.github.io/meghtv/`, on the same Pages site as the channel list: one `index.html` with inline CSS, no JavaScript, self-hosted Outfit fonts and its images. Its look is the user's choice; change it only when asked.
-- The Download button links straight to the latest release's APK. `scripts/build_site.py page` fills the placeholders (`__VERSION__`, `__APK_URL__`, `__APK_SIZE__`, `__CHANNELS__`, `__COUNTRIES__`, `__CATEGORIES__`) from GitHub's latest release and the built `channels.json`, and writes `page.sha256` so an unchanged page isn't redeployed.
+- `web/` on `main` is the page at `https://meghsohor.github.io/meghtv/`, on the same Pages site as the channel list: an `index.html` with inline CSS and no JavaScript, self-hosted Outfit fonts, its images and `sitemap.xml`. Its look is the user's choice; change it only when asked.
+- The Download button links straight to the latest release's APK. `scripts/build_site.py page` fills the placeholders (`__VERSION__`, `__VERSION_NUMBER__`, `__APK_URL__`, `__APK_SIZE__`, `__CHANNELS__`, `__COUNTRIES__`, `__CATEGORIES__`) from GitHub's latest release and the built `channels.json`, and writes `page.sha256` so an unchanged page isn't redeployed.
 - `.github/workflows/publish-site.yml` is the only workflow that deploys Pages. A deploy replaces the whole site, so every deploy carries both the list (built from `channels`) and the page; never add another deployer. It runs:
   - when called by `sync-iptv.yml` and by `publish-channels.yml` on `channels` (`list_required`: a list that can't be built fails the run, as before);
   - after "Release APK" (a new version), on a push to `main` that touches the page, and by hand.
@@ -88,6 +88,7 @@ Physical keyboard/mouse input to the emulator's own window does not work on this
   - It doesn't trigger on release events: those run on the tag, and the `github-pages` environment only allows `main` and `channels`. A release made or deleted by hand shows on the page after the next daily sync.
 - Fallbacks keep the site whole: a page or release run whose list can't be built deploys the live list (`build_site.py live-list`, which waits out Pages caching until the list matches its manifest), and a run whose page can't be built (the release API down, an APK still uploading) copies the live page (`build_site.py live-page`).
 - `build_channels.py` writes `channels.json` and `manifest.json` even when the list is unchanged, reusing the live manifest so `updatedAt` stays the same and apps don't download the list again.
+- The page carries Open Graph and Twitter card tags, JSON-LD (`SoftwareApplication`, also filled at publish time; `build_site.py` refuses a release tag or APK URL with characters JSON would need escaped) and `web/sitemap.xml`. `web/img/og.jpg` is the link-preview card, a render of `scripts/og_card.html`; re-render it when the hero changes.
 - The README's screenshots are the page's own, `web/img/tv.jpg` and `web/img/phone.jpg`.
 
 ## iptv-org data source — non-obvious things learned by inspecting it directly
