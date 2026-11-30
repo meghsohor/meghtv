@@ -62,9 +62,9 @@ Physical keyboard/mouse input to the emulator's own window does not work on this
 - The `channels` branch is an orphan branch, never merged into `main`. It holds the channel data, the scripts and its own workflows; its `README.md` has the rules.
   - `data/iptv/<cc>.json` is a copy of iptv-org, with a `visible` flag on every channel, category and country. A visible channel still missing from iptv-org 7 days after a sync first found it missing is removed (`data/gone.json` holds the day each went missing); the wait keeps a stream that drops out for a day from costing users their favourite. Hidden channels are kept, so they stay hidden if they come back.
   - `data/custom/` holds channels added by hand.
-- Every push to `channels` publishes `manifest.json` and `channels.json` to GitHub Pages (`https://meghsohor.github.io/meghtv/`). The `github-pages` environment allows the `channels` branch to deploy. A ruleset stops the branch from being deleted or force-pushed.
+- Every push to `channels` publishes `manifest.json` and `channels.json` to GitHub Pages (`https://meghsohor.github.io/meghtv/`), through `publish-site.yml` on `main` (see Landing page below). A ruleset stops the branch from being deleted or force-pushed.
 - `.github/workflows/sync-iptv.yml` lives on `main`, because scheduled workflows only run from the default branch. Every day it merges iptv-org into `channels`, runs the checks, commits straight to the branch and publishes the list, with nothing for the user to approve.
-  - A push made with `GITHUB_TOKEN` starts no workflows, so the job runs the checks itself and has its own publish job. That job runs every day and skips the deploy when the live list is already current, so a failed publish is retried the next day.
+  - A push made with `GITHUB_TOKEN` starts no workflows, so the job runs the checks itself and then calls `publish-site.yml`. That runs every day and deploys nothing when the live site is already current, so a failed publish is retried the next day.
   - It doesn't open a PR, because GitHub holds workflow runs on PRs opened with `GITHUB_TOKEN` until someone approves them.
   - GitHub turns off scheduled workflows in a public repo after 60 days without activity, so each run re-enables its own workflow. If syncs stop anyway, re-enable it on the Actions tab.
 - The app reads only the published list (since the switch-over after `1.2.0`); a failed download keeps the last one. A new install downloads it at once. Otherwise the app checks once per launch, in the background:
@@ -76,6 +76,20 @@ Physical keyboard/mouse input to the emulator's own window does not work on this
   - The menu's "Refresh" runs the same check with a progress dialog, and always offers the list, even one put off. With nothing new it says so and offers Full refresh.
   - The list's `schemaVersion` must be 1; a different one fails the download and keeps the data.
 - A channel with an empty country belongs only to its exclusive categories (the build empties it; the channels branch allows an empty country nowhere else). `ChannelDao` keeps such channels out of All Channels and Search with `countryCode != ''`; they show in their category and Favourites. No DB column holds "exclusive".
+
+## Landing page (`web/`)
+
+- `web/` on `main` is the page at `https://meghsohor.github.io/meghtv/`, on the same Pages site as the channel list: an `index.html` with inline CSS and no JavaScript, self-hosted Outfit fonts, its images and `sitemap.xml`. Its look is the user's choice; change it only when asked.
+- The Download button links straight to the latest release's APK. `scripts/build_site.py page` fills the placeholders (`__VERSION__`, `__VERSION_NUMBER__`, `__APK_URL__`, `__APK_SIZE__`, `__CHANNELS__`, `__COUNTRIES__`, `__CATEGORIES__`) from GitHub's latest release and the built `channels.json`, and writes `page.sha256` so an unchanged page isn't redeployed.
+- `.github/workflows/publish-site.yml` is the only workflow that deploys Pages. A deploy replaces the whole site, so every deploy carries both the list (built from `channels`) and the page; never add another deployer. It runs:
+  - when called by `sync-iptv.yml` and by `publish-channels.yml` on `channels` (`list_required`: a list that can't be built fails the run, as before);
+  - after "Release APK" (a new version), on a push to `main` that touches the page, and by hand.
+  - Its concurrency group is `publish-site`; a caller must not hold that group, or it waits on itself forever. GitHub keeps one pending run per group, so a newer run replaces a pending one; that's harmless, as every run builds from the latest `channels` and `main`, but a replaced forced run must be started again.
+  - It doesn't trigger on release events: those run on the tag, and the `github-pages` environment only allows `main` and `channels`. A release made or deleted by hand shows on the page after the next daily sync.
+- Fallbacks keep the site whole: a page or release run whose list can't be built deploys the live list (`build_site.py live-list`, which waits out Pages caching until the list matches its manifest), and a run whose page can't be built (the release API down, an APK still uploading) copies the live page (`build_site.py live-page`).
+- `build_channels.py` writes `channels.json` and `manifest.json` even when the list is unchanged, reusing the live manifest so `updatedAt` stays the same and apps don't download the list again.
+- The page carries Open Graph and Twitter card tags, JSON-LD (`SoftwareApplication`, also filled at publish time; `build_site.py` refuses a release tag or APK URL with characters JSON would need escaped) and `web/sitemap.xml`. `web/img/og.jpg` is the link-preview card, a render of `scripts/og_card.html`; re-render it when the hero changes.
+- The README's screenshots are the page's own, `web/img/tv.jpg` and `web/img/phone.jpg`.
 
 ## iptv-org data source — non-obvious things learned by inspecting it directly
 

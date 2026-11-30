@@ -4,7 +4,7 @@
 
 | Android TV | Phone |
 | --- | --- |
-| <img src="docs/screenshots/tv.jpg" alt="MeghTV on Android TV: the menu open on the News category"> | <img src="docs/screenshots/phone.jpg" alt="MeghTV on a phone in landscape: the menu open on the News category"> |
+| <img src="web/img/tv.jpg" alt="MeghTV on Android TV: the menu open on the Countries list"> | <img src="web/img/phone.jpg" alt="MeghTV on a phone in landscape: the menu open on the News category"> |
 
 # MeghTV
 
