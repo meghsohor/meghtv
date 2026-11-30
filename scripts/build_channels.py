@@ -3,7 +3,7 @@
 Usage: build_channels.py [--check] [--out DIR] [--live URL] [--force]
   --check  validate only
   --out    write channels.json and manifest.json there
-  --live   the published site; skip when unchanged, refuse a big drop unless --force
+  --live   the published site; keep its manifest when unchanged, refuse a big drop unless --force
 """
 
 from __future__ import annotations
@@ -81,7 +81,8 @@ def empty_parts(listing: dict) -> list[str]:
 def fetch_live_manifest(base: str, attempts: int = 3) -> dict | None:
     for attempt in range(attempts):
         try:
-            with urllib.request.urlopen(f"{base.rstrip('/')}/manifest.json", timeout=30) as response:
+            # The query skips the CDN's copy, which can be up to 10 minutes old.
+            with urllib.request.urlopen(f"{base.rstrip('/')}/manifest.json?t={time.time_ns()}", timeout=30) as response:
                 return json.load(response)
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -100,6 +101,32 @@ def set_output(name: str, value: str) -> None:
     if path:
         with open(path, "a", encoding="utf-8") as f:
             f.write(f"{name}={value}\n")
+
+
+def publish(listing: dict, out: Path, live: dict | None, force: bool = False) -> bool:
+    """Writes channels.json and manifest.json to out; returns whether they differ from the live ones."""
+    body = json.dumps(listing, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    sha256 = hashlib.sha256(body).hexdigest()
+    if live and live.get("sha256") == sha256:
+        # Written anyway, since every deploy carries the list; the live manifest keeps updatedAt, so apps don't refetch.
+        print("unchanged since the last publish")
+        manifest, changed = live, False
+    else:
+        if live and not force and len(listing["channels"]) < live.get("channels", 0) * MIN_SHARE_OF_LIVE:
+            sys.exit(f"{len(listing['channels'])} channels against {live['channels']} live; run by hand with force if intended")
+        manifest = {
+            "schemaVersion": SCHEMA_VERSION,
+            "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "sha256": sha256,
+            "size": len(body),
+            "channels": len(listing["channels"]),
+        }
+        print(json.dumps(manifest))
+        changed = True
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "channels.json").write_bytes(body)
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    return changed
 
 
 def main() -> None:
@@ -122,28 +149,9 @@ def main() -> None:
     if args.check or not args.out:
         return
 
-    body = json.dumps(listing, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-    sha256 = hashlib.sha256(body).hexdigest()
     live = fetch_live_manifest(args.live) if args.live else None
-    if live and live.get("sha256") == sha256:
-        print("unchanged since the last publish")
-        set_output("changed", "false")
-        return
-    if live and not args.force and len(listing["channels"]) < live.get("channels", 0) * MIN_SHARE_OF_LIVE:
-        sys.exit(f"{len(listing['channels'])} channels against {live['channels']} live; run by hand with force if intended")
-
-    manifest = {
-        "schemaVersion": SCHEMA_VERSION,
-        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "sha256": sha256,
-        "size": len(body),
-        "channels": len(listing["channels"]),
-    }
-    args.out.mkdir(parents=True, exist_ok=True)
-    (args.out / "channels.json").write_bytes(body)
-    (args.out / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(manifest))
-    set_output("changed", "true")
+    changed = publish(listing, args.out, live, args.force)
+    set_output("changed", str(changed).lower())
 
 
 if __name__ == "__main__":

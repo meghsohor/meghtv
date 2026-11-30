@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from datetime import date
@@ -5,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import channel_data
-from build_channels import build, empty_parts
+from build_channels import build, empty_parts, publish
 from channel_data import ChannelData, validate
 from sync_iptv import Upstream, check_upstream, merge, merge_menu, parse_m3u, remove_gone, screen
 
@@ -172,6 +173,38 @@ class BuildTest(unittest.TestCase):
     def test_an_all_hidden_list_is_never_published(self):
         d = data([channel("a@x", ["http://a"], visible=False)])
         self.assertEqual(empty_parts(build(d)), ["channels", "categories", "countries"])
+
+    def test_an_unchanged_list_keeps_the_live_manifest(self):
+        listing = build(data([channel("a@x", ["http://a"])]))
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            self.assertTrue(publish(listing, out, None))
+            live = {**json.loads((out / "manifest.json").read_text()), "updatedAt": "2026-01-01T00:00:00Z"}
+            (out / "channels.json").unlink()
+            self.assertFalse(publish(listing, out, live))
+            self.assertEqual(json.loads((out / "manifest.json").read_text()), live)
+            self.assertEqual(json.loads((out / "channels.json").read_text()), listing)
+
+    def test_a_changed_list_gets_a_new_manifest(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            publish(build(data([channel("a@x", ["http://a"])])), out, None)
+            live = {**json.loads((out / "manifest.json").read_text()), "updatedAt": "2026-01-01T00:00:00Z"}
+            self.assertTrue(publish(build(data([channel("a@x", ["http://a"]), channel("b@x", ["http://b"])])), out, live))
+            manifest = json.loads((out / "manifest.json").read_text())
+            self.assertNotEqual(manifest["updatedAt"], live["updatedAt"])
+            self.assertEqual(manifest["channels"], 2)
+
+    def test_a_big_drop_is_refused_unless_forced(self):
+        listing = build(data([channel("a@x", ["http://a"])]))
+        live = {"sha256": "old", "channels": 10, "updatedAt": "2026-01-01T00:00:00Z"}
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            with self.assertRaises(SystemExit):
+                publish(listing, out, live)
+            self.assertEqual(list(out.iterdir()), [])
+            self.assertTrue(publish(listing, out, live, force=True))
+            self.assertEqual(json.loads((out / "manifest.json").read_text())["channels"], 1)
 
     def test_validate_catches_mistakes(self):
         d = data(
