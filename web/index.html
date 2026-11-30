@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MeghTV: free live TV for Android TV, phones and tablets</title>
+<meta name="description" content="Free live TV on your Android TV, phone and tablet. No ads, no payment, and a channel list that's refreshed every day.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+  @font-face { font-family: "Outfit"; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/outfit-regular.woff2) format("woff2"); }
+  @font-face { font-family: "Outfit"; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/outfit-medium.woff2) format("woff2"); }
+  @font-face { font-family: "Outfit"; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/outfit-semibold.woff2) format("woff2"); }
+  @font-face { font-family: "Outfit"; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/outfit-bold.woff2) format("woff2"); }
+  /* Layout: a light sky with a drawn globe behind the centred title and flat cartoon clouds, after the app's
+     banner; the TV and phone stand on a bank of clouds. Then a feature grid with inner lines only, and a dark support panel.
+     Royal blue for Download, amber for the coffee, the logo's gradient only on headline words. */
+  :root {
+    --sky-top: #CEDCFF;
+    --sky-bottom: #F3F6FF;
+    --mist: #F3F6FF;
+    --paper: #FFFFFF;
+    --ink: #0B1026;
+    --ink-soft: #4B5576;
+    --line: #DCE3F2;
+    --royal: #2F55E6;
+    --royal-dark: #2244C4;
+    --amber: #FFB020;
+    --amber-dark: #F59E0B;
+    --amber-ink: #2E1B00;
+    --night: #0B1026;
+    --live: #E53935;
+    --bezel: #0A0E1C;
+    --grad: linear-gradient(100deg, #16C4EE 0%, #3D6BFF 45%, #B026FF 100%);
+    --font: "Outfit", ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --shadow-device: 0 50px 90px -40px rgba(31, 50, 140, 0.55), 0 18px 40px -20px rgba(11, 16, 38, 0.35);
+    color-scheme: light;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; width: 100%; height: auto; max-width: 100%; }
+  a { color: inherit; }
+  .wrap {
+    width: 100%;
+    max-width: 74rem;
+    margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  svg.i { width: 1.25rem; height: 1.25rem; flex: none; }
+
+  .brand { display: inline-flex; align-items: center; gap: 0.625rem; font-weight: 700; font-size: 1.25rem; text-decoration: none; letter-spacing: -0.01em; }
+  .brand img { width: 2.25rem; border-radius: 0.6rem; }
+
+  /* Buttons */
+  .btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.625rem;
+    min-height: 3.75rem; padding: 0.5rem 1.75rem 0.5rem 1.5rem; border-radius: 999px;
+    font-weight: 600; font-size: 1.0625rem; line-height: 1.2; text-align: left; text-decoration: none; white-space: nowrap;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .btn-download { background: var(--royal); color: #fff; box-shadow: 0 12px 28px -12px rgba(47, 85, 230, 0.75); }
+  .btn-download:hover { background: var(--royal-dark); }
+  .btn-coffee { background: var(--amber); color: var(--amber-ink); box-shadow: 0 12px 28px -12px rgba(245, 158, 11, 0.8); }
+  .btn-coffee:hover { background: var(--amber-dark); }
+  .btn-text { display: flex; flex-direction: column; gap: 0.125rem; }
+  .btn-text small { font-size: 0.75rem; font-weight: 500; opacity: 0.85; }
+
+  /* Hero: the sky and its clouds fill the whole section at any width */
+  .hero { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(180deg, var(--sky-top) 0%, var(--sky-bottom) 100%); }
+  .hero::before { content: ""; position: absolute; inset: 0; z-index: 2; background: rgba(231, 238, 255, 0.6); pointer-events: none; }
+  .bank { position: absolute; left: 0; right: 0; bottom: 0; height: clamp(8rem, 14vw, 14rem); background: url(img/clouds.svg) repeat-x center bottom / auto 100%; pointer-events: none; z-index: 3; }
+  .globe { position: absolute; z-index: 1; left: 50%; top: clamp(0.5rem, 2vw, 2rem); width: min(60rem, 96vw); transform: translateX(-50%); pointer-events: none; }
+  .cloud { position: absolute; z-index: 1; height: auto; overflow: visible; pointer-events: none; animation: bob 7s ease-in-out infinite alternate; }
+  .cloud-1 { left: 4%; top: 9%; width: clamp(7rem, 12vw, 13rem); }
+  .cloud-2 { right: 5%; top: 6%; width: clamp(8rem, 14vw, 15rem); animation-delay: -2s; }
+  .cloud-3 { left: 9%; top: 44%; width: clamp(5rem, 8vw, 9rem); animation-delay: -4s; }
+  .cloud-4 { right: 10%; top: 38%; width: clamp(5.5rem, 9vw, 10rem); animation-delay: -1s; }
+  .cloud-5 { left: 30%; top: 3%; width: clamp(4rem, 6vw, 6.5rem); animation-delay: -5s; }
+  .cl-line { fill: #CFDDF7; stroke: #CFDDF7; stroke-width: 3.5; }
+  .cl-fill { fill: #FFFFFF; }
+  @keyframes bob { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+  .hero-copy { position: relative; text-align: center; padding-block: clamp(3.5rem, 8vw, 6.5rem) 0; }
+  .intro { position: relative; z-index: 4; }
+  h1 {
+    display: inline-block;
+    margin: 0;
+    padding-bottom: 0.14em;
+    font-size: clamp(3.5rem, 2rem + 7vw, 7rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+    font-weight: 700;
+  }
+  .subhead { margin: 1rem auto 0; max-width: 26ch; font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.375rem); line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+  .subhead span { display: block; }
+  .grad-text { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lead { margin: 1.5rem auto 0; max-width: 38rem; font-size: clamp(1.125rem, 1rem + 0.4vw, 1.3125rem); color: var(--ink-soft); text-wrap: pretty; }
+  .lead b { color: var(--ink); font-weight: 600; }
+  .hero .btns { justify-content: center; margin-top: 2rem; }
+
+  .stage { position: relative; max-width: 72rem; margin: clamp(3rem, 6vw, 4.5rem) auto 0; padding-bottom: clamp(4rem, 9vw, 7rem); }
+  .tv { position: relative; z-index: 4; width: 86%; }
+  .tv-screen { padding: 0.65rem; border-radius: 1rem; background: var(--bezel); box-shadow: var(--shadow-device), inset 0 0 0 1px rgba(255, 255, 255, 0.08); }
+  .tv-screen img { border-radius: 0.375rem; }
+  .tv-neck { width: 9%; height: 1.75rem; margin: 0 auto; background: linear-gradient(#2A3147, #161B2C); }
+  .tv-foot { width: 36%; height: 0.55rem; margin: 0 auto; border-radius: 0.5rem 0.5rem 0.25rem 0.25rem; background: linear-gradient(#3A425B, #1B2033); }
+  .phone { position: absolute; z-index: 5; right: 0; bottom: clamp(4rem, 9vw, 7.5rem); width: 44%; }
+  .phone-body { position: relative; padding: 0.55rem 0.6rem 0.55rem 1.25rem; border-radius: 1.9rem; background: var(--bezel); box-shadow: var(--shadow-device), inset 0 0 0 1px rgba(255, 255, 255, 0.1); }
+  .phone-body::before { content: ""; position: absolute; left: 0.45rem; top: 50%; width: 0.42rem; height: 0.42rem; margin-top: -0.21rem; border-radius: 50%; background: #262D45; }
+  .phone-body img { border-radius: 1.3rem; }
+
+  .chip {
+    position: absolute; z-index: 6;
+    display: flex; align-items: center; gap: 0.75rem;
+    padding: 0.75rem 1rem 0.75rem 0.75rem; border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.94); box-shadow: 0 18px 40px -18px rgba(11, 16, 38, 0.45), inset 0 0 0 1px rgba(220, 227, 242, 0.9);
+    font-size: 0.875rem; line-height: 1.3; white-space: nowrap; text-align: left;
+  }
+  .chip b { display: block; font-weight: 600; color: var(--ink); }
+  .chip span { color: var(--ink-soft); }
+  .chip .ico { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 0.7rem; color: #fff; background: var(--royal); }
+  .chip .ico svg { width: 1.125rem; height: 1.125rem; }
+  .chip-update { left: -2.5rem; top: 20%; }
+  .chip-live { right: -1rem; top: 30%; }
+  .chip-live .ico { background: var(--live); font-weight: 700; font-size: 0.6875rem; letter-spacing: 0.06em; }
+  .chip-fav { left: 8%; bottom: clamp(3.5rem, 8vw, 6.5rem); }
+  .chip-fav .ico { background: var(--amber); color: var(--amber-ink); }
+
+  /* Features: a grid with lines only where cells meet */
+  .features { padding-block: clamp(2rem, 5vw, 4rem) clamp(3.5rem, 8vw, 6.5rem); background: var(--mist); border-bottom: 1px solid var(--line); }
+  .features h2 { margin: 0 auto; max-width: 20ch; text-align: center; }
+  .features .sub { margin: 1rem auto 0; max-width: 36rem; text-align: center; color: var(--ink-soft); }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: clamp(2.5rem, 5vw, 4rem) 0 0; padding: 0; list-style: none; }
+  .grid li { padding: clamp(1.75rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2.25rem); border: 0 solid var(--line); border-right-width: 1px; border-bottom-width: 1px; }
+  .grid li:nth-child(3n) { border-right-width: 0; }
+  .grid li:nth-child(n+4) { border-bottom-width: 0; }
+  .grid svg { width: 2rem; height: 2rem; color: var(--royal); }
+  .grid h3 { margin: 1.125rem 0 0.375rem; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
+  .grid p { margin: 0; color: var(--ink-soft); }
+
+  h2 { margin: 0; font-size: clamp(2rem, 1.3rem + 2.6vw, 3.25rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 700; text-wrap: balance; }
+
+  /* Support panel */
+  .support { padding-block: clamp(3.5rem, 8vw, 6rem); }
+  .panel {
+    position: relative; overflow: hidden;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2rem; align-items: center;
+    padding: clamp(2rem, 5vw, 4rem);
+    border-radius: 2rem;
+    background:
+      radial-gradient(28rem 18rem at 100% 0%, rgba(61, 107, 255, 0.35), transparent 70%),
+      radial-gradient(24rem 16rem at 0% 100%, rgba(176, 38, 255, 0.22), transparent 70%),
+      var(--night);
+    color: #fff;
+  }
+  .panel h2 { color: #fff; }
+  .panel p { margin: 1rem 0 0; max-width: 36rem; color: #C9D2EE; font-size: 1.125rem; }
+  .panel .cup { width: clamp(6rem, 12vw, 9rem); height: auto; color: var(--amber); }
+  .panel .btns { margin-top: 2rem; }
+  .panel .btn:focus-visible { outline-color: #fff; }
+
+  footer { border-top: 1px solid var(--line); padding-block: 2.5rem 3rem; color: var(--ink-soft); font-size: 0.9375rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1.25rem 2rem; align-items: flex-start; }
+  footer p { margin: 0.5rem 0 0; max-width: 34rem; }
+  footer nav { display: flex; gap: 1.5rem; font-weight: 500; }
+  footer a { text-decoration: none; color: var(--ink); }
+  footer a:hover { color: var(--royal); }
+
+  @media (max-width: 64rem) {
+    .chip-update { left: 0; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid li:nth-child(n) { border-right-width: 1px; border-bottom-width: 1px; }
+    .grid li:nth-child(2n) { border-right-width: 0; }
+    .grid li:nth-child(n+5) { border-bottom-width: 0; }
+  }
+  @media (max-width: 52rem) {
+    .panel { grid-template-columns: minmax(0, 1fr); }
+    .panel .cup { display: none; }
+    .chip-fav { display: none; }
+  }
+  @media (max-width: 36rem) {
+    .cloud-3, .cloud-4, .cloud-5 { display: none; }
+    .cloud-1 { left: 3%; top: 1.5%; }
+    .cloud-2 { right: 3%; top: 3%; }
+    .chip { display: none; }
+    .tv { width: 100%; }
+    .phone { width: 58%; right: -4%; bottom: 3rem; }
+    .phone-body { padding: 0.3rem 0.35rem 0.3rem 0.75rem; border-radius: 1rem; }
+    .phone-body::before { left: 0.25rem; width: 0.3rem; height: 0.3rem; margin-top: -0.15rem; }
+    .phone-body img { border-radius: 0.7rem; }
+    .tv-screen { padding: 0.35rem; border-radius: 0.6rem; }
+    .grid li { padding: 1.5rem 1rem; }
+    .grid svg { width: 1.75rem; height: 1.75rem; }
+    .grid h3 { font-size: 1.0625rem; margin-top: 0.875rem; }
+    .grid p { font-size: 0.9375rem; line-height: 1.5; }
+    .hero .btn, .panel .btn { flex: 1 1 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .cloud { animation: none; } html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cl" viewBox="0 0 200 100"><circle cx="48" cy="64" r="26"/><circle cx="88" cy="46" r="36"/><circle cx="134" cy="52" r="30"/><circle cx="164" cy="70" r="20"/><rect x="22" y="64" width="156" height="30" rx="15"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8h14v-8"/><path d="M12 8v12"/><path d="M12 8c-1.5-3-5-3.5-5-1.5S10 8 12 8Zm0 0c1.5-3 5-3.5 5-1.5S14 8 12 8Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.4 2.4 3.5 5.2 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.2-3.5-8.5s1.1-6.1 3.5-8.5Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="m9 14.5 2 2 4-4"/></symbol>
+    <symbol id="i-devices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="15" height="10" rx="1.5"/><path d="M7 18h6M10 14v4"/><rect x="15.5" y="9" width="6" height="11" rx="1.5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-star-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="hero" id="top">
+  <img class="globe" src="img/globe.svg" width="620" height="620" alt="">
+  <svg class="cloud cloud-1" viewBox="0 0 200 100" aria-hidden="true"><use href="#cl" class="cl-line"/><use href="#cl" class="cl-fill"/></svg>
+  <svg class="cloud cloud-2" viewBox="0 0 200 100" aria-hidden="true"><use href="#cl" class="cl-line"/><use href="#cl" class="cl-fill"/></svg>
+  <svg class="cloud cloud-3" viewBox="0 0 200 100" aria-hidden="true"><use href="#cl" class="cl-line"/><use href="#cl" class="cl-fill"/></svg>
+  <svg class="cloud cloud-4" viewBox="0 0 200 100" aria-hidden="true"><use href="#cl" class="cl-line"/><use href="#cl" class="cl-fill"/></svg>
+  <svg class="cloud cloud-5" viewBox="0 0 200 100" aria-hidden="true"><use href="#cl" class="cl-line"/><use href="#cl" class="cl-fill"/></svg>
+  <div class="bank" aria-hidden="true"></div>
+
+  <div class="wrap hero-copy">
+    <div class="intro">
+      <h1 class="grad-text">MeghTV</h1>
+      <p class="subhead">Free live TV on your Android&nbsp;TV, phone and tablet. <span>No ads, no payment.</span></p>
+      <p class="lead"><b>__CHANNELS__ channels from __COUNTRIES__ countries</b>, with a channel list that's refreshed every day.</p>
+      <div class="btns">
+        <a class="btn btn-download" href="__APK_URL__"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg><span class="btn-text">Download __VERSION__<small>APK · __APK_SIZE__ · Android 6.0 or later</small></span></a>
+        <a class="btn btn-coffee" href="https://ko-fi.com/Z5Z8281UOM" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-coffee"/></svg><span class="btn-text">Support me<small>Buy me a coffee</small></span></a>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="tv">
+        <div class="tv-screen"><img src="img/tv.jpg" width="1920" height="1080" alt="MeghTV on Android TV: the Countries list, with a flag next to each country"></div>
+        <div class="tv-neck" aria-hidden="true"></div>
+        <div class="tv-foot" aria-hidden="true"></div>
+      </div>
+      <div class="phone">
+        <div class="phone-body"><img src="img/phone.jpg" width="2000" height="900" alt="MeghTV on a phone in landscape: the News list with 1,096 channels"></div>
+      </div>
+
+      <div class="chip chip-update" aria-hidden="true">
+        <div class="ico"><svg><use href="#i-refresh"/></svg></div>
+        <div><b>Channel list updated</b><span>992 new channels</span></div>
+      </div>
+      <div class="chip chip-live" aria-hidden="true">
+        <div class="ico">LIVE</div>
+        <div><b>News</b><span>1,096 channels</span></div>
+      </div>
+      <div class="chip chip-fav" aria-hidden="true">
+        <div class="ico"><svg><use href="#i-star"/></svg></div>
+        <div><b>Added to Favourites</b><span>13 Siam Thai</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="features" id="features" aria-labelledby="features-title">
+  <div class="wrap">
+    <h2 id="features-title">Everything you need to <span class="grad-text">watch live TV.</span></h2>
+    <p class="sub">Made for the remote, just as easy with touch.</p>
+    <ul class="grid">
+      <li><svg aria-hidden="true"><use href="#i-gift"/></svg><h3>Free, forever</h3><p>No ads, no payment, no account.</p></li>
+      <li><svg aria-hidden="true"><use href="#i-globe"/></svg><h3>__CHANNELS__ channels</h3><p>From __COUNTRIES__ countries, in __CATEGORIES__ categories.</p></li>
+      <li><svg aria-hidden="true"><use href="#i-calendar"/></svg><h3>Updated every day</h3><p>New channels are added daily, and ones that stop are removed.</p></li>
+      <li><svg aria-hidden="true"><use href="#i-devices"/></svg><h3>TV and phone</h3><p>Works with a TV remote, and with touch on a phone.</p></li>
+      <li><svg aria-hidden="true"><use href="#i-layers"/></svg><h3>Backup streams</h3><p>If a stream fails, the channel's next one plays.</p></li>
+      <li><svg aria-hidden="true"><use href="#i-star-o"/></svg><h3>Favourites and search</h3><p>Star the channels you watch, or find any by name.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="support" id="support" aria-labelledby="support-title">
+  <div class="wrap">
+    <div class="panel">
+      <div>
+        <h2 id="support-title">Help keep MeghTV <span class="grad-text">free.</span></h2>
+        <p>MeghTV has no ads and no payments, and it's going to stay that way. If you enjoy it, buying a coffee supports its development and keeps it free for everyone. Thank you!</p>
+        <div class="btns">
+          <a class="btn btn-coffee" href="https://ko-fi.com/Z5Z8281UOM" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-coffee"/></svg><span class="btn-text">Support me<small>Buy me a coffee</small></span></a>
+          <a class="btn btn-download" href="__APK_URL__"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg><span class="btn-text">Download __VERSION__<small>APK · __APK_SIZE__ · Android 6.0 or later</small></span></a>
+        </div>
+      </div>
+      <svg class="cup" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top"><img src="img/logo.webp" width="512" height="512" alt="">MeghTV</a>
+      <p>The channels are publicly available, listed by <a href="https://github.com/iptv-org/iptv" target="_blank" rel="noopener">iptv-org</a>.</p>
+    </div>
+    <nav aria-label="Links">
+      <a href="https://github.com/meghsohor/meghtv" target="_blank" rel="noopener">Source on GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
