@@ -7158,18 +7158,6 @@
     ]
   },
   {
-    "id": "black.ru@HD",
-    "name": ".black HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a0ac/index.m3u8"
-    ]
-  },
-  {
     "id": "Russia1.ru@Plus1",
     "name": "Russia-1 +1 (1080p)",
     "country": "RU",

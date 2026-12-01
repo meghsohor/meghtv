@@ -876,16 +876,6 @@
     ]
   },
   {
-    "id": "RaaviTV.pk@SD",
-    "name": "Raavi TV (576p) [Not 24/7]",
-    "country": "PK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://116.90.120.149:8000/play/a01f/index.m3u8"
-    ]
-  },
-  {
     "id": "Rohi.pk@SD",
     "name": "Rohi (576p)",
     "country": "PK",

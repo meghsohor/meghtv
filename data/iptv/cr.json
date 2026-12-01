@@ -667,20 +667,6 @@
     ]
   },
   {
-    "id": "Teletica7.cr@SD",
-    "name": "Teletica 7 (720p) [Not 24/7]",
-    "country": "CR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://181.119.177.253:8000/play/a0da",
-      "https://cdn01.teletica.com/TeleticaLiveStream/Stream/playlist_dvr.m3u8",
-      "http://190.61.101.11:7050/play/a07t/index.m3u8"
-    ]
-  },
-  {
     "id": "TicaVision.cr@SD",
     "name": "TicaVision (1080p)",
     "country": "CR",
@@ -690,18 +676,6 @@
     "visible": true,
     "urls": [
       "https://5eac7b031d945.streamlock.net/TICAVISION/TICAVISION/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TigoSports.cr@SD",
-    "name": "Tigo Sports (720p) [Geo-blocked]",
-    "country": "CR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/akamaissh101/ssh101/livetigocr/playlist.m3u8"
     ]
   },
   {

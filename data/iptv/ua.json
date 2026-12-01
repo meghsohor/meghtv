@@ -2243,5 +2243,17 @@
     "urls": [
       "https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
     ]
+  },
+  {
+    "id": "TV7Kharkiv.ua@SD",
+    "name": "TV7 Kharkiv (576p)",
+    "country": "UA",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
+    ]
   }
 ]

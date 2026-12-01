@@ -845,5 +845,65 @@
     "urls": [
       "http://213.91.179.28:8000/play/a05r"
     ]
+  },
+  {
+    "id": "DiemaSport.bg@SD",
+    "name": "Diema Sport (1080p)",
+    "country": "BG",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn.bulgariatv.workers.dev/diemasport.m3u8"
+    ]
+  },
+  {
+    "id": "Live7TV.bg@SD",
+    "name": "Live 7 TV (720p) [Geo-blocked]",
+    "country": "BG",
+    "categories": [
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/df7ffb5d-c132-47c2-9bf4-3adaa96fdf5a/index.m3u8"
+    ]
+  },
+  {
+    "id": "Kanal0.bg@SD",
+    "name": "Kanal 0",
+    "country": "BG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://old.rn-tv.com/k0/stream.m3u8"
+    ]
+  },
+  {
+    "id": "TVShumen.bg@SD",
+    "name": "TV Shumen",
+    "country": "BG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://109.104.223.124/hls/stream1.m3u8"
+    ]
+  },
+  {
+    "id": "TV1.bg@SD",
+    "name": "TV 1 (720p) [Geo-blocked]",
+    "country": "BG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv1.cloudcdn.bg/temp/livestream.m3u8"
+    ]
   }
 ]

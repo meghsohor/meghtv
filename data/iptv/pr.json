@@ -1,18 +1,5 @@
 [
   {
-    "id": "AmericaTeVe.pr@SD",
-    "name": "América TeVé (1080p)",
-    "country": "PR",
-    "categories": [
-      "general",
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.gideo.video/americateve2/master.m3u8"
-    ]
-  },
-  {
     "id": "BuenaTV.pr@SD",
     "name": "Buena TV (1080p)",
     "country": "PR",

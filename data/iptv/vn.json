@@ -230,19 +230,6 @@
     ]
   },
   {
-    "id": "HTV4.vn@SD",
-    "name": "HTV4 (1080p)",
-    "country": "VN",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=9",
-      "https://dethich.pw/htv4/index.m3u8"
-    ]
-  },
-  {
     "id": "HTVSports.vn@SD",
     "name": "HTV Sports (1080p)",
     "country": "VN",
@@ -788,19 +775,6 @@
     "urls": [
       "https://freem3u.xyz/api/live/play.m3u8?vid=190",
       "https://dethich.pw/htv1/index.m3u8"
-    ]
-  },
-  {
-    "id": "HTV2.vn@SD",
-    "name": "HTV2 (720p)",
-    "country": "VN",
-    "categories": [
-      "entertainment",
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dethich.pw/htv2/index.m3u8"
     ]
   },
   {

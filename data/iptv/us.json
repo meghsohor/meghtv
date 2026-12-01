@@ -6292,21 +6292,6 @@
     ]
   },
   {
-    "id": "Telemundo.us@WKAQTV",
-    "name": "WKAQ-DT1 (Telemundo PR) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8",
-      "http://38.107.110.140:61400/play/a07a/index.m3u8",
-      "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_720.m3u8",
-      "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8"
-    ]
-  },
-  {
     "id": "MMATV.us@SD",
     "name": "MMA-TV (576p)",
     "country": "US",
@@ -10408,18 +10393,6 @@
     ]
   },
   {
-    "id": "LifetimeMovies.us@East",
-    "name": "Lifetime Movies (1080p)",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/USA_LMN/index.m3u8"
-    ]
-  },
-  {
     "id": "LifevisionTV.us@SD",
     "name": "LifevisionTV (406p) [Not 24/7]",
     "country": "US",
@@ -10784,18 +10757,6 @@
     ]
   },
   {
-    "id": "MLBStrikeZone.us@SD",
-    "name": "MLB Strike Zone (720p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/USA_MLB_STRIKE_ZONE/index.m3u8"
-    ]
-  },
-  {
     "id": "MohabatTV.us@SD",
     "name": "Mohabat TV (540p)",
     "country": "US",
@@ -10892,18 +10853,6 @@
     ]
   },
   {
-    "id": "MSG.us@SD",
-    "name": "MSG (720p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/USA_MSG/index.m3u8"
-    ]
-  },
-  {
     "id": "MTV.us@East",
     "name": "MTV (1080p)",
     "country": "US",
@@ -10914,18 +10863,6 @@
     "urls": [
       "http://23.237.104.106:8080/USA_MTV/index.m3u8",
       "http://198.58.104.90:8989/mtv/index.m3u8"
-    ]
-  },
-  {
-    "id": "MTV2.us@East",
-    "name": "MTV2 (720p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://198.58.104.90:8989/mtv2/index.m3u8"
     ]
   },
   {
@@ -11039,18 +10976,6 @@
     ]
   },
   {
-    "id": "NationalGeographic.us@HDEast",
-    "name": "National Geographic HD East (720p)",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://198.58.104.90:8989/natgeo/index.m3u8"
-    ]
-  },
-  {
     "id": "NationalGeographicLatinAmerica.us@Panregional",
     "name": "National Geographic Latin America (1080p)",
     "country": "US",
@@ -11066,18 +10991,6 @@
       "https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8",
       "http://181.78.79.131:8000/play/a0pt",
       "http://181.119.66.28:8081/NATGEO-HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "NationalGeographicWild.us@HDEast",
-    "name": "National Geographic Wild HD East (720p)",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://198.58.104.90:8989/natgeowild/index.m3u8"
     ]
   },
   {
@@ -11170,18 +11083,6 @@
     "visible": true,
     "urls": [
       "http://stream.cammonitorplus.net/1800/index.m3u8"
-    ]
-  },
-  {
-    "id": "Telemundo.us@KNSD",
-    "name": "NBC West (San Diego) (1080p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://nbculocallive.akamaized.net/hls/live/2037098/sandiego/stream1/master.m3u8"
     ]
   },
   {
@@ -12525,18 +12426,6 @@
     ]
   },
   {
-    "id": "StarzCinema.us@East",
-    "name": "Starz Cinema (720p)",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/USA_STARZ_CINEMA/index.m3u8"
-    ]
-  },
-  {
     "id": "StarzComedy.us@East",
     "name": "Starz Comedy (1080p)",
     "country": "US",
@@ -12767,20 +12656,6 @@
     "visible": true,
     "urls": [
       "http://190.60.46.156:8089/TELEMUNDO/index.m3u8"
-    ]
-  },
-  {
-    "id": "Telemundo.us@West",
-    "name": "Telemundo West (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.5.117.57:8900/play/a058/index.m3u8",
-      "http://168.228.44.241:9997/play/a07g/index.m3u8",
-      "http://181.119.108.43:9001/play/a044/index.m3u8"
     ]
   },
   {
@@ -13765,18 +13640,6 @@
     ]
   },
   {
-    "id": "Telemundo.us@WCAU",
-    "name": "WCAU-DT1 (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d368vp0qqzvkid.cloudfront.net/11603/88889705/hls/master.m3u8?ads.xumo_channelId=88889705a&ads.xumo_ifaType=&ads.xumo_providerId=3819&ads.xumo_providerName=NBCNPHI"
-    ]
-  },
-  {
     "id": "WeatherNation.us@SD",
     "name": "WeatherNation (1080p)",
     "country": "US",
@@ -14145,18 +14008,6 @@
       "https://d1q60ra9vxbqm1.cloudfront.net/playlist.m3u8",
       "https://amg00327-coxmediagroup-wsocbreakingnews-vizious-ni1pz.amagi.tv/playlist/amg00327-coxmediagroup-wsocbreakingnews-vizious/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/d864a20b-85bb-41bc-8fbe-6c9d8a88a32d/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WTNH",
-    "name": "WTNH-DT1 (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tkx.mp.lura.live/rest/v2/mcp/video/11135425.m3u8?anvack=pDKqMLyG9pVqMkSYRJHWu3XROjAlvR6z&eud=1iqQ+zazzEobWIhmmj6bA8STRJm4HceYQApO7QYBvy9BTps0KI7LuXGD4KK7RLtBTyO8KsbFw40vgX8hrw+xqw=="
     ]
   },
   {
@@ -14585,18 +14436,6 @@
     ]
   },
   {
-    "id": "Telemundo.us@WTMOCD",
-    "name": "WTMO-CD 31.1 (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8"
-    ]
-  },
-  {
     "id": "DiyaTV.us@SD",
     "name": "Diya TV (1080p)",
     "country": "US",
@@ -14842,18 +14681,6 @@
     "visible": true,
     "urls": [
       "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065"
-    ]
-  },
-  {
-    "id": "Telemundo.us@EastHD",
-    "name": "Telemundo East HD (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8"
     ]
   },
   {
@@ -15464,37 +15291,40 @@
   },
   {
     "id": "ABCNewsLive3.us@SD",
-    "name": "ABC News Live 3 (720p)",
+    "name": "ABC News Live 3 (1080p)",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
       "https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8"
     ]
   },
   {
     "id": "ABCNewsLive4.us@SD",
-    "name": "ABC News Live 4 (720p)",
+    "name": "ABC News Live 4 (1080p)",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
       "https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8"
     ]
   },
   {
     "id": "ABCNewsLive5.us@SD",
-    "name": "ABC News Live 5 (720p)",
+    "name": "ABC News Live 5 (1080p)",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
       "https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8"
     ]
   },
@@ -18154,18 +17984,6 @@
     "visible": true,
     "urls": [
       "https://jk3lzkn4lw79-hls-live.5centscdn.com/VTN2/bcaafe9ad8d42834b08e762ac58596b8.sdp/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WBBJTV",
-    "name": "WBBJ (Jackson TN) (432p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dai.google.com/linear/hls/event/HZ3JdLVcQ463l3b1BLXmmQ/master.m3u8"
     ]
   },
   {
@@ -21861,30 +21679,6 @@
     ]
   },
   {
-    "id": "ABC.us@WSYX",
-    "name": "ABC 6 Columbus OH (WSYX) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-689.frequency.stream/dist/stirr/689/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WJLATV",
-    "name": "ABC 7 Washington DC (WJLA) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-681.frequency.stream/dist/stirr/681/hls/master/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ABC.us@WDIODT",
     "name": "ABC 10 Duluth MN (WDIO) (1080p)",
     "country": "US",
@@ -21894,30 +21688,6 @@
     "visible": true,
     "urls": [
       "https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WLOS",
-    "name": "ABC 13 Asheville NC (WLOS) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-695.frequency.stream/dist/stirr/695/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WPDETV",
-    "name": "ABC 15 Myrtle Beach FL (WPDE) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-696.frequency.stream/dist/stirr/696/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -21954,18 +21724,6 @@
     "visible": true,
     "urls": [
       "https://linear-701.frequency.stream/dist/stirr/701/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CBS.us@WKRCTV",
-    "name": "CBS 12 Cincinnati OH (WKRC) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-691.frequency.stream/dist/stirr/691/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -22177,30 +21935,6 @@
     ]
   },
   {
-    "id": "ABC.us@KOATTV",
-    "name": "ABC 7 Albuquerque NM (KOAT) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/2dba5dd9-4097-45e3-b169-56735cc48476/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WMURTV",
-    "name": "ABC 9 Manchester NH (WMUR-TV) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/b77ffe96-c5d1-43a7-8687-306ff244d725/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ABC.us@KGUNTV",
     "name": "ABC 9 Tucson AZ (KGUN) (720p)",
     "country": "US",
@@ -22224,18 +21958,6 @@
     "urls": [
       "https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/1a352414-3a30-4f42-b14b-c091d02a5e45/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ABC.us@WISNTV",
-    "name": "ABC 12 Milwaukee WI (WISN) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/ec903a48-3638-4d0b-ac89-813e147bca58/playlist.m3u8"
     ]
   },
   {
@@ -23873,19 +23595,6 @@
     "visible": true,
     "urls": [
       "http://tvsen7.aynascope.net/teennick/index.m3u8"
-    ]
-  },
-  {
-    "id": "ESPNExtraLatinAmerica.us@Argentine",
-    "name": "ESPN Extra Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.mpd",
-      "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.mpd?"
     ]
   },
   {
@@ -26499,6 +26208,30 @@
     "visible": true,
     "urls": [
       "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8"
+    ]
+  },
+  {
+    "id": "LostCartoonTreasures.us@SD",
+    "name": "Lost Cartoon Treasures (480p)",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8"
+    ]
+  },
+  {
+    "id": "ToonTime.us@SD",
+    "name": "Toon Time (576p)",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
     ]
   }
 ]

@@ -1160,6 +1160,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://j78dp856lq5r-hls-live.5centscdn.com/garshom/a3c0896531ed91d3470e8328ceeea5c9.sdp/playlist.m3u8",
       "https://og2qd3aal7an-hls-live.5centscdn.com/garshomtv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8"
     ]
   },
@@ -1547,19 +1548,6 @@
       "http://dvr2.kablova.tv/MTV/index.m3u8",
       "https://shift03.isp.bg/MTVEurope/index.m3u8",
       "http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/12055/index.m3u8"
-    ]
-  },
-  {
-    "id": "Nickelodeon.uk@SD",
-    "name": "Nickelodeon",
-    "country": "UK",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://93.186.201.93/stream/397/index.m3u8",
-      "http://tvsen7.aynascope.net/nicklodean/index.m3u8"
     ]
   },
   {
@@ -3281,30 +3269,6 @@
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/DAZN_3/index.m3u8"
-    ]
-  },
-  {
-    "id": "DAZN4.uk@Portugal",
-    "name": "DAZN 4 (540p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/DAZN_4/index.m3u8"
-    ]
-  },
-  {
-    "id": "DAZN5.uk@Portugal",
-    "name": "DAZN 5 (720p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/DAZN_5/index.m3u8"
     ]
   },
   {

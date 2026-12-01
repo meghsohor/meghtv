@@ -179,6 +179,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd",
       "https://ert-live.ascdn.broadpeak.io/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8"
     ]
   },

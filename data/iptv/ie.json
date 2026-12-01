@@ -163,5 +163,17 @@
     "urls": [
       "http://41.180.140.146:4200/bysid/2106"
     ]
+  },
+  {
+    "id": "SkySportsNews.ie@SD",
+    "name": "Sky Sports News (720p)",
+    "country": "IE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://92.118.39.47:8081/skyarena/index.m3u8"
+    ]
   }
 ]

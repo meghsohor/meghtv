@@ -21,7 +21,8 @@
     "visible": true,
     "urls": [
       "http://90.183.52.46:4000/play/a04a/index.m3u8",
-      "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8"
+      "https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8",
+      "http://103.165.207.108:8000/play/a01q/index.m3u8"
     ]
   },
   {

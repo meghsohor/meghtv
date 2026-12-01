@@ -301,5 +301,17 @@
     "urls": [
       "https://ams-2629.antmedia.cloud/LiveApp/streams/spark2026_adaptive.m3u8"
     ]
+  },
+  {
+    "id": "KBSTV.ug@SD",
+    "name": "KBS TV (1080p) [Geo-blocked]",
+    "country": "UG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://kbstv.co.ug/live/abr/master.m3u8"
+    ]
   }
 ]

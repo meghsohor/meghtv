@@ -98,13 +98,14 @@
   },
   {
     "id": "ART.gr@SD",
-    "name": "ART (1080p)",
+    "name": "ART (480p)",
     "country": "GR",
     "categories": [
       "culture"
     ],
     "visible": true,
     "urls": [
+      "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
       "https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8"
     ]
   },
@@ -350,7 +351,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8"
+      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8",
+      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.mpd"
     ]
   },
   {
@@ -367,13 +369,14 @@
   },
   {
     "id": "EuroTV.gr@SD",
-    "name": "Euro TV (432p)",
+    "name": "Euro TV (480p)",
     "country": "GR",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://183.giatvcdn.com/ssh101/ssh101/eurotvlive/playlist.m3u8",
       "https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8"
     ]
   },
@@ -841,6 +844,67 @@
     "visible": true,
     "urls": [
       "http://194.156.236.36/stream/13/index.m3u8"
+    ]
+  },
+  {
+    "id": "ERTKids.gr@HD",
+    "name": "ERT Kids (1080p) [Geo-blocked]",
+    "country": "GR",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd"
+    ]
+  },
+  {
+    "id": "MegaNews.gr@HD",
+    "name": "Mega News (720p)",
+    "country": "GR",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "OpenTV.gr@HD",
+    "name": "Open TV HD (720p)",
+    "country": "GR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HlektraTV.gr@SD",
+    "name": "Hlektra TV (1080p)",
+    "country": "GR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://183.giatvcdn.com/giatv/giatv-hlektratv/hlektratv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "EpsilonTV.gr@SD",
+    "name": "Epsilon TV (1080p)",
+    "country": "GR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://neon.streams.gr:8081/epsilontv/index.m3u8"
     ]
   }
 ]

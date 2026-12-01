@@ -287,18 +287,6 @@
     ]
   },
   {
-    "id": "TCSPlus.sv@SD",
-    "name": "TCS+ (480p) [Not 24/7]",
-    "country": "SV",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://telecorporacion.cdn.vustreams.com/live/19b307cf-3f2d-44cb-bce6-0fd65365c56a/live.isml/live.m3u8"
-    ]
-  },
-  {
     "id": "TribunaTV.sv@SD",
     "name": "TribunaTV (720p) [Not 24/7]",
     "country": "SV",
@@ -411,19 +399,6 @@
     ]
   },
   {
-    "id": "Canal4.sv@SD",
-    "name": "Canal 4 (1080p)",
-    "country": "SV",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://168.228.44.241:9999/play/a042/index.m3u8",
-      "http://45.5.118.188:8000/play/a00j/index.m3u8"
-    ]
-  },
-  {
     "id": "CanalTRV.sv@SD",
     "name": "Canal TRV (576p)",
     "country": "SV",
@@ -493,6 +468,20 @@
     "visible": true,
     "urls": [
       "http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8"
+    ]
+  },
+  {
+    "id": "TLPlus.sv@HD",
+    "name": "TL+ (1080p)",
+    "country": "SV",
+    "categories": [
+      "animation",
+      "series",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
     ]
   }
 ]

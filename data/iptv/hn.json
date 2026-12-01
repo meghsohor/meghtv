@@ -677,18 +677,6 @@
     ]
   },
   {
-    "id": "Telecadena7y4.hn@SD",
-    "name": "Telecadena 7 y 4 (576p)",
-    "country": "HN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.167.2.101:8000/play/a07n/index.m3u8"
-    ]
-  },
-  {
     "id": "Teleceiba.hn@SD",
     "name": "Teleceiba (1080p)",
     "country": "HN",

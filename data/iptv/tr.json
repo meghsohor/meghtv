@@ -1903,6 +1903,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
       "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8"
     ]
   },
@@ -1965,18 +1966,6 @@
     "urls": [
       "https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8",
       "https://ca-rt.onetv.app/gempixel/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMSport.tr@SD",
-    "name": "GEM Sport",
-    "country": "TR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/live/IR+-+GEM+Sport/chunks.m3u8"
     ]
   },
   {

@@ -1234,19 +1234,6 @@
     ]
   },
   {
-    "id": "AsiaExpressNonStop.ro@SD",
-    "name": "Asia Express NonStop (576p)",
-    "country": "RO",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8",
-      "https://live4dai.antenaplay.ro/live2_sport05/live2_sport05_600k.m3u8"
-    ]
-  },
-  {
     "id": "RomaniaTV.ro@SD",
     "name": "Romania TV (576p)",
     "country": "RO",
@@ -2163,19 +2150,6 @@
     ]
   },
   {
-    "id": "FormulaAcademyAntenaPlay.ro@SD",
-    "name": "Formula Academy AntenaPlay (576p) [Not 24/7]",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream1.antenaplay.ro/promo/f1-academy-las-vegas-20-2211/chunklist.m3u8",
-      "https://stream1.antenaplay.ro/promo/f1-academy-las-vegas-general-2026/chunklist.m3u8"
-    ]
-  },
-  {
     "id": "NBAAntenaPlay.ro@SD",
     "name": "NBA AntenaPlay (576p)",
     "country": "RO",
@@ -2735,6 +2709,78 @@
     "visible": true,
     "urls": [
       "http://89.38.8.130:39419"
+    ]
+  },
+  {
+    "id": "FoodNetwork.ro@SD",
+    "name": "Food Network (576i)",
+    "country": "RO",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8"
+    ]
+  },
+  {
+    "id": "CrimePlusInvestigation.ro@SD",
+    "name": "Crime + Investigation",
+    "country": "RO",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/crymeinv2/usergen9o4n2srnd.m3u8"
+    ]
+  },
+  {
+    "id": "AlbaCarolinaTV.ro@SD",
+    "name": "Alba Carolina TV (1080p)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://twitch.n4ri.xyz/albacarolinatv/index.m3u8"
+    ]
+  },
+  {
+    "id": "ArdealTV.ro@SD",
+    "name": "Ardeal TV",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://kick.n4ri.xyz/ardealtv/index.m3u8"
+    ]
+  },
+  {
+    "id": "GorjTV.ro@SD",
+    "name": "Gorj TV (720p)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://kick.n4ri.xyz/gorjtvlive247/index.m3u8"
+    ]
+  },
+  {
+    "id": "SalajeanulINFO.ro@SD",
+    "name": "Salajeanul INFO (720p)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8"
     ]
   }
 ]
