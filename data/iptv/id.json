@@ -244,16 +244,16 @@
   },
   {
     "id": "BNChannel.id@SD",
-    "name": "BN Channel (1080p)",
+    "name": "BN Channel (720p)",
     "country": "ID",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://ikitv.sqn.at:8000/play/a01l/index.m3u8",
       "https://flv.intechmedia.net/live/ch112.m3u8",
-      "http://175.158.57.130:8888/stream/channelid/1402218159"
+      "http://175.158.57.130:8888/stream/channelid/1402218159",
+      "http://ikitv.sqn.at:8000/play/a01l/index.m3u8"
     ]
   },
   {
@@ -705,8 +705,8 @@
     "visible": true,
     "urls": [
       "https://wahyu1ptv.pages.dev/MDTV-HD.m3u8",
-      "http://ikitv.sqn.at:8000/play/a044/index.m3u8",
-      "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8"
+      "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8",
+      "http://ikitv.sqn.at:8000/play/a044/index.m3u8"
     ]
   },
   {
@@ -1131,14 +1131,14 @@
   },
   {
     "id": "SurauTV.id@SD",
-    "name": "Surau TV (720p)",
+    "name": "Surau TV",
     "country": "ID",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://ikitv.sqn.at:8000/play/a00l/index.m3u8",
       "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8",
-      "https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8"
+      "https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8",
+      "http://ikitv.sqn.at:8000/play/a00l/index.m3u8"
     ]
   },
   {
@@ -1994,30 +1994,6 @@
     ]
   },
   {
-    "id": "ANTV.id@HD",
-    "name": "ANTV HD (480p)",
-    "country": "ID",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://proxy-v.rctiplus.id/live/web/antv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Galaxy.id@SD",
-    "name": "Galaxy (720p)",
-    "country": "ID",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://proxy-v.rctiplus.id/live/web/galaxy/index.m3u8"
-    ]
-  },
-  {
     "id": "GalaxyPremium.id@SD",
     "name": "Galaxy Premium (720p)",
     "country": "ID",
@@ -2027,18 +2003,6 @@
     "visible": true,
     "urls": [
       "https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8"
-    ]
-  },
-  {
-    "id": "IDXChannel.id@SD",
-    "name": "IDX Channel (720p)",
-    "country": "ID",
-    "categories": [
-      "business"
-    ],
-    "visible": true,
-    "urls": [
-      "https://proxy-v.rctiplus.id/live/web/idx/index.m3u8"
     ]
   },
   {

@@ -42,7 +42,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
+      "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8",
+      "https://novacasthd.com/hls/azatvhn/index.m3u8"
     ]
   },
   {
@@ -66,7 +67,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://servilive.com:3508/stream/play.m3u8"
+      "https://servilive.com:3508/stream/play.m3u8",
+      "https://novacasthd.com/hls/buendiamundo/index.m3u8"
     ]
   },
   {
@@ -287,7 +289,8 @@
     "visible": true,
     "urls": [
       "https://stream.radiosmundiales.com/hls/globotvhonduras/globotvhonduras.m3u8",
-      "https://panel.dattalive.com/8122/8122/playlist.m3u8"
+      "https://panel.dattalive.com/8122/8122/playlist.m3u8",
+      "https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8"
     ]
   },
   {
@@ -918,6 +921,78 @@
     "visible": true,
     "urls": [
       "https://tv.webmedialive.com/jmrtv/live/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "MulticableTVLasVegas.hn@SD",
+    "name": "Multicable TV Las Vegas (1080p)",
+    "country": "HN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8"
+    ]
+  },
+  {
+    "id": "MulticableTVMorazan.hn@SD",
+    "name": "Multicable TV Morazan (1080p)",
+    "country": "HN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8"
+    ]
+  },
+  {
+    "id": "MulticableTVRioLindo.hn@SD",
+    "name": "Multicable TV Rio Lindo (1080p)",
+    "country": "HN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://restreamer.multicable.hn/memfs/298ac7d0-10a0-4a8f-8bff-cb82c98eabd5.m3u8"
+    ]
+  },
+  {
+    "id": "MulticableTVSanAntonio.hn@SD",
+    "name": "Multicable TV San Antonio (1080p)",
+    "country": "HN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://restreamer.multicable.hn/memfs/f77566c6-2137-4447-96dd-4a5aa063a7fd.m3u8"
+    ]
+  },
+  {
+    "id": "UncionTV.hn@SD",
+    "name": "Uncion TV (1080p)",
+    "country": "HN",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://restreamer.multicable.hn/memfs/2846d90c-9817-4032-bf07-c1f8f4e54c4f.m3u8"
+    ]
+  },
+  {
+    "id": "EmanuelTV.hn@SD",
+    "name": "Emanuel TV (1080p)",
+    "country": "HN",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live2.teve.pro/live/emanueltv/index.m3u8"
     ]
   }
 ]

@@ -284,5 +284,17 @@
     "urls": [
       "https://hls.lulzy.eu/vbase_1080/index.m3u8"
     ]
+  },
+  {
+    "id": "VantageXmas.ee@SD",
+    "name": "Vantage Xmas",
+    "country": "EE",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls.lulzy.eu/vxmas_1080/index.m3u8"
+    ]
   }
 ]

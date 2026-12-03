@@ -183,17 +183,17 @@
   },
   {
     "id": "ZeeOne.uk@UK",
-    "name": "Zee One (1080p)",
+    "name": "Zee One",
     "country": "UK",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8",
       "https://87e3eec452134557a82da031f54a1899.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-fr_ZeeMagic/playlist.m3u8",
       "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8",
-      "https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9aZWVXb3JsZC0xX0hMUw/playlist.m3u8"
+      "https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9aZWVXb3JsZC0xX0hMUw/playlist.m3u8",
+      "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8"
     ]
   },
   {
@@ -249,10 +249,10 @@
     ],
     "visible": true,
     "urls": [
-      "https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8",
       "https://jmp2.uk/plu-66a10eeb46762a0008201e85.m3u8",
       "https://dv8lsrd8fecw9.cloudfront.net/master.m3u8",
-      "https://dy9gbyiaxw0rb.cloudfront.net/master.m3u8"
+      "https://dy9gbyiaxw0rb.cloudfront.net/master.m3u8",
+      "https://jmp2.uk/plu-64e50055286f6b000838c067.m3u8"
     ]
   },
   {
@@ -332,15 +332,15 @@
   },
   {
     "id": "DAZNCombat.uk@SD",
-    "name": "DAZN Combat",
+    "name": "DAZN Combat (684p)",
     "country": "UK",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8",
       "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
+      "https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8",
       "https://jmp2.uk/plu-648056f0f77b61000828f1ba.m3u8",
       "https://jmp2.uk/plu-64805755536e0c0008a19fa1.m3u8"
     ]
@@ -3615,30 +3615,6 @@
     ]
   },
   {
-    "id": "BBCEarth.uk@Asia",
-    "name": "BBC Earth Asia (720p)",
-    "country": "UK",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://proxy-v.rctiplus.id/live/web/bbcearth/index.m3u8"
-    ]
-  },
-  {
-    "id": "BBCNews.uk@AsiaPacific",
-    "name": "BBC News Asia Pacific (480p)",
-    "country": "UK",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://proxy-v.rctiplus.id/live/web/bbcworld/index.m3u8"
-    ]
-  },
-  {
     "id": "AMCEurope.uk@Romania",
     "name": "AMC Europe Romania (576i)",
     "country": "UK",
@@ -3734,6 +3710,18 @@
     "visible": true,
     "urls": [
       "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8"
+    ]
+  },
+  {
+    "id": "DisneyChannelEMEA.uk@SD",
+    "name": "Disney Channel EMEA (576p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://5.57.74.130/Disney/index.m3u8"
     ]
   }
 ]

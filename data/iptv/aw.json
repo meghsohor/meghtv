@@ -32,7 +32,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8"
+      "https://rtmpcontrol.com:1936/balchitv/balchitv/playlist.m3u8",
+      "https://rtmpcontrol.com:1936/balchitv-1/ngrp:balchitv-1_all/playlist.m3u8"
     ]
   },
   {

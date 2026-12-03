@@ -50,16 +50,16 @@
   },
   {
     "id": "RealMadridTV.es@SD",
-    "name": "Realmadrid TV (720p)",
+    "name": "Real Madrid TV (1080p)",
     "country": "ES",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "https://jmp2.uk/plu-63dac28760bc8f0008a7654b.m3u8",
       "http://90.163.85.113:8093/stream/26/index.m3u8",
-      "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8"
+      "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
+      "https://jmp2.uk/plu-63dac28760bc8f0008a7654b.m3u8"
     ]
   },
   {
@@ -1440,7 +1440,7 @@
   },
   {
     "id": "La2.es@SD",
-    "name": "La 2 (1080p)",
+    "name": "La 2 (720p)",
     "country": "ES",
     "categories": [
       "general",
@@ -1448,9 +1448,9 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8",
       "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-      "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8"
+      "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
+      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8"
     ]
   },
   {
@@ -3172,15 +3172,15 @@
   },
   {
     "id": "Boing.es@SD",
-    "name": "Boing (1080p)",
+    "name": "Boing",
     "country": "ES",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8",
-      "http://digisat.ddns.net:4022/udp/239.0.5.177:8208"
+      "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
+      "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8"
     ]
   },
   {

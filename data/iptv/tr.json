@@ -264,17 +264,17 @@
   },
   {
     "id": "BloombergHT.tr@SD",
-    "name": "Bloomberg HT (720p)",
+    "name": "Bloomberg HT",
     "country": "TR",
     "categories": [
       "business"
     ],
     "visible": false,
     "urls": [
-      "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
       "http://193.123.61.120:3000/kanal/bloomberght",
       "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
-      "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8"
+      "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8",
+      "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8"
     ]
   },
   {
@@ -1124,19 +1124,6 @@
     ]
   },
   {
-    "id": "NationalGeographic.tr@SD",
-    "name": "National Geographic",
-    "country": "TR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://nord.ayakkabiparti.lol/natgeo/index.m3u8",
-      "https://saran-live.ercdn.net/natgeohd/index.m3u8"
-    ]
-  },
-  {
     "id": "NationalGeographicWild.tr@SD",
     "name": "National Geographic Wild (1080p) [Geo-blocked]",
     "country": "TR",
@@ -1663,15 +1650,15 @@
   },
   {
     "id": "TRTMuzik.tr@SD",
-    "name": "TRT Muzik (1080p)",
+    "name": "TRT Müzik (720p)",
     "country": "TR",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
-      "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
+      "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8"
     ]
   },
   {

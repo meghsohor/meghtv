@@ -33,7 +33,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8"
+      "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8",
+      "https://bamlive.tv/hls/bamtv.m3u8"
     ]
   },
   {

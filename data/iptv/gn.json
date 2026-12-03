@@ -70,5 +70,53 @@
     "urls": [
       "https://broadlio.com/hls/tv/kaback-tv.m3u8"
     ]
+  },
+  {
+    "id": "IBMSoulTV.gn@SD",
+    "name": "IBM Soul TV (1080p)",
+    "country": "GN",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://playtv4k.live/live/ibmsoultv/index.m3u8"
+    ]
+  },
+  {
+    "id": "GMDTV.gn@SD",
+    "name": "GMD TV (1080p)",
+    "country": "GN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://srv1964792.hstgr.cloud/tv/index.m3u8"
+    ]
+  },
+  {
+    "id": "CaviTV.gn@SD",
+    "name": "Cavi TV (1080p)",
+    "country": "GN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://broadlio.com/hls/tv/cavi-tv.m3u8"
+    ]
+  },
+  {
+    "id": "GuineeTV1.gn@SD",
+    "name": "Guinee TV1 (1080p)",
+    "country": "GN",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://playtv4k.live/live/gtv1/index.m3u8"
+    ]
   }
 ]

@@ -565,7 +565,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8"
+      "https://5f700d5b2c46f.streamlock.net/canal22/canal22/playlist.m3u8",
+      "https://media.cdnvid.com/public/7c3g8h159tip.m3u8"
     ]
   },
   {
@@ -2436,6 +2437,28 @@
     "visible": true,
     "urls": [
       "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8"
+    ]
+  },
+  {
+    "id": "SionTV.ar@SD",
+    "name": "Sion TV (1080p)",
+    "country": "AR",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.streamcasthd.com:3536/live/siontvlive.m3u8"
+    ]
+  },
+  {
+    "id": "TelpinTVCanal2HD.ar@SD",
+    "name": "Telpin TV Canal 2 HD (1080p)",
+    "country": "AR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8"
     ]
   }
 ]

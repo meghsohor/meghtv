@@ -2089,8 +2089,8 @@
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8",
       "http://5.180.164.197:8080/ZDFNEO/index.m3u8",
-      "http://178.27.12.3:9981/stream/channelid/1351813628?profile=pass",
-      "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8"
+      "https://zdf-hls-16.akamaized.net/hls/live/2016499/de/high/master.m3u8",
+      "http://178.27.12.3:9981/stream/channelid/1351813628?profile=pass"
     ]
   },
   {
@@ -5081,6 +5081,18 @@
     "visible": true,
     "urls": [
       "http://46.244.99.71:8181/stream/18/index.m3u8"
+    ]
+  },
+  {
+    "id": "DisneyTV.de@SD",
+    "name": "Disney TV (576p)",
+    "country": "DE",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://s6.hopslan.com/disneyX/index.m3u8"
     ]
   }
 ]

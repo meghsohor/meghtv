@@ -480,13 +480,14 @@
   },
   {
     "id": "PROTVNews.ro@SD",
-    "name": "PROTV News",
+    "name": "PROTV News (1080p) [Geo-blocked]",
     "country": "RO",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist-live_fullhd.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-voyo-news/live_fullhd?offsetSeconds=0",
       "https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0"
     ]
@@ -1072,6 +1073,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://91.235.165.117:8001/play/a08s/index.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv/live_fullhd?offsetSeconds=0",
       "http://eb4b8dcf.kablakaka.ru/iptv/3KZ2W9GEEY49ZV/6997/index.m3u8"
     ]
@@ -1104,13 +1106,14 @@
   },
   {
     "id": "AcasaGold.ro@SD",
-    "name": "Acasa Gold (1080p)",
+    "name": "Acasa Gold (576p)",
     "country": "RO",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://91.235.165.117:8002/play/a026/index.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-progold/live_fullhd?offsetSeconds=0",
       "http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6945/index.m3u8"
     ]
@@ -1254,12 +1257,13 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8",
       "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8"
     ]
   },
   {
     "id": "RadioRomaniaOlteniaCraiova.ro@SD",
-    "name": "Radio Romania Oltenia-Craiova (576p) [Not 24/7]",
+    "name": "Radio Romania Oltenia-Craiova (576p)",
     "country": "RO",
     "categories": [
       "general",
@@ -1267,6 +1271,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8",
       "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8"
     ]
   },
@@ -1318,11 +1323,12 @@
   },
   {
     "id": "PROTVInternational.ro@SD",
-    "name": "PRO TV International",
+    "name": "PRO TV International (576p)",
     "country": "RO",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://85.14.32.26:8800/udp/239.100.10.209:5000",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-international/live_fullhd?offsetSeconds=0"
     ]
   },
@@ -1338,13 +1344,14 @@
   },
   {
     "id": "Acasa.ro@SD",
-    "name": "Acasa (1080p)",
+    "name": "Acasa (576p)",
     "country": "RO",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://91.235.165.117:8002/play/a024/index.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-pro2/live_fullhd?offsetSeconds=0"
     ]
   },
@@ -1636,7 +1643,7 @@
   },
   {
     "id": "RadioRomaniaIasi.ro@SD",
-    "name": "Radio Romania Iasi (576i) [Not 24/7]",
+    "name": "Radio Romania Iasi (576p)",
     "country": "RO",
     "categories": [
       "general",
@@ -1644,17 +1651,8 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8",
       "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8"
-    ]
-  },
-  {
-    "id": "UTV.ro@HD",
-    "name": "UTV HD (1080i)",
-    "country": "RO",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/714.m3u8"
     ]
   },
   {
@@ -1722,13 +1720,14 @@
   },
   {
     "id": "MoozDance.ro@HD",
-    "name": "Mooz Dance HD (1080i) [Geo-blocked]",
+    "name": "Mooz Dance HD",
     "country": "RO",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
+      "http://91.235.165.117:8001/play/a07s/index.m3u8",
       "https://meta.vcdn.biz/bb45aeed3156b62f01b6ca222920d46b_megogo/live/hls/b/700_2500/u_sid/0/o/183161921/rsid/20877e0c-fb47-4c47-a29d-19fadadbccb7/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8"
     ]
   },
@@ -1890,11 +1889,12 @@
   },
   {
     "id": "Digi4K.ro@UHD",
-    "name": "Digi 4K (2160p) [Geo-blocked]",
+    "name": "Digi 4K (2160p)",
     "country": "RO",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://92.5.166.217:3000/direct/2467663593",
       "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5928.m3u8"
     ]
   },
@@ -1949,27 +1949,28 @@
   },
   {
     "id": "VoyoEvents.ro@SD",
-    "name": "Voyo Events (576i) [Not 24/7]",
+    "name": "Voyo Events [Not 24/7]",
     "country": "RO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
       "http://89.45.22.101:8011/play/a001/index.m3u8",
-      "http://89.45.22.101:8011/play/a002/index.m3u8"
+      "http://89.45.22.101:8011/play/a002/index.m3u8",
+      "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0"
     ]
   },
   {
     "id": "ShopOnTV.ro@SD",
-    "name": "Shop On TV (576i) [Geo-blocked]",
+    "name": "Shop On TV [Geo-blocked]",
     "country": "RO",
     "categories": [
       "shop"
     ],
     "visible": true,
     "urls": [
+      "https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8",
       "https://vs2131.vcdn.biz/07f4d8c8729f786dd1bb07d0512b71eb_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/f5e3c4b1-6357-466d-bf95-eb6bc5453333/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.160*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8"
     ]
   },
@@ -1983,19 +1984,6 @@
     "visible": true,
     "urls": [
       "https://live77cdn2.antenaplay.ro/live2_mireasadoi/live2_mireasadoi.m3u8"
-    ]
-  },
-  {
-    "id": "SportExtra.ro@HD",
-    "name": "Sport Extra HD",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://92.180.26.103/stream/93/index.m3u8",
-      "http://92.180.26.103:80/stream/93/index.m3u8"
     ]
   },
   {
@@ -2067,6 +2055,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/formula-1-las-vegas-20-2211/chunklist.m3u8"
     ]
@@ -2080,6 +2069,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-12-1411/chunklist.m3u8"
     ]
@@ -2145,6 +2135,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream1.antenaplay.ro/promo/formula-2-abu-dhabi-04-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/formula-2-qatar-27-2911/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/formula-2-qatar/chunklist.m3u8"
     ]
@@ -2781,6 +2772,52 @@
     "visible": true,
     "urls": [
       "https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8"
+    ]
+  },
+  {
+    "id": "RomanTV.ro@SD",
+    "name": "Roman TV (720p)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://twitch.n4ri.xyz/romantv__/index.m3u8"
+    ]
+  },
+  {
+    "id": "ProArena.ro@HD",
+    "name": "Pro Arena HD (1080p)",
+    "country": "RO",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8001/play/a082/index.m3u8"
+    ]
+  },
+  {
+    "id": "MoozHits.ro@SD",
+    "name": "Mooz Hits",
+    "country": "RO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8001/play/a06g/index.m3u8"
+    ]
+  },
+  {
+    "id": "MoozRo.ro@SD",
+    "name": "Mooz Ro!",
+    "country": "RO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8001/play/a06f/index.m3u8"
     ]
   }
 ]

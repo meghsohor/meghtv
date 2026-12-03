@@ -57,20 +57,20 @@
   },
   {
     "id": "Baywatch.us@US",
-    "name": "Baywatch (1080p)",
+    "name": "Baywatch",
     "country": "US",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
-      "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
       "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8",
-      "https://amg00145-fremantlemedian-baywatch-samsungnz-5bfqe.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungnz/playlist.m3u8",
       "https://amg00145-buzzr-bigballs-baywatch-rokuus-qq7iy.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-rokuus/playlist.m3u8",
       "https://pb-mubj6htj155c6.akamaized.net/Baywatch_SONO5.m3u8",
       "https://amg00145-buzzr-bigballs-baywatch-vizious-ky2ls.amagi.tv/playlist/amg00145-buzzr-bigballs-baywatch-vizious/playlist.m3u8",
       "https://baywatch-xumo.amagi.tv/playlist.m3u8",
+      "https://amg00145-fremantlemedian-baywatch-samsungau-gtsd6.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungau/playlist.m3u8",
+      "https://amg00145-fremantlemedian-baywatch-samsungnz-5bfqe.amagi.tv/playlist/amg00145-fremantlemedian-baywatch-samsungnz/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/9d1cd886-32b9-41ce-a7de-3babb46506aa/playlist.m3u8"
     ]
   },
@@ -312,8 +312,8 @@
       "https://jmp2.uk/plu-619e4833244e500007564d5a.m3u8",
       "https://amg00514-noseybaxterllc-nosey-cineverse-hvu5a.amagi.tv/playlist/amg00514-noseybaxterllc-nosey-cineverse/playlist.m3u8",
       "https://jmp2.uk/plu-5aec96ec5126c2157123c657.m3u8",
-      "https://wurlnosey.global.transmit.live/hls/678a8e220d785cafbf154147/v1/nosey_2/samsung_us/latest/main/hls/playlist.m3u8",
       "https://amg00514-amg00514c7-amgplt0022.playout.now3.amagi.tv/playlist.m3u8",
+      "https://wurlnosey.global.transmit.live/hls/678a8e220d785cafbf154147/v1/nosey_2/samsung_us/latest/main/hls/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/f111d6c2-02bf-45fb-9a90-2e55b18d9f70/playlist.m3u8"
     ]
   },
@@ -492,80 +492,80 @@
   },
   {
     "id": "Vevo2K.us@SD",
-    "name": "Vevo 2K (1080p)",
+    "name": "Vevo 2K",
     "country": "US",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
-      "https://amg00056-vevotv-vevo2kau-samsungnz-tamaq.amagi.tv/playlist/amg00056-vevotv-vevo2kau-samsungnz/playlist.m3u8",
       "https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8",
-      "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8"
+      "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8",
+      "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
+      "https://amg00056-vevotv-vevo2kau-samsungnz-tamaq.amagi.tv/playlist/amg00056-vevotv-vevo2kau-samsungnz/playlist.m3u8"
     ]
   },
   {
     "id": "Vevo70s.us@SD",
-    "name": "Vevo 70s (1080p)",
+    "name": "Vevo '70s",
     "country": "US",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
-      "https://amg00056-vevotv-vevo70saunz-samsungnz-lmeak.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungnz/playlist.m3u8",
       "https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8",
-      "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8"
+      "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8",
+      "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
+      "https://amg00056-vevotv-vevo70saunz-samsungnz-lmeak.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungnz/playlist.m3u8"
     ]
   },
   {
     "id": "Vevo80s.us@SD",
-    "name": "Vevo 80s (1080p)",
+    "name": "Vevo '80s",
     "country": "US",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
-      "https://amg00056-vevotv-vevo80saunz-samsungnz-96vhe.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungnz/playlist.m3u8",
       "https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8",
       "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8",
-      "https://amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv/playlist/amg00056-vevotv-vevo80s-vizious/playlist.m3u8"
+      "https://amg00056-vevotv-vevo80s-vizious-qj27c.amagi.tv/playlist/amg00056-vevotv-vevo80s-vizious/playlist.m3u8",
+      "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
+      "https://amg00056-vevotv-vevo80saunz-samsungnz-96vhe.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungnz/playlist.m3u8"
     ]
   },
   {
     "id": "Vevo90s.us@SD",
-    "name": "Vevo 90s (1080p)",
+    "name": "Vevo '90s",
     "country": "US",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
-      "https://amg00056-vevotv-vevo90saunz-samsungnz-mpus0.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungnz/playlist.m3u8",
       "https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8",
       "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8",
-      "https://amg00056-vevotv-vevo90s-vizious-j79s1.amagi.tv/playlist/amg00056-vevotv-vevo90s-vizious/playlist.m3u8"
+      "https://amg00056-vevotv-vevo90s-vizious-j79s1.amagi.tv/playlist/amg00056-vevotv-vevo90s-vizious/playlist.m3u8",
+      "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
+      "https://amg00056-vevotv-vevo90saunz-samsungnz-mpus0.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungnz/playlist.m3u8"
     ]
   },
   {
     "id": "VevoCountry.us@SD",
-    "name": "Vevo Country (1080p)",
+    "name": "Vevo Country",
     "country": "US",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
-      "https://amg00056-vevotv-vevocountryau-samsungnz-kcm6r.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungnz/playlist.m3u8",
       "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
       "https://pb-xrdbj9zdgm6ez.akamaized.net/Vevo_Country.m3u8",
-      "https://amg00056-vevotv-vevocountry-vizious-nxv37.amagi.tv/playlist/amg00056-vevotv-vevocountry-vizious/playlist.m3u8"
+      "https://amg00056-vevotv-vevocountry-vizious-nxv37.amagi.tv/playlist/amg00056-vevotv-vevocountry-vizious/playlist.m3u8",
+      "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
+      "https://amg00056-vevotv-vevocountryau-samsungnz-kcm6r.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungnz/playlist.m3u8"
     ]
   },
   {
@@ -577,12 +577,12 @@
     ],
     "visible": true,
     "urls": [
-      "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
       "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
-      "https://amg00056-vevotv-vevopopau-samsungnz-wa3bw.amagi.tv/playlist/amg00056-vevotv-vevopopau-samsungnz/playlist.m3u8",
       "https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8",
       "https://jmp2.uk/plu-5d93b635b43dd1a399b39eee.m3u8",
-      "https://d2n5ee9u100agb.cloudfront.net/Vevo_Pop.m3u8"
+      "https://d2n5ee9u100agb.cloudfront.net/Vevo_Pop.m3u8",
+      "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
+      "https://amg00056-vevotv-vevopopau-samsungnz-wa3bw.amagi.tv/playlist/amg00056-vevotv-vevopopau-samsungnz/playlist.m3u8"
     ]
   },
   {
@@ -594,9 +594,9 @@
     ],
     "visible": true,
     "urls": [
+      "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8",
       "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8",
-      "https://amg00056-vevotv-vevoretrorockau-samsungnz-nog2o.amagi.tv/playlist/amg00056-vevotv-vevoretrorockau-samsungnz/playlist.m3u8",
-      "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8"
+      "https://amg00056-vevotv-vevoretrorockau-samsungnz-nog2o.amagi.tv/playlist/amg00056-vevotv-vevoretrorockau-samsungnz/playlist.m3u8"
     ]
   },
   {
@@ -2281,8 +2281,8 @@
       "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8",
       "https://jmp2.uk/plu-611e71322f5f180007001dde.m3u8",
       "https://jmp2.uk/plu-5c6eeb85c05dfc257e5a50c4.m3u8",
-      "https://d3537vnymvfque.cloudfront.net/playlist.m3u8",
-      "https://amg01927-amg01927c6-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg01927-amg01927c6-amgplt0022/playlist.m3u8"
+      "https://amg01927-amg01927c6-amgplt0022.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg01927-amg01927c6-amgplt0022/playlist.m3u8",
+      "https://d3537vnymvfque.cloudfront.net/playlist.m3u8"
     ]
   },
   {
@@ -2359,10 +2359,10 @@
       "https://jmp2.uk/plu-657739fcb9adc40008fe02f4.m3u8",
       "https://jmp2.uk/plu-65788611a620e30008fe36ff.m3u8",
       "https://jmp2.uk/plu-5f6b54b9e67cf60007d4cef1.m3u8",
-      "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8",
       "https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8",
       "https://pb-mfmqu5e0fq1lb.akamaized.net/Duck_Dynasty.m3u8",
-      "https://amg00276-amg00276c2-vizio-us-4044.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg00276-amg00276c2-vizio-us-4044.playouts.now.amagi.tv/playlist.m3u8",
+      "https://amg00276-amg00276c2-rakuten-uk-3449.playouts.now.amagi.tv/playlist.m3u8"
     ]
   },
   {
@@ -2498,10 +2498,10 @@
     ],
     "visible": true,
     "urls": [
-      "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8",
       "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8",
       "https://jmp2.uk/plu-682b3932faaa60cd7dbf87b4.m3u8",
-      "https://jmp2.uk/plu-682b39defaaa60cd7dbfa5c3.m3u8"
+      "https://jmp2.uk/plu-682b39defaaa60cd7dbfa5c3.m3u8",
+      "https://jmp2.uk/plu-6582f8dadfed030008e5a93d.m3u8"
     ]
   },
   {
@@ -3393,11 +3393,11 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-6540ff4f7312a40008297b59.m3u8",
-      "https://7e5c93fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1RpbnlIb3VzZU5hdGlvbl9ITFM/playlist.m3u8",
       "https://adf47c43.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UaW55SG91c2VOYXRpb25fSExT/playlist.m3u8",
       "https://jmp2.uk/plu-601a0342dcf4370007566891.m3u8",
       "https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8",
-      "https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8"
+      "https://42bea5f2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVGlueUhvdXNlTmF0aW9uX0hMUw/playlist.m3u8",
+      "https://7e5c93fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1RpbnlIb3VzZU5hdGlvbl9ITFM/playlist.m3u8"
     ]
   },
   {
@@ -3678,8 +3678,8 @@
       "https://jmp2.uk/plu-6400bdb1219c4c00081751aa.m3u8",
       "https://jmp2.uk/plu-6400be67219c4c00081755d3.m3u8",
       "https://jmp2.uk/plu-661cf62d24e1d000087dae0d.m3u8",
-      "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8",
-      "https://jmp2.uk/plu-5e1f7e089f23700009d66303.m3u8"
+      "https://jmp2.uk/plu-5e1f7e089f23700009d66303.m3u8",
+      "https://langleyproductions-cops-2-eu.rakuten.wurl.tv/playlist.m3u8"
     ]
   },
   {
@@ -4881,15 +4881,15 @@
   },
   {
     "id": "BabyFirst.us@US",
-    "name": "Babyfirst",
+    "name": "BabyFirst (720p)",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8",
-      "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+      "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
+      "https://jmp2.uk/plu-5ebac49ce4dc8b00078b23bc.m3u8"
     ]
   },
   {
@@ -4938,8 +4938,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
-      "http://45.167.1.138:8000/play/a04i"
+      "http://45.167.1.138:8000/play/a04i",
+      "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8"
     ]
   },
   {
@@ -6655,8 +6655,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8",
-      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171"
+      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
+      "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8"
     ]
   },
   {
@@ -8848,9 +8848,9 @@
       "http://tvsen5.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disneyjr/index.m3u8",
-      "https://directv-iptv-player.vercel.app/api/stream?url=http://212.5.144.156:8080/disneyjr/tracks-v1a1/mono.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
       "http://212.5.144.156/disneyjr/index.m3u8",
+      "https://directv-iptv-player.vercel.app/api/stream?url=http://212.5.144.156:8080/disneyjr/tracks-v1a1/mono.m3u8",
       "https://tvnow.hostless.app/disney-junior.m3u8",
       "https://directv-iptv-player.vercel.app/api/stream?url=http%3A%2F%2F212.5.144.156%3A8080%2Fdisneyjr%2Ftracks-v1a1%2Fmono.m3u8"
     ]
@@ -8929,8 +8929,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8",
-      "https://cdn12.178.indevs.in/163189/dreamworks"
+      "https://cdn12.178.indevs.in/163189/dreamworks",
+      "http://nmk.ioapk.com:5050/4gtv-live017/index.m3u8"
     ]
   },
   {
@@ -11259,8 +11259,8 @@
       "https://newsmax-klowdtv.amagi.tv/playlist.m3u8",
       "https://jmp2.uk/plu-55b179af994403942f3061d6.m3u8",
       "https://amg00217-newsmax-newsmax-rokuus-dur76.amagi.tv/playlist.m3u8",
-      "https://newsmax-samsungus.amagi.tv/playlist.m3u8",
-      "https://newsmax-vizio.amagi.tv/playlist.m3u8"
+      "https://newsmax-vizio.amagi.tv/playlist.m3u8",
+      "https://newsmax-samsungus.amagi.tv/playlist.m3u8"
     ]
   },
   {
@@ -14143,43 +14143,6 @@
     ]
   },
   {
-    "id": "XITE90sThrowback.us@SD",
-    "name": "XITE 90's Throwback (1080p)",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8"
-    ]
-  },
-  {
-    "id": "XITENuevoLatino.us@SD",
-    "name": "XITE Nuevo Latino (1080p)",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d3bsgqzbpkrvbb.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-w288eaw03izg1/XITE_Nuevo_Latino.m3u8",
-      "https://amg01243-amg01243c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg01243-amg01243c41-amgplt0022/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "XITESiempreLatino.us@SD",
-    "name": "XITE Siempre Latino (1080p)",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d1xc25jm9e0l4b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xplkt8i7m24dc/XITE_Siempre_Latino.m3u8"
-    ]
-  },
-  {
     "id": "YahooFinance.us@SD",
     "name": "Yahoo! Finance (1080p)",
     "country": "US",
@@ -14658,17 +14621,17 @@
   },
   {
     "id": "AMCenEspanol.us@SD",
-    "name": "AMC en Espanol",
+    "name": "AMC en Espanol (1080p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://amc-amcespanol-1-us.lg.wurl.tv/playlist.m3u8",
       "https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8",
       "https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8",
-      "https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8"
+      "https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8",
+      "https://amc-amcespanol-1-us.lg.wurl.tv/playlist.m3u8"
     ]
   },
   {
@@ -15279,13 +15242,14 @@
   },
   {
     "id": "ABCNewsLive2.us@SD",
-    "name": "ABC News Live 2 (720p)",
+    "name": "ABC News Live 2 (1080p)",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8",
       "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8"
     ]
   },
@@ -16134,9 +16098,9 @@
     "visible": true,
     "urls": [
       "https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8",
-      "https://ebd6ee5f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZ19MYXdhbmRDcmltZV9ITFM/playlist_scte.m3u8",
       "https://cdn.lawandcrime.net/rewind/playlist.m3u8",
-      "https://d7fab335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGF3YW5kQ3JpbWUtMV9ITFM/playlist-absolute_scte_v2.m3u8"
+      "https://d7fab335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGF3YW5kQ3JpbWUtMV9ITFM/playlist-absolute_scte_v2.m3u8",
+      "https://ebd6ee5f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZ19MYXdhbmRDcmltZV9ITFM/playlist_scte.m3u8"
     ]
   },
   {
@@ -21352,15 +21316,15 @@
   },
   {
     "id": "KevinHartsLOLNetwork.us@SD",
-    "name": "LOL! Network (720p)",
+    "name": "LOL! Network (1080p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "comedy"
     ],
     "visible": true,
     "urls": [
-      "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8",
-      "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8",
+      "https://d1kt53vrikzr5o.cloudfront.net/v1/lol_lolnetwork_5/samsungheadend_us/latest/main/hls/playlist.m3u8"
     ]
   },
   {
@@ -26232,6 +26196,16 @@
     "visible": true,
     "urls": [
       "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8"
+    ]
+  },
+  {
+    "id": "RAVEspanol.us@SD",
+    "name": "RAV Espanol (720p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
     ]
   }
 ]

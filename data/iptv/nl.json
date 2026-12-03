@@ -52,20 +52,6 @@
     ]
   },
   {
-    "id": "XITE.nl@SD",
-    "name": "XITE (720p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://xite-rakuten.amagi.tv/playlist.m3u8",
-      "https://ms2.mx-cd.net/tv/226-1855782/XITE_NL.smil/playlist.m3u8",
-      "https://ms7.mx-cd.net/tv/226-1855782/XITE_NL.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "INTRAVEL.nl@Philippines",
     "name": "InTravel (1080p)",
     "country": "NL",
@@ -242,20 +228,6 @@
     "visible": true,
     "urls": [
       "http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "DisneyChannel.nl@SD",
-    "name": "Disney Channel (360p)",
-    "country": "NL",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://lb.iptvnetwork.net/ls28/10014/playlist.m3u8",
-      "http://86.87.15.10:8004/play/a02g/index.m3u8",
-      "http://185.77.12.179:9981/stream/channelid/2102298310?profile=pass"
     ]
   },
   {
@@ -1791,44 +1763,6 @@
     ]
   },
   {
-    "id": "XITEHits.nl@Germany",
-    "name": "XITE Hits Germany (1080p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d726x48n2pd5h.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-skxr1pazhltvp/XITE_Hits.m3u8"
-    ]
-  },
-  {
-    "id": "XITEHits.nl@UK",
-    "name": "XITE Hits UK (1080p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg01243-xitenetworksint-hitsuk-samsunguk-mvovq.amagi.tv/playlist/amg01243-xitenetworksint-hitsuk-samsunguk/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "XITERockxMetal.nl@US",
-    "name": "XITE Rock x Metal (1080p) [Geo-blocked]",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg01243-xite-amg01243c21-tcl-us-6483.playouts.now.amagi.tv/playlist.m3u8",
-      "https://jmp2.uk/plu-623a1b5188ecdc0007c9ef5a.m3u8",
-      "https://d198ro05q94rc4.cloudfront.net/XITE_Rock_On.m3u8"
-    ]
-  },
-  {
     "id": "XON.nl@SD",
     "name": "XON (480p) [Not 24/7]",
     "country": "NL",
@@ -1942,55 +1876,6 @@
     "urls": [
       "http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8",
       "http://str2.iptvhd.ru:8080/DocuBoxHD/index.m3u8"
-    ]
-  },
-  {
-    "id": "XITEClassicCountry.nl@SD",
-    "name": "XITE Classic Country (720p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-623b92a2ccefed0007b1db48.m3u8",
-      "https://pb-wgi5ljoabjgdm.akamaized.net/XITE_Countrys_Finest.m3u8"
-    ]
-  },
-  {
-    "id": "XITEHits.nl@NL",
-    "name": "XITE Hits (1080p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d726x48n2pd5h.cloudfront.net/XITE_Hits.m3u8"
-    ]
-  },
-  {
-    "id": "XITEJustChill.nl@US",
-    "name": "XITE Just Chill (1080p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dvnftgdlbnemm.cloudfront.net/XITE_Just_Chill.m3u8"
-    ]
-  },
-  {
-    "id": "XITEReggaeVibes.nl@HD",
-    "name": "XITE Reggae Vibes (1080p)",
-    "country": "NL",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dw2m7yrngfg8c.cloudfront.net/XITE_Reggae_Vibes.m3u8"
     ]
   },
   {

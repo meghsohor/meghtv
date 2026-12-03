@@ -2255,5 +2255,39 @@
     "urls": [
       "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8"
     ]
+  },
+  {
+    "id": "PravdaTUTLviv.ua@SD",
+    "name": "PravdaTUT Lviv",
+    "country": "UA",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://138.201.201.47//playlist.php?id=pravda_lviv"
+    ]
+  },
+  {
+    "id": "AvtoradioUkraine.ua@SD",
+    "name": "Avtoradio Ukraine",
+    "country": "UA",
+    "categories": [
+      "auto"
+    ],
+    "visible": true,
+    "urls": [
+      "http://138.201.201.47//playlist.php?id=avtoradio_fm"
+    ]
+  },
+  {
+    "id": "UTravel.ua@SD",
+    "name": "U Travel",
+    "country": "UA",
+    "categories": [
+      "travel"
+    ],
+    "visible": true,
+    "urls": [
+      "http://194.213.121.1:4321/udp/228.0.0.42:1234"
+    ]
   }
 ]
