@@ -335,6 +335,7 @@
       "http://s7.merlive.am/avto24/index.m3u8",
       "http://stream.mcquack.net/78/index.m3u8",
       "https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/Avto24/index.m3u8",
       "http://str2.iptvhd.ru:8080/Avto_24/index.m3u8"
     ]
   },
@@ -402,6 +403,7 @@
       "http://178.134.1.158:8081/BRIDGE/index.m3u8",
       "http://194.143.148.28:8080/RT_DOC/index.m3u8",
       "http://stream.mcquack.net/318/index.m3u8",
+      "http://58.147.140.106:8000/play/a0hw/index.m3u8",
       "http://31.148.48.15/Bridge_TV/index.m3u8"
     ]
   },
@@ -627,9 +629,9 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/DaVinci/index.m3u8",
       "http://stream.mcquack.net/238/index.m3u8",
       "https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv",
+      "http://s7.merlive.am/DaVinci/index.m3u8",
       "http://116.90.120.149:8000/play/a0s6/index.m3u8",
       "http://hls127.freeott.top:8080/Da_Vinci_Learning/video.m3u8"
     ]
@@ -713,6 +715,7 @@
       "http://88.212.15.50/live/test_dom_kino/playlist.m3u8",
       "http://s7.merlive.am/Domkino/index.m3u8",
       "http://stream.mcquack.net/236/index.m3u8",
+      "http://185.121.1.163:8083/DomKino/index.m3u8",
       "https://streaming.thestream.cyou/live/44.m3u8",
       "http://88.212.15.17/live/test_dom_kino/playlist.m3u8",
       "http://88.212.15.19/live/test_dom_kino/playlist.m3u8",
@@ -1137,6 +1140,7 @@
       "http://flussonic.linkintel.ru/kino-tv/index.m3u8",
       "http://stream.mcquack.net/221/index.m3u8",
       "https://vod.tuva.ru/kinotv/index.m3u8",
+      "http://185.121.1.163:8083/KinoTV/index.m3u8",
       "http://31.148.48.15/Kino_TV_HD/index.m3u8",
       "http://31.148.48.15/Kino_TV/index.m3u8",
       "http://str2.iptvhd.ru:8080/Kino_TV/index.m3u8"
@@ -1185,6 +1189,7 @@
       "http://93.170.254.17/Kinomiks/index.m3u8",
       "http://stream.mcquack.net/133/index.m3u8",
       "https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/Kinomiks/index.m3u8",
       "http://str2.iptvhd.ru:8080/Kino_plyus/index.m3u8"
     ]
   },
@@ -1227,7 +1232,8 @@
     "urls": [
       "http://s7.merlive.am/Kinosemya/index.m3u8",
       "http://stream.mcquack.net/170/index.m3u8",
-      "https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv"
+      "https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/Kinosemya/index.m3u8"
     ]
   },
   {
@@ -1273,6 +1279,7 @@
       "http://s7.merlive.am/Kinoujas/index.m3u8",
       "http://stream.mcquack.net/278/index.m3u8",
       "https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/Kinouzhas/index.m3u8",
       "http://s1.merlive.am/Kinoujas/index.m3u8",
       "http://str2.iptvhd.ru:8080/kinoujas_tv/index.m3u8"
     ]
@@ -1393,10 +1400,10 @@
     "visible": true,
     "urls": [
       "http://flussonic.linkintel.ru/mama/index.m3u8",
-      "http://s7.merlive.am/mama/index.m3u8",
       "http://stream.mcquack.net/79/index.m3u8",
       "https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8",
       "http://31.148.48.15/Mama/index.m3u8",
+      "http://s7.merlive.am/mama/index.m3u8",
       "http://str2.iptvhd.ru:8080/mama_tv/index.m3u8"
     ]
   },
@@ -1560,6 +1567,7 @@
       "http://s7.merlive.am/mosfilm/index.m3u8",
       "http://stream.mcquack.net/369/index.m3u8",
       "https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/Mosfilm/index.m3u8",
       "http://hls127.freeott.top:8080/Mosfilm/video.m3u8"
     ]
   },
@@ -1672,9 +1680,9 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/Multilandia/index.m3u8",
       "https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv",
       "http://31.148.48.15/Multilandiya/index.m3u8",
+      "http://s7.merlive.am/Multilandia/index.m3u8",
       "http://str2.iptvhd.ru:8080/Multimaniya/index.m3u8"
     ]
   },
@@ -1694,6 +1702,7 @@
       "http://s7.merlive.am/muztv/index.m3u8",
       "http://stream.mcquack.net/86/index.m3u8",
       "https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/MUZTV/index.m3u8",
       "https://streaming.televizor-24-tochka.ru/live/20.m3u8",
       "https://streaming.televizor-24-tochka.ru/live/618.m3u8",
       "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8",
@@ -1711,6 +1720,7 @@
     "urls": [
       "http://stream.mcquack.net/107/index.m3u8",
       "https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/MuzhskoeKino/index.m3u8",
       "http://str2.iptvhd.ru:8080/Muzhskoe_kino/index.m3u8"
     ]
   },
@@ -1791,6 +1801,7 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1051/tracks-v1a1/mono.m3u8",
+      "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8",
       "http://hls127.freeott.top:8080/Nashe_Novoe_Kino_HD/video.m3u8",
       "https://fs.uplink.kz/nashe_novoe_kino/mono.m3u8?token=onlinetv",
       "http://str2.iptvhd.ru:8080/Nashe_novoe_kino/index.m3u8"
@@ -1876,8 +1887,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://s7.merlive.am/Nickelodeon/index.m3u8",
       "http://stream.mcquack.net/443/index.m3u8",
+      "http://s7.merlive.am/Nickelodeon/index.m3u8",
       "http://str2.iptvhd.ru:8080/Nickelodeon/index.m3u8"
     ]
   },
@@ -2458,9 +2469,9 @@
     "urls": [
       "https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https",
       "https://stream8.cinerama.uz/1202/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/RUTV/index.m3u8",
       "http://stream.mcquack.net/109/index.m3u8",
       "http://31.148.48.15/RU_TV/index.m3u8",
+      "http://s7.merlive.am/RUTV/index.m3u8",
       "https://fs.uplink.kz/RuTV/mono.m3u8?token=onlinetv"
     ]
   },
@@ -3470,9 +3481,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://s7.merlive.am/STSkids/index.m3u8",
       "http://stream.mcquack.net/197/index.m3u8",
       "http://31.148.48.15/STS_Kids_HD/index.m3u8",
+      "http://s7.merlive.am/STSkids/index.m3u8",
       "http://hls127.freeott.top:8080/STS_Kids/video.m3u8"
     ]
   },
@@ -5299,6 +5310,7 @@
     "urls": [
       "http://s7.merlive.am/Kinopremera/index.m3u8",
       "https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv",
+      "http://185.121.1.163:8083/Kinopremyera/index.m3u8",
       "http://str2.iptvhd.ru:8080/HD_Kino/index.m3u8"
     ]
   },
@@ -5740,6 +5752,7 @@
     "visible": true,
     "urls": [
       "http://s7.merlive.am/Amedia2/index.m3u8",
+      "http://58.147.140.106:8000/play/a0jj/index.m3u8",
       "http://31.148.48.15/A2/index.m3u8",
       "http://str2.iptvhd.ru:8080/Amedia_2/index.m3u8"
     ]
@@ -6989,6 +7002,7 @@
     "visible": true,
     "urls": [
       "http://s7.merlive.am/Amedia1/index.m3u8",
+      "http://58.147.140.106:8000/play/a0ji/index.m3u8",
       "http://31.148.48.15/A1/index.m3u8"
     ]
   },
@@ -7067,13 +7081,14 @@
   },
   {
     "id": "Kineko.ru@SD",
-    "name": "Кинеко (1080p)",
+    "name": "Kineko (576p)",
     "country": "RU",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://185.121.1.163:8083/Kineko/index.m3u8",
       "http://31.148.48.15/Kineko_HD/index.m3u8"
     ]
   },
@@ -7742,6 +7757,18 @@
     "visible": true,
     "urls": [
       "http://s7.merlive.am/Zvezda/index.m3u8"
+    ]
+  },
+  {
+    "id": "Kinoman.ru@SD",
+    "name": "Kinoman (576p)",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://185.121.1.163:8083/Kinoman/index.m3u8"
     ]
   }
 ]

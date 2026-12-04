@@ -1030,5 +1030,17 @@
     "urls": [
       "http://200.59.191.177:8000/play/a0l5/index.m3u8"
     ]
+  },
+  {
+    "id": "Teleguarico.ve@SD",
+    "name": "Teleguarico (1280p)",
+    "country": "VE",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8"
+    ]
   }
 ]

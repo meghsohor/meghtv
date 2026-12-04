@@ -569,5 +569,18 @@
     "urls": [
       "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
     ]
+  },
+  {
+    "id": "PatefonaTV.il@SD",
+    "name": "Patefona TV (720p)",
+    "country": "IL",
+    "categories": [
+      "classic",
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.patefona.com/tv/live.m3u8"
+    ]
   }
 ]

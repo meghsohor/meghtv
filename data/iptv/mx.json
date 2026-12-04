@@ -2147,7 +2147,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://181.78.106.127:5000/play/a009/index.m3u8"
+      "http://181.78.106.127:5000/play/a009/index.m3u8",
+      "http://186.33.57.100:8000/play/a2om/index.m3u8"
     ]
   },
   {
@@ -2159,7 +2160,56 @@
     ],
     "visible": true,
     "urls": [
-      "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8"
+      "https://lilac19.pontiscloud.com/live/gt/FOX/index.m3u8",
+      "http://186.33.57.100:8000/play/a1t9/index.m3u8"
+    ]
+  },
+  {
+    "id": "FOXCentral.mx@ElSalvador",
+    "name": "FOX Central ElSalvador (1080p)",
+    "country": "MX",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a2po/index.m3u8"
+    ]
+  },
+  {
+    "id": "FOXCentral.mx@Guatemala",
+    "name": "FOX Central Guatemala (1080p)",
+    "country": "MX",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a2on/index.m3u8"
+    ]
+  },
+  {
+    "id": "FOXCentral.mx@Nicaragua",
+    "name": "FOX Central Nicaragua (1080p)",
+    "country": "MX",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a2r5/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryHomeHealthLatinAmerica.mx@Panregional",
+    "name": "Discovery Home & Health Latin America (1080p)",
+    "country": "MX",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8"
     ]
   }
 ]

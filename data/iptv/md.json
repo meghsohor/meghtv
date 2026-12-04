@@ -243,5 +243,29 @@
     "urls": [
       "https://live.unutv.md/hls/unutv/index.m3u8"
     ]
+  },
+  {
+    "id": "AgroTVMoldova.md@SD",
+    "name": "Agro TV Moldova (1080p)",
+    "country": "MD",
+    "categories": [
+      "outdoor"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.agrotv.md/hls/agrotv/index.m3u8"
+    ]
+  },
+  {
+    "id": "BusuiocTV.md@SD",
+    "name": "Busuioc TV (1080p)",
+    "country": "MD",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.busuioctv.md/hls/busuioctv/index.m3u8"
+    ]
   }
 ]

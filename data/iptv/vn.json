@@ -68,7 +68,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8"
+      "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8",
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8"
     ]
   },
   {
@@ -80,7 +81,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live.canthotv.vn/live/tv/chunklist.m3u8"
+      "https://live.canthotv.vn/live/tv/chunklist.m3u8",
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8"
     ]
   },
   {
@@ -90,7 +92,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://live.canthotv.vn/cs3/tv/chunklist.m3u8"
+      "https://live.canthotv.vn/cs3/tv/chunklist.m3u8",
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8"
     ]
   },
   {
@@ -191,7 +194,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8"
+      "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8",
+      "https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8"
     ]
   },
   {
@@ -838,7 +842,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8"
+      "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8",
+      "https://dethich.pw/lamdong2/index.m3u8"
     ]
   },
   {
@@ -1044,7 +1049,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=178"
+      "https://freem3u.xyz/api/live/play.m3u8?vid=178",
+      "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS"
     ]
   },
   {
@@ -1207,6 +1213,18 @@
     "visible": true,
     "urls": [
       "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HaGiangTV.vn@SD",
+    "name": "Ha Giang TV (720p)",
+    "country": "VN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
     ]
   }
 ]

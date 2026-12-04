@@ -1426,19 +1426,6 @@
     ]
   },
   {
-    "id": "La1.es@UHD",
-    "name": "La 1 UHD (2160p)",
-    "country": "ES",
-    "categories": [
-      "general",
-      "public"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.47.212.25:8080/tdp_HD/index.m3u8"
-    ]
-  },
-  {
     "id": "La2.es@SD",
     "name": "La 2 (720p)",
     "country": "ES",
@@ -3540,6 +3527,20 @@
     "visible": true,
     "urls": [
       "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
+    ]
+  },
+  {
+    "id": "Antena3Internacional.es@SD",
+    "name": "Antena 3 Internacional (576i)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://181.78.16.156:18000/play/a0db",
+      "http://138.59.177.78:9999/play/a08q/index.m3u8",
+      "http://200.115.96.61:9090/play/a0ie/index.m3u8"
     ]
   }
 ]

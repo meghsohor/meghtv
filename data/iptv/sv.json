@@ -483,5 +483,21 @@
     "urls": [
       "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8"
     ]
+  },
+  {
+    "id": "TLPlusSantaAna.sv@HD",
+    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "country": "SV",
+    "categories": [
+      "animation",
+      "entertainment",
+      "family",
+      "series",
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
+    ]
   }
 ]

@@ -8526,6 +8526,7 @@
     "visible": true,
     "urls": [
       "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/Comedy_Central/playlist.m3u8",
       "https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8",
       "http://15.204.246.24:8080/ComedyCentralHD/index.m3u8",
@@ -8991,7 +8992,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8"
+      "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8",
+      "https://cdnbarinas.tvzamora.com/entertainment/index.m3u8"
     ]
   },
   {
@@ -11316,6 +11318,7 @@
       "http://181.224.255.210:8001/play/a0fm",
       "http://190.93.224.42/NICK/index.m3u8",
       "https://barinaslive1.boldmss.com/NICK/NICK.isml/NICK.m3u8",
+      "https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8",
       "http://190.234.82.52:8000/play/a0ke/index.m3u8",
       "http://15.204.246.24:8080/NickHD/index.m3u8",
       "https://zapster.trapemn.tv:1936/CD-LATAM/Nickelodeon/playlist.m3u8"
@@ -12422,6 +12425,7 @@
     "urls": [
       "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
       "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/StarChannel.stream/playlist.m3u8",
+      "https://cdnbarinas.tvzamora.com/starchannel/index.m3u8",
       "http://181.119.66.28:8081/STAR-CHANNEL/index.m3u8"
     ]
   },
@@ -12492,7 +12496,8 @@
     "urls": [
       "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
       "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
-      "http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8"
+      "http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8"
     ]
   },
   {
@@ -12643,7 +12648,8 @@
       "http://138.121.15.230:9002/TELEMUNDO/index.m3u8",
       "http://168.196.127.137:6001/play/a05t/index.m3u8",
       "http://190.93.224.42/TELEMUNDO/index.m3u8",
-      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8"
+      "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8",
+      "https://cdnbarinas.tvzamora.com/telemundo/index.m3u8"
     ]
   },
   {
@@ -13384,6 +13390,7 @@
     "urls": [
       "http://15.204.246.24:8080/UniversalHD/index.m3u8",
       "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8",
       "http://181.119.66.28:8081/Universal-HD/index.m3u8"
     ]
   },
@@ -13420,7 +13427,8 @@
     "visible": true,
     "urls": [
       "http://138.121.15.230:9002/USA/index.m3u8",
-      "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/SYFY.stream/playlist.m3u8"
+      "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/SYFY.stream/playlist.m3u8",
+      "https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8"
     ]
   },
   {
@@ -16520,18 +16528,6 @@
     ]
   },
   {
-    "id": "NBC.us@WRDELD",
-    "name": "CoastTV NBC (WRDE-LD) (720p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.field59.com/wrde/wrde1/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CollierTV.us@SD",
     "name": "Collier Television CTV (Naples FL) (720p)",
     "country": "US",
@@ -17465,18 +17461,6 @@
     ]
   },
   {
-    "id": "NBC.us@WLIO",
-    "name": "NBC 8 Lima OH (WLIO-DT1) (720p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.field59.com/wlio/wlio1/playlist.m3u8"
-    ]
-  },
-  {
     "id": "NBC.us@WJAR",
     "name": "NBC 10 Providence MA (1080p)",
     "country": "US",
@@ -18340,18 +18324,6 @@
     "urls": [
       "https://linear-12.frequency.stream/dist/plex/12/hls/master/playlist.m3u8",
       "https://linear-1208.frequency.stream/mt/vizio/1208/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "AFVEspanol.us@SD",
-    "name": "AFV en Español (720p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-46.frequency.stream/dist/plex/46/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -21607,18 +21579,6 @@
     ]
   },
   {
-    "id": "MNT.us@WCIV",
-    "name": "ABC 4 Charleston SC (WCIV) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-700.frequency.stream/dist/stirr/700/hls/master/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ABC.us@KSTPTV",
     "name": "ABC 5 St. Paul MN (KSTP) (1080p)",
     "country": "US",
@@ -21664,42 +21624,6 @@
     "visible": true,
     "urls": [
       "https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CBS.us@KUTV",
-    "name": "CBS 2 Salt Lake City UT (KUTV) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-707.frequency.stream/dist/stirr/707/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CBS.us@WWMT",
-    "name": "CBS 3 Kalamazoo MI (WWMT) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-701.frequency.stream/dist/stirr/701/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CBS.us@WPEC",
-    "name": "CBS 12 West Palm Beach FL (WPEC) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-692.frequency.stream/dist/stirr/692/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -21753,90 +21677,6 @@
     ]
   },
   {
-    "id": "Fox.us@KOKHTV",
-    "name": "FOX 25 Oklahoma City OK (KOKH) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-705.frequency.stream/dist/stirr/705/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Fox.us@KMPHTV",
-    "name": "FOX 26 Visalia CA (KMPH) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-711.frequency.stream/dist/stirr/711/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Fox.us@WBFF",
-    "name": "FOX 45 Baltimore MD (WBFF) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-688.frequency.stream/dist/stirr/688/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NBC.us@KSNV",
-    "name": "NBC 3 Las Vegas NV (KSNV) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-708.frequency.stream/dist/stirr/708/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NBC.us@WOAITV",
-    "name": "NBC 4 San Antonio TX (WOAI) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-703.frequency.stream/dist/stirr/703/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NBC.us@WJACTV",
-    "name": "NBC 6 Johnstown PA (WJAC) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-698.frequency.stream/dist/stirr/698/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NBC.us@WTOVTV",
-    "name": "NBC 9 Steubenville OH (WTOV) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-699.frequency.stream/dist/stirr/699/hls/master/playlist.m3u8"
-    ]
-  },
-  {
     "id": "NBC.us@WHECTV",
     "name": "NBC 10 Rochester NY (WHEC) (1080p)",
     "country": "US",
@@ -21884,18 +21724,6 @@
     "urls": [
       "https://amg01438-amg01438c22-vizio-us-10908.playouts.now.amagi.tv/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/c28d1ca8-9467-4798-81dc-09c1d6e90be1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TrueCrimeNetwork.us@WCVBTV",
-    "name": "ABC 5 Boston MA (WCVB) (720p)",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/c2e3094d-ad56-4c5f-9655-cd80df71fbab/playlist.m3u8"
     ]
   },
   {
@@ -21994,18 +21822,6 @@
     ]
   },
   {
-    "id": "CBS.us@KCCI",
-    "name": "CBS 8 Des Moines IA (KCCI) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/8d1f164d-34ef-4f70-b948-ae33826a0aaa/playlist.m3u8"
-    ]
-  },
-  {
     "id": "DuckDynasty.us@US",
     "name": "Duck Dynasty (1080p)",
     "country": "US",
@@ -22081,42 +21897,6 @@
     ]
   },
   {
-    "id": "NBC.us@WGAL",
-    "name": "NBC 8 Lancaster PA (WGAL) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/5d314174-0110-42af-8811-feaae073ea1e/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NBC.us@KSBW",
-    "name": "NBC 8 Salinas CA (KSBW) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/8e6af50d-76df-4208-ab8d-3ff8f512cd38/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NBC.us@WBALTV",
-    "name": "NBC 11 Baltimore MD (WBAL) (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/888aedca-93fb-4aed-bb92-4beb8f1323c6/playlist.m3u8"
-    ]
-  },
-  {
     "id": "NBC.us@WGBATV",
     "name": "NBC 26 Green Bay WI (WGBA-DT1) (720p)",
     "country": "US",
@@ -22156,18 +21936,6 @@
       "https://vizioaaaa-johnnycarson-vizio-8fyqr.amagi.tv/playlist/vizioAAAA-johnnycarson-vizio/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/475550ae-8708-46a5-a7c3-54acb3d91480/playlist.m3u8",
       "https://johnnycarson-vizio.amagi.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "WantedDeadorAlive.us@SD",
-    "name": "Wanted: Dead or Alive (720p)",
-    "country": "US",
-    "categories": [
-      "classic"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/d5171dc7-f8c6-469c-81eb-e1ffaaed5721/playlist.m3u8"
     ]
   },
   {
@@ -23179,7 +22947,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://168.196.127.137:6001/play/a095/index.m3u8"
+      "http://168.196.127.137:6001/play/a095/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/tntseries/index.m3u8"
     ]
   },
   {
@@ -23191,7 +22960,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.171.64.30:6060/play/a032/index.m3u8"
+      "http://45.171.64.30:6060/play/a032/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8"
     ]
   },
   {
@@ -23350,7 +23120,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8"
+      "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
     ]
   },
   {
@@ -23399,7 +23170,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://38.134.250.110:8000/play/a00n/index.m3u8"
+      "http://38.134.250.110:8000/play/a00n/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/tlc/index.m3u8"
     ]
   },
   {
@@ -23448,7 +23220,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.167.1.138:8000/play/a00w"
+      "http://45.167.1.138:8000/play/a00w",
+      "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8"
     ]
   },
   {
@@ -23497,7 +23270,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.171.64.30:6060/play/a007/index.m3u8"
+      "http://45.171.64.30:6060/play/a007/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/dscience/index.m3u8"
     ]
   },
   {
@@ -23522,7 +23296,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://38.134.250.110:8000/play/a01y/index.m3u8"
+      "http://38.134.250.110:8000/play/a01y/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/dturbo/index.m3u8"
     ]
   },
   {
@@ -23570,7 +23345,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://168.196.127.137:6001/play/a09v/index.m3u8"
+      "http://168.196.127.137:6001/play/a09v/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/food_network/index.m3u8"
     ]
   },
   {
@@ -23611,7 +23387,8 @@
     "urls": [
       "http://45.171.64.30:6060/play/a00i/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8",
-      "http://15.204.246.24:8080/HBO2HD/index.m3u8"
+      "http://15.204.246.24:8080/HBO2HD/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/hbo2/index.m3u8"
     ]
   },
   {
@@ -23637,7 +23414,8 @@
     "visible": true,
     "urls": [
       "http://38.87.224.19:2220/play/a01p/index.m3u8",
-      "https://streaming.onnethn.com/HGTV/index.m3u8"
+      "https://streaming.onnethn.com/HGTV/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/hgtv/index.m3u8"
     ]
   },
   {
@@ -23659,7 +23437,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://181.224.200.5:2277/play/a00o/index.m3u8"
+      "http://181.224.200.5:2277/play/a00o/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8"
     ]
   },
   {
@@ -23950,7 +23729,8 @@
     "visible": true,
     "urls": [
       "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
-      "http://15.204.246.24:8080/HBOPlusHD/index.m3u8"
+      "http://15.204.246.24:8080/HBOPlusHD/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8"
     ]
   },
   {
@@ -24233,7 +24013,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.173.12.70:8000/play/a0hh"
+      "http://45.173.12.70:8000/play/a0hh",
+      "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8"
     ]
   },
   {
@@ -24291,7 +24072,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8"
+      "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
+      "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8"
     ]
   },
   {
@@ -24306,7 +24088,8 @@
     "urls": [
       "http://181.78.61.202:8000/play/a02a",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8",
-      "http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8"
+      "http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8"
     ]
   },
   {
@@ -24388,7 +24171,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
+      "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
+      "https://cdnbarinas.tvzamora.com/nickjr/index.m3u8"
     ]
   },
   {
@@ -24842,7 +24626,8 @@
     "urls": [
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8",
       "https://streaming.onnethn.com/TOONCAST/playlist.m3u8",
-      "http://181.224.255.210:8001/play/a0ou/index.m3u8?hls"
+      "http://181.224.255.210:8001/play/a0ou/index.m3u8?hls",
+      "https://cdnbarinas.tvzamora.com/tooncast/index.m3u8"
     ]
   },
   {
@@ -24901,7 +24686,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://181.78.14.26:4000/play/a04d/index.m3u8"
+      "http://181.78.14.26:4000/play/a04d/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/tcm/index.m3u8"
     ]
   },
   {
@@ -24975,7 +24761,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/HBOPOPHD/index.m3u8"
+      "http://15.204.246.24:8080/HBOPOPHD/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/hbopop/index.m3u8"
     ]
   },
   {
@@ -25323,18 +25110,6 @@
     "visible": true,
     "urls": [
       "https://amg01438-amg01438c29-vizio-us-10903.playouts.now.amagi.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TheCW.us@KTNVTV",
-    "name": "ABC 13 Las Vegas NV (KTNV) (1080p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg01438-amg01438c18-vizio-us-10901.playouts.now.amagi.tv/playlist.m3u8"
     ]
   },
   {
@@ -25837,18 +25612,6 @@
     ]
   },
   {
-    "id": "TheCW.us@WAVE",
-    "name": "NBC 3 Louisville KY (WAVE) (1080p) [Geo-blocked]",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8"
-    ]
-  },
-  {
     "id": "NBC.us@WSMVTV",
     "name": "NBC 4 Nashville TN (WSMV) (1080p) [Geo-blocked]",
     "country": "US",
@@ -26061,7 +25824,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://181.78.197.59:8000/play/a07s/index.m3u8"
+      "http://181.78.197.59:8000/play/a07s/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/warner/index.m3u8"
     ]
   },
   {
@@ -26206,6 +25970,50 @@
     "visible": true,
     "urls": [
       "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
+    ]
+  },
+  {
+    "id": "TNTLatinAmerica.us@Pacific",
+    "name": "TNT Latin America Pacific (1080p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8"
+    ]
+  },
+  {
+    "id": "CinemaxLatinAmerica.us@HD",
+    "name": "Cinemax Latin America HD (1080p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBOLatinAmerica.us@HD",
+    "name": "HBO Latin America (1080p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBOFamilyLatinAmerica.us@HD",
+    "name": "HBO Family Latin America HD (1080p)",
+    "country": "US",
+    "categories": [
+      "family"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8"
     ]
   }
 ]

@@ -2396,5 +2396,17 @@
     "urls": [
       "https://portalstream.cl:8080/bohemia1.m3u8"
     ]
+  },
+  {
+    "id": "TVChile.cl@SD",
+    "name": "TV Chile (1080p)",
+    "country": "CL",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8"
+    ]
   }
 ]
