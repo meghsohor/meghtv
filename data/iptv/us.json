@@ -6821,7 +6821,8 @@
     "visible": true,
     "urls": [
       "http://138.121.15.230:9002/A&E/index.m3u8",
-      "http://190.93.224.42/AYE/index.m3u8"
+      "http://190.93.224.42/AYE/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/aye/index.m3u8"
     ]
   },
   {
@@ -7313,7 +7314,8 @@
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/AMCHD/index.m3u8",
-      "http://138.121.15.230:9002/AMC/index.m3u8"
+      "http://138.121.15.230:9002/AMC/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/amc/index.m3u8"
     ]
   },
   {
@@ -8389,6 +8391,7 @@
       "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
       "http://190.61.47.54:8000/play/a02z/index.m3u8",
       "https://barinaslive1.boldmss.com/CINECANAL/CINECANAL.isml/CINECANAL.m3u8",
+      "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8",
       "http://181.119.66.28:8081/CINECANAL-HD/index.m3u8"
     ]
   },
@@ -9294,6 +9297,7 @@
       "http://168.196.127.137:6001/play/a05u/index.m3u8",
       "http://190.93.224.42/FX/index.m3u8",
       "https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8",
+      "https://cdnbarinas.tvzamora.com/fx/index.m3u8",
       "http://38.252.238.18:8000/play/a01c/index.m3u8",
       "http://181.119.66.28:8081/FX-HD/index.m3u8"
     ]
@@ -9650,6 +9654,7 @@
       "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
       "http://181.225.190.242:8000/play/a023",
       "http://190.93.224.42/HISTORY-2/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/history2/index.m3u8",
       "http://181.119.66.28:8081/HISTORY-2/index.m3u8"
     ]
   },
@@ -9677,6 +9682,7 @@
       "http://15.204.246.24:8080/HistoryHD/index.m3u8",
       "http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8",
       "http://190.93.224.42/HISTORY/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/history/index.m3u8",
       "http://181.119.66.28:8081/History-HD/index.m3u8"
     ]
   },
@@ -10378,6 +10384,7 @@
     "visible": true,
     "urls": [
       "http://138.121.15.230:9002/LIFETIME/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/lifetime/index.m3u8",
       "http://187.102.208.209:8000/play/a0ad/index.m3u8",
       "http://181.119.66.28:8081/Lifetime-HD/index.m3u8"
     ]
@@ -10878,7 +10885,8 @@
     "urls": [
       "http://15.204.246.24:8080/MTVHD/index.m3u8",
       "https://streaming.onnethn.com/MTV/playlist.m3u8",
-      "http://181.78.79.131:8000/play/a0nc"
+      "http://181.78.79.131:8000/play/a0nc",
+      "https://cdnbarinas.tvzamora.com/mtv/index.m3u8"
     ]
   },
   {
@@ -12385,6 +12393,7 @@
     "urls": [
       "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
       "https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
       "http://38.252.238.18:8000/play/a01e/index.m3u8"
     ]
   },
@@ -14239,7 +14248,8 @@
     "urls": [
       "http://168.196.127.137:6001/play/a06j/index.m3u8",
       "http://168.228.44.241:9997/play/a07u/index.m3u8",
-      "http://181.78.106.127:5000/play/a0sa/index.m3u8"
+      "http://181.78.106.127:5000/play/a0sa/index.m3u8",
+      "http://186.33.57.100:8000/play/a1i2/index.m3u8"
     ]
   },
   {
@@ -14764,21 +14774,6 @@
     ]
   },
   {
-    "id": "EWTN.us@SpainLatinAmerica",
-    "name": "EWTN Spain & Latin America (480p)",
-    "country": "US",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.167.1.138:8000/play/a01m",
-      "http://45.228.234.9:8000/play/a06v/index.m3u8",
-      "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8",
-      "http://187.102.208.209:8000/play/a0ac/index.m3u8"
-    ]
-  },
-  {
     "id": "MiMusicaReggaeton.us@SD",
     "name": "Mi Musica Reggaeton (1080p)",
     "country": "US",
@@ -14839,7 +14834,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://181.78.8.199:8000/play/a0cu/index.m3u8"
+      "http://181.78.8.199:8000/play/a0cu/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/axn/index.m3u8"
     ]
   },
   {
@@ -14908,7 +14904,8 @@
     "urls": [
       "http://45.171.64.30:6060/play/a005/index.m3u8",
       "https://streaming.onnethn.com/AMC/playlist.m3u8",
-      "http://45.5.118.231:5001/stream/41/index.m3u8"
+      "http://45.5.118.231:5001/stream/41/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/amcseries/index.m3u8"
     ]
   },
   {
@@ -15467,13 +15464,14 @@
   },
   {
     "id": "CBSNewsBoston.us@SD",
-    "name": "CBS News Boston (720p)",
+    "name": "CBS News Boston",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://dai.google.com/linear/hls/pa/event/dHA193vxQ_WqZNVoC-W5MA/stream/a5c859d1-7a36-4b61-95cc-11483d47c553:DLS/variant/690e51db471925c66012ed30bccdf901/bandwidth/416086.m3u8",
       "https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8",
       "https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8",
       "https://jmp2.uk/plu-5eb1af2ad345340008fccd1e.m3u8"
@@ -15481,13 +15479,14 @@
   },
   {
     "id": "CBSNewsChicago.us@SD",
-    "name": "CBS News Chicago (720p)",
+    "name": "CBS News Chicago",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8",
       "https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8",
       "https://jmp2.uk/plu-5eb1aeb2fd4b8a00076c2047.m3u8"
     ]
@@ -15507,13 +15506,14 @@
   },
   {
     "id": "CBSNewsDetroit.us@SD",
-    "name": "CBS News Detroit (720p)",
+    "name": "CBS News Detroit",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8",
       "https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8",
       "https://jmp2.uk/plu-634f2610d5023700078f7dee.m3u8"
     ]
@@ -15562,13 +15562,14 @@
   },
   {
     "id": "CBSNewsNewYork.us@SD",
-    "name": "CBS News New York (720p)",
+    "name": "CBS News New York",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8",
       "https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8",
       "https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8",
       "https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8"
@@ -23183,7 +23184,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://212.5.144.156:8080/discovery/index.m3u8"
+      "http://212.5.144.156:8080/discovery/index.m3u8",
+      "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8"
     ]
   },
   {
@@ -25887,6 +25889,7 @@
     "urls": [
       "http://45.167.1.138:8000/play/a01m",
       "http://45.228.234.9:8000/play/a06v/index.m3u8",
+      "http://186.33.57.100:8000/play/a20k/index.m3u8",
       "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8"
     ]
   },
@@ -26014,6 +26017,76 @@
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8"
+    ]
+  },
+  {
+    "id": "SonyChannelAndes.us@HD",
+    "name": "Sony Channel Andes HD (1080p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/sony/index.m3u8"
+    ]
+  },
+  {
+    "id": "PasionesLatinAmerica.us@HD",
+    "name": "Pasiones Latin America HD (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8"
+    ]
+  },
+  {
+    "id": "RaheNejatTV.us@SD",
+    "name": "Rahe Nejat TV (720p)",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls.rahenejat.live/hls/stream.m3u8"
+    ]
+  },
+  {
+    "id": "ComedyCentral.us@East",
+    "name": "Comedy Central (1080p)",
+    "country": "US",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwim.us@East",
+    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimAquaTeenHungerForce.us@SD",
+    "name": "Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
     ]
   }
 ]

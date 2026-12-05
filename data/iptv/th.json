@@ -813,18 +813,6 @@
     ]
   },
   {
-    "id": "Boomerang.th@SD",
-    "name": "Boomerang",
-    "country": "TH",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
-    ]
-  },
-  {
     "id": "NewTM.th@SD",
     "name": "New TM (1080p)",
     "country": "TH",

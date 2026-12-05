@@ -267,5 +267,17 @@
     "urls": [
       "https://live.busuioctv.md/hls/busuioctv/index.m3u8"
     ]
+  },
+  {
+    "id": "DrochiaTV.md@SD",
+    "name": "Drochia TV (1080p)",
+    "country": "MD",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://89.41.66.141:8000/tvdrochia"
+    ]
   }
 ]

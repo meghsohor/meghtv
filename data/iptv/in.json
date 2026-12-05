@@ -11006,19 +11006,6 @@
     ]
   },
   {
-    "id": "SonyMax.in@HD",
-    "name": "Sony Max HD (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8",
-      "http://116.90.120.149:8000/play/a123/index.m3u8"
-    ]
-  },
-  {
     "id": "ApnaPunjabTV.in@SD",
     "name": "Apna Punjab TV (576p)",
     "country": "IN",

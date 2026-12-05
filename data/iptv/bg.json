@@ -905,5 +905,15 @@
     "urls": [
       "https://tv1.cloudcdn.bg/temp/livestream.m3u8"
     ]
+  },
+  {
+    "id": "MaxOne.bg@SD",
+    "name": "Max One",
+    "country": "BG",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://92.247.25.42:11175/"
+    ]
   }
 ]

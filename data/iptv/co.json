@@ -1471,7 +1471,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://181.78.211.244:8005/play/a09u/index.m3u8"
+      "http://181.78.211.244:8005/play/a09u/index.m3u8",
+      "http://186.33.57.100:8000/play/a27o/index.m3u8"
     ]
   },
   {
@@ -1517,7 +1518,8 @@
     "urls": [
       "http://190.61.47.54:8000/play/a01k/index.m3u8",
       "http://168.228.44.241:9999/play/a04n/index.m3u8",
-      "http://181.78.211.244:8005/play/a06z/index.m3u8"
+      "http://181.78.211.244:8005/play/a06z/index.m3u8",
+      "http://186.33.57.100:8000/play/a1t8/index.m3u8"
     ]
   },
   {

@@ -990,6 +990,7 @@
     "urls": [
       "https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8",
       "https://alba-cl-lared-lared.stream.mediatiquestream.com/index.m3u8",
+      "http://186.33.57.100:8000/play/a2sz/index.m3u8",
       "https://tv-mgmt.gtd.cl/bpk-tv/LARED/default/index.m3u8"
     ]
   },
@@ -1052,7 +1053,8 @@
     "visible": true,
     "urls": [
       "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8",
-      "http://15.204.246.24:8080/Mega2HD/index.m3u8"
+      "http://15.204.246.24:8080/Mega2HD/index.m3u8",
+      "http://186.33.57.100:8000/play/a2q5/index.m3u8"
     ]
   },
   {
@@ -2407,6 +2409,18 @@
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/tvchile/index.m3u8"
+    ]
+  },
+  {
+    "id": "24Horas.cl@SD",
+    "name": "24 Horas (1080p)",
+    "country": "CL",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a2sy/index.m3u8"
     ]
   }
 ]

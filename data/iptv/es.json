@@ -2369,7 +2369,8 @@
     "urls": [
       "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8",
       "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a",
-      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8"
+      "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8",
+      "https://cdnbarinas.tvzamora.com/tve/index.m3u8"
     ]
   },
   {
@@ -3541,6 +3542,85 @@
       "http://181.78.16.156:18000/play/a0db",
       "http://138.59.177.78:9999/play/a08q/index.m3u8",
       "http://200.115.96.61:9090/play/a0ie/index.m3u8"
+    ]
+  },
+  {
+    "id": "Almeria24hTV.es@SD",
+    "name": "Almeria 24h TV (1080p)",
+    "country": "ES",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalCoinTV.es@SD",
+    "name": "Canal Coin TV",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://canalcoin.garjim.es/hls/directo.m3u8"
+    ]
+  },
+  {
+    "id": "CanalExtremadura.es@SD",
+    "name": "Canal Extremadura (1080p)",
+    "country": "ES",
+    "categories": [
+      "general",
+      "public"
+    ],
+    "visible": true,
+    "urls": [
+      "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8"
+    ]
+  },
+  {
+    "id": "HuelvaConectaTV.es@HD",
+    "name": "Huelva Conecta TV",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8"
+    ]
+  },
+  {
+    "id": "SalTelevision.es@SD",
+    "name": "Sal Television",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Torrevision.es@SD",
+    "name": "Torrevision",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TuyaLaJandaTelevision.es@SD",
+    "name": "Tuya La Janda Television (720p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
     ]
   }
 ]

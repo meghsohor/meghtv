@@ -108,5 +108,29 @@
     "urls": [
       "https://stream.universal.org.uy/hls/0/stream.m3u8"
     ]
+  },
+  {
+    "id": "Canal4.uy@SD",
+    "name": "Canal 4 (1080p)",
+    "country": "UY",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a2s8/index.m3u8"
+    ]
+  },
+  {
+    "id": "DSportsUruguayPremium.uy@SD",
+    "name": "DSports Uruguay Premium (1080p)",
+    "country": "UY",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a2o3/index.m3u8"
+    ]
   }
 ]

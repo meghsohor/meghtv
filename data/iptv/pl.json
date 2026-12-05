@@ -536,6 +536,7 @@
     "visible": true,
     "urls": [
       "https://cdn-s-playnow-live.pluscdn.pl/ch/1502601/309/dash/e25c2c93/live.mpd",
+      "http://46.149.222.219:18002/tv4hd",
       "http://57.128.210.196:8080/161/index.m3u8"
     ]
   },
@@ -840,6 +841,7 @@
     "visible": true,
     "urls": [
       "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd",
+      "http://46.149.222.219:18002/polsathd",
       "https://srv7.flussonic111.com/PL_POLSAT_HD/tracks-v1a1/mono.m3u8",
       "http://57.128.210.196:8080/203/index.m3u8"
     ]
