@@ -3724,5 +3724,17 @@
     "urls": [
       "http://5.57.74.130/Disney/index.m3u8"
     ]
+  },
+  {
+    "id": "SkySportsFootball.uk@SD",
+    "name": "Sky Sports Football",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts"
+    ]
   }
 ]

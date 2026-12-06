@@ -2389,13 +2389,14 @@
   },
   {
     "id": "PanerexTV.pl@HD",
-    "name": "PanerexTV (1080p)",
+    "name": "PanerexTV (720p)",
     "country": "PL",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8",
       "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8"
     ]
   }

@@ -301,7 +301,9 @@
     "visible": true,
     "urls": [
       "https://mist01.homestream.fun/hls/interactivotv2/index.m3u8",
-      "https://mist01.homestream.fun/hls/interactivotv/index.m3u8"
+      "https://mist01.homestream.fun/hls/interactivotv/index.m3u8",
+      "https://mist89.homestreamiptv.com/hls/interactivotv/index.m3u8",
+      "https://mist89.homestreamiptv.com/hls/interactivotv2/index.m3u8"
     ]
   },
   {
@@ -1141,6 +1143,42 @@
     "visible": true,
     "urls": [
       "https://edge.enhdtv.com/global/index.m3u8"
+    ]
+  },
+  {
+    "id": "DTPlay.bo@SD",
+    "name": "DT Play (720p)",
+    "country": "BO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "MegaTVYacuiba.bo@SD",
+    "name": "MegaTV Yacuiba (720p)",
+    "country": "BO",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.enhdtv.com/8220/index.m3u8"
+    ]
+  },
+  {
+    "id": "ConectatelTV.bo@SD",
+    "name": "Conectatel TV (720p)",
+    "country": "BO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.enhdtv.com/conectatel/index.m3u8"
     ]
   }
 ]

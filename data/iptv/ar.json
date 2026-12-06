@@ -2209,16 +2209,6 @@
     ]
   },
   {
-    "id": "Space.ar@South",
-    "name": "Space South (720p)",
-    "country": "AR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/space.stream/playlist.m3u8"
-    ]
-  },
-  {
     "id": "QuieroMusicaenmiIdioma.ar@SD",
     "name": "Quiero Musica en mi Idioma (1080p)",
     "country": "AR",

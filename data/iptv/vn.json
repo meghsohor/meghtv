@@ -1238,5 +1238,43 @@
     "urls": [
       "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8"
     ]
+  },
+  {
+    "id": "HTVCPlus.vn@SD",
+    "name": "HTVC Plus (1080p)",
+    "country": "VN",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=132"
+    ]
+  },
+  {
+    "id": "HTVCPureVietnamese.vn@SD",
+    "name": "HTVC Pure Vietnamese (1080p)",
+    "country": "VN",
+    "categories": [
+      "culture",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=13"
+    ]
+  },
+  {
+    "id": "HTVCTravelandLife.vn@SD",
+    "name": "HTVC Travel and Life (1080p)",
+    "country": "VN",
+    "categories": [
+      "travel",
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=133"
+    ]
   }
 ]

@@ -1875,6 +1875,7 @@
     "visible": true,
     "urls": [
       "http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8",
+      "http://194.213.121.1:4321/udp/228.0.0.226:1234",
       "http://str2.iptvhd.ru:8080/DocuBoxHD/index.m3u8"
     ]
   },

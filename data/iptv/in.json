@@ -864,14 +864,13 @@
   },
   {
     "id": "B4UMusic.in@India",
-    "name": "B4U Music (1080p)",
+    "name": "B4U Music (576p)",
     "country": "IN",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
       "http://66.102.126.10:8000/play/a01e/index.m3u8",
       "http://163.61.226.31:9981/stream/channelid/494430938?profile=pass",
       "https://cdn.pishow.tv/ott/live/415/master.m3u8",
@@ -880,6 +879,7 @@
       "https://mumt04.tangotv.in/m18aqlK4B4UMUSIC/index.m3u8",
       "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8",
       "https://tvsen3.aynaott.com/8m7Vmh3K/index.m3u8",
+      "https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8",
       "https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/playlist.m3u8",
       "https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/720p/index.m3u8"
     ]
@@ -893,7 +893,10 @@
     ],
     "visible": true,
     "urls": [
-      "https://mcncdndigital.com/balleballetv/index.m3u8"
+      "https://mcncdndigital.com/balleballetv/index.m3u8",
+      "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8",
+      "https://mcncdndigital.com/BalleBalleTV/livestream/playlist.m3u8",
+      "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8"
     ]
   },
   {
@@ -978,7 +981,8 @@
       "https://cdn.pishow.tv/ott/live/1033/master.m3u8",
       "https://fta.ektv.in/live/646/master.m3u8",
       "https://mumt05.tangotv.in/87NeALx2BHOJPURICINEMA/index.m3u8",
-      "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8"
+      "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8",
+      "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8"
     ]
   },
   {
@@ -1034,7 +1038,8 @@
       "https://vg-pitaaratvlive.akamaized.net/v1/vglive-sk-906482/playlist.m3u8",
       "https://mumbai-edge.smartplaytv.in/channeldivya/index.m3u8",
       "https://fta.ektv.in/live/166/master.m3u8",
-      "https://mumt05.tangotv.in/87NeALx2DIVYA/index.m3u8"
+      "https://mumt05.tangotv.in/87NeALx2DIVYA/index.m3u8",
+      "https://mcncdndigital.com/Divya/livestream/playlist.m3u8"
     ]
   },
   {
@@ -2831,7 +2836,8 @@
       "https://cdn.pishow.tv/ott/live/299/master.m3u8",
       "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "https://samitaorigin.tangotv.in/NDTVINDIA/SAMITAORIGIN/index.m3u8",
-      "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8"
+      "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8",
+      "http://58.147.140.106:8000/play/a0fn/index.m3u8"
     ]
   },
   {
@@ -5721,7 +5727,8 @@
     "visible": true,
     "urls": [
       "https://fta.ektv.in/live/159/master.m3u8",
-      "https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8"
+      "https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8",
+      "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8"
     ]
   },
   {
@@ -9316,6 +9323,7 @@
     "visible": true,
     "urls": [
       "https://fta.ektv.in/live/706/master.m3u8",
+      "https://samitaorigin.tangotv.in/NIREEKSHANATV/SAMITAORIGIN/index.m3u8",
       "https://cdn.pishow.tv/ott/live/965/master.m3u8"
     ]
   },
@@ -10547,7 +10555,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
+      "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
+      "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8"
     ]
   },
   {
@@ -11748,6 +11757,42 @@
     "visible": true,
     "urls": [
       "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeCinema.in@HD",
+    "name": "Zee Cinema HD (1080p)",
+    "country": "IN",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+    ]
+  },
+  {
+    "id": "ME24Tamil.in@SD",
+    "name": "ME24 Tamil (720p)",
+    "country": "IN",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8"
+    ]
+  },
+  {
+    "id": "CTV.in@SD",
+    "name": "CTV (1080p)",
+    "country": "IN",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.ottlive.co.in/ctv/index.m3u8"
     ]
   }
 ]

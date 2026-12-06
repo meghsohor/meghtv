@@ -23323,6 +23323,7 @@
     "urls": [
       "https://tvsen6.aynaott.com/cnn/index.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
       "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8"
     ]
   },
@@ -23519,18 +23520,6 @@
     "urls": [
       "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
       "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8"
-    ]
-  },
-  {
-    "id": "ESPN2LatinAmerica.us@South",
-    "name": "ESPN 2 Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8"
     ]
   },
   {
@@ -26087,6 +26076,199 @@
     "visible": true,
     "urls": [
       "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
+    ]
+  },
+  {
+    "id": "FreeStuff.us@SD",
+    "name": "Free Stuff (576p) [Not 24/7]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://31u.duckdns.org/hls/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimBlackJesus.us@SD",
+    "name": "Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimChannel5.us@SD",
+    "name": "Adult Swim Channel 5 (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimDreamCorpLLC.us@SD",
+    "name": "Adult Swim Dream Corp LLC (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimInfomercials.us@SD",
+    "name": "Adult Swim Infomercials (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimLastStreamOnTheLeft.us@SD",
+    "name": "Adult Swim Last Stream On The Left (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimMetalocalypse.us@SD",
+    "name": "Adult Swim Metalocalypse (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimOffTheAir.us@SD",
+    "name": "Adult Swim Off The Air (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "relax"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimPrimal.us@SD",
+    "name": "Adult Swim Primal (1080p) [Not 24/7]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimRickandMorty.us@SD",
+    "name": "Adult Swim Rick and Morty (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimRobotChicken.us@SD",
+    "name": "Adult Swim Robot Chicken (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimSamuraiJack.us@SD",
+    "name": "Adult Swim Samurai Jack (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimTheEricAndreShow.us@SD",
+    "name": "Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimTheVentureBros.us@SD",
+    "name": "Adult Swim The Venture Bros (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimYourPrettyFaceIsGoingToHell.us@SD",
+    "name": "Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8"
+    ]
+  },
+  {
+    "id": "CartoonNetwork.us@HDEast",
+    "name": "Cartoon Network HD East (1080p) [Not 24/7;Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8"
     ]
   }
 ]

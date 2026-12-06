@@ -1092,16 +1092,16 @@
   },
   {
     "id": "ProCinema.ro@SD",
-    "name": "Pro Cinema (1080p)",
+    "name": "Pro Cinema (576i)",
     "country": "RO",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "https://dokagents.site/live/procinema/mono.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0",
-      "http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6951/index.m3u8",
-      "https://dokagents.site/live/procinema/mono.m3u8"
+      "http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6951/index.m3u8"
     ]
   },
   {
@@ -2852,6 +2852,42 @@
     "visible": true,
     "urls": [
       "https://dokagents.site/live/digilife/mono.m3u8"
+    ]
+  },
+  {
+    "id": "RepublikaNewsTV.ro@SD",
+    "name": "RepublikaNews TV",
+    "country": "RO",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
+    ]
+  },
+  {
+    "id": "DigiWorld.ro@SD",
+    "name": "Digi World (576i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://dokagents.site/live/digiworld/mono.m3u8"
+    ]
+  },
+  {
+    "id": "PrimaComedy.ro@SD",
+    "name": "Prima Comedy",
+    "country": "RO",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "https://dokagents.site/live/primacomedy/mono.m3u8"
     ]
   }
 ]

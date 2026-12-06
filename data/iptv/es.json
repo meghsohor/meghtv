@@ -3622,5 +3622,61 @@
     "urls": [
       "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
     ]
+  },
+  {
+    "id": "AfortunadasTV.es@SD",
+    "name": "Afortunadas TV (720p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cloudvideo.servers10.com:8081/8108/index.m3u8"
+    ]
+  },
+  {
+    "id": "AhoraTV.es@SD",
+    "name": "Ahora TV",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8"
+    ]
+  },
+  {
+    "id": "Canal4Tenerife.es@Main",
+    "name": "Canal 4 Tenerife",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8"
+    ]
+  },
+  {
+    "id": "GoierriIrratiTelebista.es@SD",
+    "name": "Goierri Irrati Telebista",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.gitb.eus/hls/z.m3u8"
+    ]
+  },
+  {
+    "id": "Telemino.es@SD",
+    "name": "Telemino (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8"
+    ]
   }
 ]

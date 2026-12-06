@@ -908,8 +908,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://168.196.127.137:6001/play/a0ay/index.m3u8",
-      "http://186.33.57.100:8000/play/a2r7/index.m3u8"
+      "http://186.33.57.100:8000/play/a2r7/index.m3u8",
+      "http://168.196.127.137:6001/play/a0ay/index.m3u8"
     ]
   },
   {

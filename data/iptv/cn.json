@@ -2166,5 +2166,15 @@
     "urls": [
       "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8"
     ]
+  },
+  {
+    "id": "XinjiangTV5.cn@SD",
+    "name": "Xinjiang TV 5",
+    "country": "CN",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
+    ]
   }
 ]

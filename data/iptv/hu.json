@@ -1923,18 +1923,6 @@
     ]
   },
   {
-    "id": "FilmMania.hu@Romania",
-    "name": "Film Mania Romania (576i)",
-    "country": "HU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dokagents.site/live/filmmania/mono.m3u8"
-    ]
-  },
-  {
     "id": "HirTV.hu@SD",
     "name": "Hir TV",
     "country": "HU",

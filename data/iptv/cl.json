@@ -2384,7 +2384,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8"
+      "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/hd.m3u8",
+      "https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/live.m3u8"
     ]
   },
   {
