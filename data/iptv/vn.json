@@ -1276,5 +1276,18 @@
     "urls": [
       "https://freem3u.xyz/api/live/play.m3u8?vid=133"
     ]
+  },
+  {
+    "id": "YouTV.vn@SD",
+    "name": "You TV",
+    "country": "VN",
+    "categories": [
+      "family",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=31"
+    ]
   }
 ]

@@ -327,6 +327,7 @@
       "http://15.204.246.24:8080/Canal13HD/index.m3u8",
       "http://38.250.127.17:9800/play/a067/index.m3u8",
       "https://pantera1-100gb-cl-movistar.dps.live/t13radio/t13radio.smil/playlist.m3u8",
+      "http://186.33.57.100:8000/play/a1yh/index.m3u8",
       "https://redirector.dps.live/hls/13intav/playlist.m3u8",
       "http://187.102.208.209:8000/play/a099/index.m3u8"
     ]
@@ -447,7 +448,8 @@
     "urls": [
       "http://15.204.246.24:8080/CHVHD/index.m3u8",
       "http://181.78.88.113:9800/play/a05h/index.m3u8",
-      "https://redirector.dps.live/hls/chv/playlist.m3u8"
+      "https://redirector.dps.live/hls/chv/playlist.m3u8",
+      "http://186.33.57.100:8000/play/a13e/index.m3u8"
     ]
   },
   {
@@ -1040,7 +1042,8 @@
     "visible": true,
     "urls": [
       "http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
-      "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8"
+      "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8",
+      "http://186.33.57.100:8000/play/a1h4/index.m3u8"
     ]
   },
   {
@@ -1976,6 +1979,7 @@
       "http://138.121.15.230:9002/TVN/index.m3u8",
       "http://181.78.88.113:9800/play/a09f/index.m3u8",
       "https://iptv.bitred.cl/tvn/index.m3u8",
+      "http://186.33.57.100:8000/play/a10b/index.m3u8",
       "http://38.44.109.41:8003/play/a0gs/index.m3u8"
     ]
   },
@@ -2422,6 +2426,18 @@
     "visible": true,
     "urls": [
       "http://186.33.57.100:8000/play/a2sy/index.m3u8"
+    ]
+  },
+  {
+    "id": "CiudadanoRadio.cl@SD",
+    "name": "Ciudadano Radio (1080p)",
+    "country": "CL",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8"
     ]
   }
 ]

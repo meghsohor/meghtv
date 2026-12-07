@@ -352,6 +352,8 @@
       "http://200.59.191.177:8000/play/a004/index.m3u8",
       "http://200.122.223.13:55000/play/rcn-hd-tdt/index.m3u8",
       "https://barinaslive1.boldmss.com/RCN/RCN.isml/RCN.m3u8",
+      "http://186.33.57.100:8000/play/a2ns/index.m3u8",
+      "https://tinyurl.com/COLcanalrcn",
       "http://209.14.115.253:8081/RCN/index.m3u8",
       "http://190.60.55.141:9083/play/a0n5/index.m3u8"
     ]
@@ -500,7 +502,9 @@
       "http://201.216.147.90:8729/play/a01v",
       "https://barinaslive1.boldmss.com/CARACOL/CARACOL.isml/CARACOL.m3u8",
       "http://181.79.86.130:8000/play/a04w/index.m3u8",
-      "http://181.79.86.130:8000/play/a077/index.m3u8"
+      "http://181.79.86.130:8000/play/a077/index.m3u8",
+      "http://186.33.57.100:8000/play/a2nr/index.m3u8",
+      "https://tinyurl.com/COLcanalcaracol"
     ]
   },
   {
@@ -877,7 +881,8 @@
       "https://stream1.bitred.cl/ntn24/index.m3u8",
       "http://181.78.12.119:16123/play/ch80/index.m3u8",
       "http://181.224.200.5:2277/play/a026/index.m3u8",
-      "http://181.78.8.199:8000/play/a0a6/index.m3u8"
+      "http://181.78.8.199:8000/play/a0a6/index.m3u8",
+      "http://186.33.57.100:8000/play/a227/index.m3u8"
     ]
   },
   {

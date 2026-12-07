@@ -2736,13 +2736,14 @@
   },
   {
     "id": "13emeRue.fr@SD",
-    "name": "13eme Rue",
+    "name": "13eme Rue (1080p)",
     "country": "FR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://92.5.166.217:3000/direct/1295685361",
       "http://192.99.186.30/stream/251/index.m3u8"
     ]
   },

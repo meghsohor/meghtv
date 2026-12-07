@@ -3736,5 +3736,17 @@
     "urls": [
       "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts"
     ]
+  },
+  {
+    "id": "NickelodeonGlobal.uk@SD",
+    "name": "Nickelodeon Global (576p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8"
+    ]
   }
 ]

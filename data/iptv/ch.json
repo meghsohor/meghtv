@@ -289,30 +289,6 @@
     ]
   },
   {
-    "id": "WedoBigStories.ch@SD",
-    "name": "Wedo Big Stories (1080p)",
-    "country": "CH",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "WedoTVAmor.ch@SD",
-    "name": "Wedo TV Amor (1080p)",
-    "country": "CH",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg00735-videosolutions-amg00735c15-wedotv-eu-1915.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-wedotveu/playlist.m3u8"
-    ]
-  },
-  {
     "id": "WaterBear.ch@SD",
     "name": "WaterBear (1080p)",
     "country": "CH",

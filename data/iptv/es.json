@@ -3184,18 +3184,6 @@
     ]
   },
   {
-    "id": "Atreseries.es@SD",
-    "name": "Atreseries (480p)",
-    "country": "ES",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/a3s.mpd"
-    ]
-  },
-  {
     "id": "Nova.es@SD",
     "name": "Nova (1080p)",
     "country": "ES",
@@ -3241,18 +3229,6 @@
     "visible": true,
     "urls": [
       "https://ignac16.github.io/voxel-tv-streams/mega.mpd"
-    ]
-  },
-  {
-    "id": "Atreseries.es@HD",
-    "name": "Atreseries HD (1080p)",
-    "country": "ES",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ignac16.github.io/voxel-tv-streams/a3s.mpd"
     ]
   },
   {
@@ -3677,6 +3653,82 @@
     "visible": true,
     "urls": [
       "https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Beteve.es@SD",
+    "name": "Beteve (1080p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0"
+    ]
+  },
+  {
+    "id": "CanalTaronjaAnoia.es@SD",
+    "name": "Canal Taronja Anoia (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "DejatedeHistoriasTV.es@SD",
+    "name": "Dejate de Historias TV",
+    "country": "ES",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8"
+    ]
+  },
+  {
+    "id": "PopularTVCantabria.es@SD",
+    "name": "Popular TV Cantabria",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8"
+    ]
+  },
+  {
+    "id": "TVAlmassora.es@SD",
+    "name": "TV Almassora (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8"
+    ]
+  },
+  {
+    "id": "TVHellin.es@SD",
+    "name": "TV Hellin (1080p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Tac12.es@SD",
+    "name": "Tac12 (1080p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
     ]
   }
 ]

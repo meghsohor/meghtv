@@ -341,6 +341,7 @@
     "visible": true,
     "urls": [
       "http://45.228.234.9:8000/play/a06o/index.m3u8",
+      "http://186.33.57.100:8000/play/a179/index.m3u8",
       "http://190.61.90.17:40000/play/a03v/index.m3u8"
     ]
   },

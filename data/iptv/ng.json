@@ -656,5 +656,17 @@
     "urls": [
       "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8"
     ]
+  },
+  {
+    "id": "DondeDieuTV.ng@SD",
+    "name": "Don de Dieu TV (1080p)",
+    "country": "NG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.aloreisdigilab.com/master.m3u8"
+    ]
   }
 ]

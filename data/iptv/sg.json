@@ -444,5 +444,17 @@
     "urls": [
       "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8"
     ]
+  },
+  {
+    "id": "NickelodeonAsia.sg@HD",
+    "name": "Nickelodeon Asia HD (1080i)",
+    "country": "SG",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://217.131.2.164:9999/stream/test/nickth/master.m3u8"
+    ]
   }
 ]

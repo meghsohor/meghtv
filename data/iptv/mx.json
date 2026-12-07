@@ -107,6 +107,7 @@
     "urls": [
       "http://38.194.226.190:8000/play/a02r/index.m3u8",
       "https://live-manifest.production-public.tubi.io/live/6bf131c3-d664-424c-93c9-49188a788980/playlist.m3u8",
+      "http://186.33.57.100:8000/play/a1x4/index.m3u8",
       "http://209.14.115.253:8081/azteca-deportes/index.m3u8",
       "http://181.119.66.28:8081/AZTECA-DEPORTES-HD/index.m3u8"
     ]

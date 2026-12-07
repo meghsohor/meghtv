@@ -117,5 +117,17 @@
     "urls": [
       "https://streamnorge.com:8088/hls/tvo.m3u8"
     ]
+  },
+  {
+    "id": "Eurosport.no@SD",
+    "name": "Eurosport",
+    "country": "NO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485"
+    ]
   }
 ]

@@ -1901,6 +1901,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8",
       "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8"
     ]
   },
@@ -2440,6 +2441,42 @@
     "visible": true,
     "urls": [
       "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8"
+    ]
+  },
+  {
+    "id": "TivibuSpor.tr@SD",
+    "name": "Tivibu Spor (1080p)",
+    "country": "TR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8"
+    ]
+  },
+  {
+    "id": "DMAX.tr@SD",
+    "name": "DMAX (1080p)",
+    "country": "TR",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8"
+    ]
+  },
+  {
+    "id": "ANews.tr@SD",
+    "name": "A News (1080p)",
+    "country": "TR",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8"
     ]
   }
 ]

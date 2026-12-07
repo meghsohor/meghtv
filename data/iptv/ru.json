@@ -5849,7 +5849,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
+      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
+      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8"
     ]
   },
   {
@@ -7779,6 +7780,366 @@
     "visible": true,
     "urls": [
       "http://185.121.1.163:8083/Kinoman/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNA2000sMovies.ru@HD",
+    "name": "ANTENNA 2000s Movies",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/2000s/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNA70sMovies.ru@HD",
+    "name": "ANTENNA 70s Movies",
+    "country": "RU",
+    "categories": [
+      "classic"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/70s/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNA80sMovies.ru@HD",
+    "name": "ANTENNA 80s Movies",
+    "country": "RU",
+    "categories": [
+      "classic"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/80s/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAActionComedy.ru@HD",
+    "name": "ANTENNA Action Comedy",
+    "country": "RU",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/komedii-boeviki/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAAdventure.ru@HD",
+    "name": "ANTENNA Adventure",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/priklyucheniya/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAAmoral.ru@HD",
+    "name": "ANTENNA Amoral",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/amoral/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAAnime.ru@HD",
+    "name": "ANTENNA Anime",
+    "country": "RU",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/anime/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNACartoons.ru@HD",
+    "name": "ANTENNA Cartoons",
+    "country": "RU",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/multfilmy/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAChinaHongKong.ru@HD",
+    "name": "ANTENNA China & Hong Kong",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/kitay/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAComedy.ru@HD",
+    "name": "ANTENNA Comedy",
+    "country": "RU",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/komedii/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNACrime.ru@HD",
+    "name": "ANTENNA Crime",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/kriminal-film/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNADetective.ru@HD",
+    "name": "ANTENNA Detective",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/detektivy/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNADisasterMovies.ru@HD",
+    "name": "ANTENNA Disaster Movies",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/katastrofy/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAEpicsLegends.ru@HD",
+    "name": "ANTENNA Epics & Legends",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/epos/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAFamily.ru@HD",
+    "name": "ANTENNA Family",
+    "country": "RU",
+    "categories": [
+      "family"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/dlya-semi/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAFantasy.ru@HD",
+    "name": "ANTENNA Fantasy",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/fentezi/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAGermanCinema.ru@HD",
+    "name": "ANTENNA German Cinema",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/nemeckoe/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAHistoryMovies.ru@HD",
+    "name": "ANTENNA History Movies",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/istoriya/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAHollywoodClassics.ru@HD",
+    "name": "ANTENNA Hollywood Classics",
+    "country": "RU",
+    "categories": [
+      "classic"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/gollivud-klassika/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAHorror.ru@HD",
+    "name": "ANTENNA Horror",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/uzhasy/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAHorrorComedy.ru@HD",
+    "name": "ANTENNA Horror Comedy",
+    "country": "RU",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/komedii-uzhasov/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAKids.ru@HD",
+    "name": "ANTENNA Kids",
+    "country": "RU",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/detskoe/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAKoreanCinema.ru@HD",
+    "name": "ANTENNA Korean Cinema",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/koreyskoe/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAMafiaGangsters.ru@HD",
+    "name": "ANTENNA Mafia & Gangsters",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/mafiya/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAMartialArts.ru@HD",
+    "name": "ANTENNA Martial Arts",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/boevye-iskusstva/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAMonstersZombies.ru@HD",
+    "name": "ANTENNA Monsters & Zombies",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/monstry/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNANewReleases.ru@HD",
+    "name": "ANTENNA New Releases",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/novinki/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNANoir.ru@HD",
+    "name": "ANTENNA Noir",
+    "country": "RU",
+    "categories": [
+      "classic"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/noir/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAWar.ru@HD",
+    "name": "ANTENNA War",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/voennye/index.m3u8"
+    ]
+  },
+  {
+    "id": "ANTENNAWesterns.ru@HD",
+    "name": "ANTENNA Westerns",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.antenna-tv.com/vesterny/index.m3u8"
     ]
   }
 ]

@@ -2235,6 +2235,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/pro7maxxX/index.m3u8",
       "https://s6.hopslan.com/pro7maxxX/index.m3u8",
       "http://178.27.12.3:9981/stream/channelid/1567530044?profile=pass"
     ]
@@ -2248,6 +2249,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/dokuX/index.m3u8",
       "https://s6.hopslan.com/dokuX/index.m3u8",
       "http://178.27.12.3:9981/stream/channelid/1958526590?profile=pass"
     ]
@@ -4789,6 +4791,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/tlcX/index.m3u8",
       "https://s6.hopslan.com/tlcX/index.m3u8"
     ]
   },
@@ -4799,6 +4802,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/tele5X/index.m3u8",
       "https://s6.hopslan.com/tele5X/index.m3u8"
     ]
   },
@@ -4856,6 +4860,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/superX/index.m3u8",
       "https://s6.hopslan.com/superX/index.m3u8"
     ]
   },
@@ -4866,6 +4871,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/3/index.m3u8",
       "https://s6.hopslan.com/rtl2q/index.m3u8"
     ]
   },
@@ -5002,6 +5008,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/5/index.m3u8",
       "https://s6.hopslan.com/voxupz/index.m3u8"
     ]
   },
@@ -5012,6 +5019,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/2/index.m3u8",
       "https://s6.hopslan.com/rtltupz/index.m3u8"
     ]
   },
@@ -5024,6 +5032,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/dmaxX/index.m3u8",
       "https://s6.hopslan.com/dmaxX/index.m3u8"
     ]
   },
@@ -5092,6 +5101,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://wer.hopslan.com/disneyX/index.m3u8",
       "https://s6.hopslan.com/disneyX/index.m3u8"
     ]
   }

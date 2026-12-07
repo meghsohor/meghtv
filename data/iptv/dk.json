@@ -20,7 +20,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8"
+      "https://drlivedr1hls.akamaized.net/hls/live/2113625/drlivedr1/master.m3u8",
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562"
     ]
   },
   {
@@ -44,7 +45,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8"
+      "https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8",
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834"
     ]
   },
   {
@@ -126,6 +128,130 @@
     "visible": true,
     "urls": [
       "https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd"
+    ]
+  },
+  {
+    "id": "TV2.dk@SD",
+    "name": "TV 2",
+    "country": "DK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747"
+    ]
+  },
+  {
+    "id": "DiscoveryChannel.dk@SD",
+    "name": "Discovery Channel",
+    "country": "DK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732"
+    ]
+  },
+  {
+    "id": "TV2News.dk@SD",
+    "name": "TV 2 News",
+    "country": "DK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566"
+    ]
+  },
+  {
+    "id": "TV2Sport.dk@SD",
+    "name": "TV 2 Sport",
+    "country": "DK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942"
+    ]
+  },
+  {
+    "id": "Kanal5.dk@SD",
+    "name": "Kanal 5",
+    "country": "DK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852"
+    ]
+  },
+  {
+    "id": "6eren.dk@SD",
+    "name": "6'eren",
+    "country": "DK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057"
+    ]
+  },
+  {
+    "id": "NationalGeographic.dk@SD",
+    "name": "National Geographic",
+    "country": "DK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150"
+    ]
+  },
+  {
+    "id": "Canal9.dk@SD",
+    "name": "Canal 9",
+    "country": "DK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497"
+    ]
+  },
+  {
+    "id": "Kanal4.dk@SD",
+    "name": "Kanal 4",
+    "country": "DK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686"
+    ]
+  },
+  {
+    "id": "TV3.dk@SD",
+    "name": "TV3",
+    "country": "DK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646"
+    ]
+  },
+  {
+    "id": "TV3Plus.dk@SD",
+    "name": "TV3+",
+    "country": "DK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736"
     ]
   }
 ]

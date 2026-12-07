@@ -3283,5 +3283,41 @@
     "urls": [
       "https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8"
     ]
+  },
+  {
+    "id": "VSportGolf.se@SD",
+    "name": "V Sport Golf",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295"
+    ]
+  },
+  {
+    "id": "InvestigationDiscovery.se@SD",
+    "name": "Investigation Discovery",
+    "country": "SE",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985"
+    ]
+  },
+  {
+    "id": "VSeries.se@SD",
+    "name": "V Series",
+    "country": "SE",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771"
+    ]
   }
 ]
