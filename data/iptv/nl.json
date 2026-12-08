@@ -2163,5 +2163,30 @@
     "urls": [
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071"
     ]
+  },
+  {
+    "id": "FightBox.nl@Rossiya",
+    "name": "FightBox Rossiya",
+    "country": "NL",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://194.213.121.1:4321/udp/228.0.0.229:1234"
+    ]
+  },
+  {
+    "id": "ParamountNetwork.nl@SD",
+    "name": "Paramount Network",
+    "country": "NL",
+    "categories": [
+      "series",
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://195.184.91.188:8080/play/14/index.m3u8"
+    ]
   }
 ]

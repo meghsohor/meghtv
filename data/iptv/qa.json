@@ -267,5 +267,41 @@
     "urls": [
       "http://92.118.39.47:8081/bein1fr/index.m3u8"
     ]
+  },
+  {
+    "id": "beINSportsEnglish1.qa@SD",
+    "name": "beIN Sports English 1 (576p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+    ]
+  },
+  {
+    "id": "beINSportsEnglish2.qa@SD",
+    "name": "beIN Sports English 2 (576p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+    ]
+  },
+  {
+    "id": "beINSportsEnglish3.qa@SD",
+    "name": "beIN Sports English 3 (576p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+    ]
   }
 ]

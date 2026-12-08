@@ -2889,5 +2889,17 @@
     "urls": [
       "https://dokagents.site/live/primacomedy/mono.m3u8"
     ]
+  },
+  {
+    "id": "SmartTV.ro@SD",
+    "name": "Smart TV (576i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
+    ]
   }
 ]

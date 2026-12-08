@@ -6822,7 +6822,8 @@
     "urls": [
       "http://138.121.15.230:9002/A&E/index.m3u8",
       "http://190.93.224.42/AYE/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/aye/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/aye/index.m3u8",
+      "http://38.250.174.39:8199/play/a012/index.m3u8"
     ]
   },
   {
@@ -12497,7 +12498,8 @@
       "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
       "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
       "http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8",
+      "http://38.250.174.39:8199/play/a010/index.m3u8"
     ]
   },
   {
@@ -25818,7 +25820,8 @@
     "visible": true,
     "urls": [
       "http://181.78.197.59:8000/play/a07s/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/warner/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/warner/index.m3u8",
+      "http://38.250.174.39:8199/play/a03u/index.m3u8"
     ]
   },
   {

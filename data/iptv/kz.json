@@ -8,9 +8,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/388/index.m3u8",
       "https://fs.uplink.kz/31kanal/mono.m3u8?token=onlinetv",
-      "https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8"
+      "https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8",
+      "http://stream.mcquack.net/388/index.m3u8"
     ]
   },
   {
@@ -69,8 +69,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/28/index.m3u8",
-      "https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv"
+      "https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv",
+      "http://stream.mcquack.net/28/index.m3u8"
     ]
   },
   {
@@ -118,8 +118,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/27/index.m3u8",
-      "https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv"
+      "https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv",
+      "http://stream.mcquack.net/27/index.m3u8"
     ]
   },
   {
@@ -179,8 +179,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/26/index.m3u8",
-      "https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv"
+      "https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv",
+      "http://stream.mcquack.net/26/index.m3u8"
     ]
   },
   {
@@ -254,8 +254,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/389/index.m3u8",
-      "https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv"
+      "https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv",
+      "http://stream.mcquack.net/389/index.m3u8"
     ]
   },
   {
@@ -272,15 +272,15 @@
   },
   {
     "id": "Qazaqstan.kz@HD",
-    "name": "Qazaqstan HD (1080p)",
+    "name": "Qazaqstan HD (1080p) [Not 24/7]",
     "country": "KZ",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/71/index.m3u8",
-      "https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8"
+      "https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8",
+      "http://stream.mcquack.net/71/index.m3u8"
     ]
   },
   {
@@ -297,15 +297,15 @@
   },
   {
     "id": "QazSport.kz@SD",
-    "name": "QazSport (1080p)",
+    "name": "QazSport (480p) [Geo-blocked]",
     "country": "KZ",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/72/index.m3u8",
       "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
+      "http://stream.mcquack.net/72/index.m3u8",
       "https://fs.uplink.kz/qazsport_hd/mono.m3u8?token=onlinetv"
     ]
   },

@@ -2331,18 +2331,6 @@
     ]
   },
   {
-    "id": "KCLTV.in@SD",
-    "name": "KCL TV (720p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://kcltv.livebox.co.in/kclhls/live.m3u8"
-    ]
-  },
-  {
     "id": "KhabrainAbhiTak.in@SD",
     "name": "Khabrain Abhi Tak (576p)",
     "country": "IN",
@@ -2738,20 +2726,6 @@
     "urls": [
       "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
       "https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8"
-    ]
-  },
-  {
-    "id": "MTV.in@HD",
-    "name": "MTV HD (396p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
-      "http://116.90.120.149:8000/play/a136/index.m3u8",
-      "http://51.75.127.199:3141/mtvhd/index.m3u8"
     ]
   },
   {
@@ -4217,18 +4191,6 @@
     ]
   },
   {
-    "id": "SanskarWebTV.in@SD",
-    "name": "Sanskar Web TV (1080p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8"
-    ]
-  },
-  {
     "id": "SatsangTV.in@SD",
     "name": "Satsang TV (1080p)",
     "country": "IN",
@@ -4240,18 +4202,6 @@
       "https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8",
       "https://d2vfwvjxwtwq1t.cloudfront.net/out/v1/6b24239d5517495b986e7705490c6e65/index.m3u8",
       "https://fta.ektv.in/live/341/master.m3u8"
-    ]
-  },
-  {
-    "id": "SatsangWebTV.in@SD",
-    "name": "Satsang Web TV (1080p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8"
     ]
   },
   {
@@ -4455,20 +4405,6 @@
     ]
   },
   {
-    "id": "SonyWah.in@SD",
-    "name": "Sony Wah (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass",
-      "https://sl.vodep39240327.workers.dev/channel/SONY+WAH.m3u8",
-      "https://cloudplay-sonyliv.pages.dev/wah.m3u8"
-    ]
-  },
-  {
     "id": "SouthStation.in@HD",
     "name": "South Station (1080p)",
     "country": "IN",
@@ -4494,18 +4430,6 @@
       "https://stream.ottlive.co.in/spondon/index.m3u8",
       "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f13c5ec-ea4e-4a11-aebe-c03654daf4bd/index.m3u8",
       "https://mumt05.tangotv.in/87NeALx2SPONDON/index.m3u8"
-    ]
-  },
-  {
-    "id": "Starnet.in@SD",
-    "name": "Starnet (480p)",
-    "country": "IN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5a1178b42cc03.streamlock.net/8220/8220/playlist.m3u8"
     ]
   },
   {
@@ -4657,18 +4581,6 @@
       "https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8",
       "https://mumt04.tangotv.in/m18aqlK4SVBCTELUGU/index.m3u8",
       "https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "SwatantraTV.in@SD",
-    "name": "Swatantra TV (1080p)",
-    "country": "IN",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8"
     ]
   },
   {
@@ -5158,16 +5070,6 @@
     "visible": true,
     "urls": [
       "http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "VTU.in@SD",
-    "name": "VTU (1080p)",
-    "country": "IN",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://lbgo.bozztv.com/ssh101/ssh101/afghantheatretv/playlist.m3u8"
     ]
   },
   {
@@ -6782,19 +6684,6 @@
     ]
   },
   {
-    "id": "ZeeTamil.in@HD",
-    "name": "Zee Tamil HD (720p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8",
-      "https://d2o8pibksxtln6.cloudfront.net/live/media/Zee_Tamil_HD/hls/Zee_Tamil_HD.m3u8"
-    ]
-  },
-  {
     "id": "ZodiakTV.in@SD",
     "name": "Zodiak TV (1080p)",
     "country": "IN",
@@ -7316,36 +7205,6 @@
       "https://livetv.shamon-cable.net:8443/Sony-8/index.m3u8",
       "http://103.151.60.162:2122/play/a023/index.m3u8?hls",
       "https://cloudplay-sonyliv.pages.dev/aath.m3u8"
-    ]
-  },
-  {
-    "id": "SonyYay.in@SD",
-    "name": "Sony Yay! (1080p)",
-    "country": "IN",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://r2.amml.in/sony-yay/live.m3u8",
-      "https://livetv.shamon-cable.net:8443/sony_yay/index.m3u8",
-      "http://103.165.93.31:8095/sonyYay/index.m3u8",
-      "https://cloudplay-sonyliv.pages.dev/yay.m3u8"
-    ]
-  },
-  {
-    "id": "SonyPal.in@SD",
-    "name": "Sony Pal (576p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
-      "http://59.103.38.46:8000/play/a0ac/index.m3u8",
-      "https://cloudplay-sonyliv.pages.dev/pal.m3u8"
     ]
   },
   {
@@ -8215,18 +8074,6 @@
     ]
   },
   {
-    "id": "SwastikTV.in@SD",
-    "name": "Swastik TV (720p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://server.playontv.in/swastiktv/index.m3u8"
-    ]
-  },
-  {
     "id": "ThendralTV.in@SD",
     "name": "Thendral TV (576p)",
     "country": "IN",
@@ -8541,18 +8388,6 @@
       "https://fta.ektv.in/live/148/148_0.m3u8",
       "https://d2lk5u59tns74c.cloudfront.net/out/v1/4f053f2c12a24641bf701fb7f2376750/index.m3u8",
       "https://cdn.pishow.tv/ott/live/9/master.m3u8"
-    ]
-  },
-  {
-    "id": "BhakthiSiri.in@SD",
-    "name": "Bhakthi Siri (576p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8"
     ]
   },
   {
@@ -9486,18 +9321,6 @@
     ]
   },
   {
-    "id": "AnandpurLive.in@HD",
-    "name": "Anandpur Live (720p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8"
-    ]
-  },
-  {
     "id": "BhaktiDhara.in@SD",
     "name": "Bhakti Dhara (720p)",
     "country": "IN",
@@ -9682,18 +9505,6 @@
     ]
   },
   {
-    "id": "AshwaveegaNews24x7.in@SD",
-    "name": "Ashwaveega News 24x7 (720p)",
-    "country": "IN",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8"
-    ]
-  },
-  {
     "id": "SonarBangla.in@SD",
     "name": "Sonar Bangla (360p)",
     "country": "IN",
@@ -9703,18 +9514,6 @@
     "visible": true,
     "urls": [
       "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8"
-    ]
-  },
-  {
-    "id": "ATNSamachar.in@SD",
-    "name": "ATN Samachar (1080p)",
-    "country": "IN",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://newsliveindia.com:4433/atn/index.m3u8"
     ]
   },
   {
@@ -9802,18 +9601,6 @@
     "visible": true,
     "urls": [
       "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
-    ]
-  },
-  {
-    "id": "ZeeTamil.in@SD",
-    "name": "Zee Tamil (576p) [Geo-blocked]",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Tamil/dash/drm/index.mpd"
     ]
   },
   {
@@ -9940,19 +9727,6 @@
     ]
   },
   {
-    "id": "PunjabiBeatsHD.in@HD",
-    "name": "Punjabi Beats HD (576p)",
-    "country": "IN",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8",
-      "https://mumt01.tangotv.in/O5aw8Zn3PUNJABIBEATSHD/index.m3u8"
-    ]
-  },
-  {
     "id": "PuthiyaThalaimuraiExpress.in@SD",
     "name": "Puthiya Thalaimurai Express (720p)",
     "country": "IN",
@@ -9974,18 +9748,6 @@
     "visible": true,
     "urls": [
       "https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/etswadesh/etswadesh_master.m3u8"
-    ]
-  },
-  {
-    "id": "AMNTV.in@SD",
-    "name": "AMN TV (576p)",
-    "country": "IN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.onecloudlive.in/amn/amntv/index.m3u8"
     ]
   },
   {
@@ -10023,43 +9785,6 @@
     "visible": true,
     "urls": [
       "http://sanatan.valamtv.in/hls/shree/bhattji.m3u8"
-    ]
-  },
-  {
-    "id": "ShikshaTV.in@SD",
-    "name": "Shiksha TV (720p)",
-    "country": "IN",
-    "categories": [
-      "culture",
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.89.46.106:8080/hls/shikshatvhd/index.m3u8"
-    ]
-  },
-  {
-    "id": "ShaheedanShahib.in@SD",
-    "name": "Shaheedan Shahib (576p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumt03.tangotv.in/Dsly5z3HSHAHEEDBABADEEPSINGH/index.m3u8"
-    ]
-  },
-  {
-    "id": "ShaheedanLive.in@SD",
-    "name": "Shaheedan Live (576p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumt06.tangotv.in/qYyB8fXVSHAHEEDDANLIVE/index.m3u8"
     ]
   },
   {
@@ -10572,66 +10297,6 @@
     ]
   },
   {
-    "id": "ColorsCineplexBollywood.in@SD",
-    "name": "Colors Cineplex Bollywood (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass"
-    ]
-  },
-  {
-    "id": "ColorsCineplexSuperhits.in@SD",
-    "name": "Colors Cineplex Superhits (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass"
-    ]
-  },
-  {
-    "id": "ColorsRishtey.in@SD",
-    "name": "Colors Rishtey (576p)",
-    "country": "IN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass"
-    ]
-  },
-  {
-    "id": "StarUtsav.in@SD",
-    "name": "Star Utsav (576p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/894286890?profile=pass"
-    ]
-  },
-  {
-    "id": "StarUtsavMovies.in@SD",
-    "name": "Star Utsav Movies (576p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://163.61.226.31:9981/stream/channelid/1225596390?profile=pass"
-    ]
-  },
-  {
     "id": "D5ChannelPunjabi.in@SD",
     "name": "D5 Channel Punjabi (1080p)",
     "country": "IN",
@@ -10642,18 +10307,6 @@
     "urls": [
       "https://d5.tv360.ca:3453/live/cd5live.m3u8",
       "https://d5channel.akamaized.net/D5Channel/master.m3u8"
-    ]
-  },
-  {
-    "id": "SITI24x7.in@SD",
-    "name": "SITI 24x7 (1080p)",
-    "country": "IN",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://www.schannels.in/SITI24X7_1/index.m3u8"
     ]
   },
   {
@@ -10951,18 +10604,6 @@
     "urls": [
       "https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8",
       "https://sanjhatv.kableone.com/sanjhatv/master.m3u8"
-    ]
-  },
-  {
-    "id": "SikhRatnavali.in@SD",
-    "name": "Sikh Ratnavali (1080p)",
-    "country": "IN",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://livetv.kableone.com/hls/live/2111218/SikhRatnavali/master.m3u8"
     ]
   },
   {
@@ -11544,18 +11185,6 @@
     ]
   },
   {
-    "id": "ColorsBangla.in@SD",
-    "name": "Colors Bangla (1080p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.16.24.4:8083/12.m3u8"
-    ]
-  },
-  {
     "id": "MediaTodayNewsHD.in@SD",
     "name": "Media Today News HD (1080p)",
     "country": "IN",
@@ -11580,18 +11209,6 @@
     ]
   },
   {
-    "id": "NewsAdda.in@SD",
-    "name": "News Adda (720p)",
-    "country": "IN",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8"
-    ]
-  },
-  {
     "id": "NewStar.in@SD",
     "name": "NewStar (576p)",
     "country": "IN",
@@ -11613,18 +11230,6 @@
     "visible": true,
     "urls": [
       "https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonySportsTen2.in@SD",
-    "name": "Sony Sports Ten 2 (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.16.24.4:8083/6.m3u8"
     ]
   },
   {
@@ -11673,18 +11278,6 @@
     "visible": true,
     "urls": [
       "http://103.175.73.12:8080/live/270/270_0.m3u8"
-    ]
-  },
-  {
-    "id": "ZeeBangla.in@SD",
-    "name": "Zee Bangla (1080p)",
-    "country": "IN",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.16.24.4:8083/10.m3u8"
     ]
   },
   {

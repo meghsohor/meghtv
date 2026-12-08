@@ -110,18 +110,6 @@
     ]
   },
   {
-    "id": "ARTTV.gr@SD",
-    "name": "ART TV",
-    "country": "GR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rtmp.win:3696/live/arttvgrlive.m3u8"
-    ]
-  },
-  {
     "id": "AstraTV.gr@SD",
     "name": "Astra TV (1080p)",
     "country": "GR",
@@ -249,18 +237,6 @@
     ]
   },
   {
-    "id": "DionTV.gr@SD",
-    "name": "Dion TV (1080p)",
-    "country": "GR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rtmp.win:3650/live/diontvlive.m3u8"
-    ]
-  },
-  {
     "id": "EcclesiaTV.gr@SD",
     "name": "Ecclesia TV (1080p)",
     "country": "GR",
@@ -328,18 +304,6 @@
     "visible": true,
     "urls": [
       "https://rtmp.win:3929/live/epiruslive.m3u8"
-    ]
-  },
-  {
-    "id": "ERT3.gr@SD",
-    "name": "ERT3 (1080p)",
-    "country": "GR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8"
     ]
   },
   {
@@ -564,18 +528,6 @@
     ]
   },
   {
-    "id": "NetmaxTV.gr@SD",
-    "name": "Netmax TV (720p)",
-    "country": "GR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "NotioiTV.gr@SD",
     "name": "Notioi TV (1080p)",
     "country": "GR",
@@ -718,18 +670,6 @@
     ]
   },
   {
-    "id": "StartTV.gr@SD",
-    "name": "Start TV (480p)",
-    "country": "GR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8"
-    ]
-  },
-  {
     "id": "SyrosTV1.gr@SD",
     "name": "Syros TV1 (720p)",
     "country": "GR",
@@ -832,18 +772,6 @@
     "visible": true,
     "urls": [
       "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ANT1Satellite.gr@SD",
-    "name": "ANT1 Satellite",
-    "country": "GR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://194.156.236.36/stream/13/index.m3u8"
     ]
   },
   {

@@ -875,16 +875,16 @@
   },
   {
     "id": "MezzoLive.fr@SD",
-    "name": "Mezzo Live (1080p)",
+    "name": "Mezzo Live",
     "country": "FR",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/276/index.m3u8",
       "http://45.84.187.172:3001/udp/239.10.10.76:5000",
       "https://test.946985.filegear-sg.me/proxy/749755700e4ed9c6",
+      "http://stream.mcquack.net/276/index.m3u8",
       "http://str2.iptvhd.ru:8080/mezzo_live_hd/index.m3u8"
     ]
   },

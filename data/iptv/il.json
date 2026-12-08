@@ -13,15 +13,16 @@
   },
   {
     "id": "Channel13.il@SD",
-    "name": "Channel 13 (1080p)",
+    "name": "Reshet 13 (720p)",
     "country": "IL",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/295/index.m3u8",
-      "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8"
+      "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
+      "http://stream.mcquack.net/295/index.m3u8"
     ]
   },
   {
@@ -185,37 +186,40 @@
   },
   {
     "id": "KanEducational.il@SD",
-    "name": "Kan Educational (720p)",
+    "name": "Kan Educational",
     "country": "IL",
     "categories": [
       "education"
     ],
     "visible": true,
     "urls": [
+      "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8",
       "http://stream.mcquack.net/378/index.m3u8"
     ]
   },
   {
     "id": "Keshet12.il@SD",
-    "name": "Keshet 12 (1080p)",
+    "name": "Keshet 12",
     "country": "IL",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8",
       "http://stream.mcquack.net/294/index.m3u8"
     ]
   },
   {
     "id": "KnessetChannel.il@SD",
-    "name": "Knesset Channel (576p)",
+    "name": "Knesset Channel",
     "country": "IL",
     "categories": [
       "legislative"
     ],
     "visible": false,
     "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8",
       "http://stream.mcquack.net/48/index.m3u8",
       "https://contact.gostreaming.tv/Knesset/myStream/playlist.m3u8"
     ]

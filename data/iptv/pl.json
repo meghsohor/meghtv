@@ -2388,5 +2388,17 @@
       "https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8",
       "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8"
     ]
+  },
+  {
+    "id": "ATMRozrywka.pl@HD",
+    "name": "ATM Rozrywka (1080p)",
+    "country": "PL",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8"
+    ]
   }
 ]

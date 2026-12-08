@@ -1289,5 +1289,15 @@
     "urls": [
       "https://freem3u.xyz/api/live/play.m3u8?vid=31"
     ]
+  },
+  {
+    "id": "HiTV.vn@SD",
+    "name": "HiTV",
+    "country": "VN",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=32"
+    ]
   }
 ]

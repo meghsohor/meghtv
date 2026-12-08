@@ -202,15 +202,15 @@
   },
   {
     "id": "ATR.ua@SD",
-    "name": "ATR (1080p)",
+    "name": "ATR (720p)",
     "country": "UA",
     "categories": [
       "culture"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/244/index.m3u8",
-      "https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8"
+      "https://atr-live.cdn-01.cosmonova.net.ua/hls/atr_ua_hi/index.m3u8",
+      "http://stream.mcquack.net/244/index.m3u8"
     ]
   },
   {
@@ -269,8 +269,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/291/index.m3u8",
-      "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8"
+      "https://api-tv.ipnet.ua/api/v1/manifest/2118742539.m3u8",
+      "http://stream.mcquack.net/291/index.m3u8"
     ]
   },
   {
@@ -333,15 +333,15 @@
   },
   {
     "id": "DIM.ua@SD",
-    "name": "DIM (576p)",
+    "name": "DIM",
     "country": "UA",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/383/index.m3u8",
-      "https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8"
+      "https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8",
+      "http://stream.mcquack.net/383/index.m3u8"
     ]
   },
   {
@@ -614,15 +614,15 @@
   },
   {
     "id": "K2.ua@SD",
-    "name": "K2 (1080p)",
+    "name": "K2 (720p)",
     "country": "UA",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/324/index.m3u8",
-      "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8"
+      "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8",
+      "http://stream.mcquack.net/324/index.m3u8"
     ]
   },
   {
@@ -745,15 +745,15 @@
   },
   {
     "id": "MaincastSport.ua@SD",
-    "name": "Maincast Sport (1080p)",
+    "name": "Maincast Sport",
     "country": "UA",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/490/index.m3u8",
-      "srt://87.245.216.208:5001"
+      "srt://87.245.216.208:5001",
+      "http://stream.mcquack.net/490/index.m3u8"
     ]
   },
   {
@@ -776,8 +776,8 @@
     "visible": true,
     "urls": [
       "http://dtv.vol.net.ua/MEGA_HD/index.m3u8",
-      "http://stream.mcquack.net/325/index.m3u8",
-      "https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8"
+      "https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8",
+      "http://stream.mcquack.net/325/index.m3u8"
     ]
   },
   {
@@ -892,15 +892,15 @@
   },
   {
     "id": "NTN.ua@SD",
-    "name": "NTN (1080p)",
+    "name": "NTN (1080i)",
     "country": "UA",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/326/index.m3u8",
       "https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8",
+      "http://stream.mcquack.net/326/index.m3u8",
       "http://str2.iptvhd.ru:8080/NTN/index.m3u8"
     ]
   },
@@ -989,15 +989,15 @@
   },
   {
     "id": "PixelTV.ua@SD",
-    "name": "Pixel TV (1080p)",
+    "name": "Pixel TV (720p)",
     "country": "UA",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "http://stream.mcquack.net/323/index.m3u8",
-      "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8"
+      "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
+      "http://stream.mcquack.net/323/index.m3u8"
     ]
   },
   {
