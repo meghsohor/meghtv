@@ -343,15 +343,15 @@
   },
   {
     "id": "KBSWorld.kr@SD",
-    "name": "KBS World (720p)",
+    "name": "KBS World (576p)",
     "country": "KR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://stream8.cinerama.uz/1448/playlist.m3u8",
       "http://31.148.48.15/KBS_World/index.m3u8",
+      "https://stream8.cinerama.uz/1448/playlist.m3u8",
       "https://liveh12.vtvprime.vn/hls/KBS/03.m3u8"
     ]
   },
@@ -885,6 +885,16 @@
     "urls": [
       "http://202.60.106.14:8080/214/playlist.m3u8",
       "http://202.60.106.14:21585/214/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "WBCTV.kr@SD",
+    "name": "WBC TV (1080p)",
+    "country": "KR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8"
     ]
   }
 ]

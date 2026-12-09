@@ -22,5 +22,17 @@
     "urls": [
       "http://rtmp.ott.mx1.com/tvge1/tvge1/playlist.m3u8"
     ]
+  },
+  {
+    "id": "TVGEInternacional.gq@SD",
+    "name": "TVGE Internacional (720p)",
+    "country": "GQ",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rpn.bozztv.com/ses/tvge/tvge.smil/playlist.m3u8"
+    ]
   }
 ]

@@ -2065,13 +2065,14 @@
   },
   {
     "id": "BelsatTV.pl@SD",
-    "name": "Belsat TV (576i)",
+    "name": "Belsat TV",
     "country": "PL",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "http://138.201.201.47/playlist.php?id=belsattv",
       "https://iptv.prosto.tv/ch171/index.m3u8",
       "http://78.62.9.23:55555/Belsat"
     ]

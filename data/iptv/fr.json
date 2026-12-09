@@ -3206,5 +3206,15 @@
     "urls": [
       "https://tv.airconnectradio.com/live.m3u8"
     ]
+  },
+  {
+    "id": "Sud1ere.fr@SD",
+    "name": "Sud1ere (1080p)",
+    "country": "FR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8"
+    ]
   }
 ]

@@ -1059,5 +1059,18 @@
     "urls": [
       "http://186.33.57.100:8000/play/a25t/index.m3u8"
     ]
+  },
+  {
+    "id": "MasNetworkTelevision.ve@SD",
+    "name": "Mas Network Television (720p)",
+    "country": "VE",
+    "categories": [
+      "entertainment",
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8"
+    ]
   }
 ]

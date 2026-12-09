@@ -2230,13 +2230,14 @@
   },
   {
     "id": "MEGOGOSport.ua@SD",
-    "name": "MEGOGO Sport (1080p)",
+    "name": "MEGOGO Sport",
     "country": "UA",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://194.213.121.1:4321/udp/228.0.0.19:1234",
       "http://5.188.159.128:8070/megogo_sport/index.m3u8"
     ]
   },

@@ -417,9 +417,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
       "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv",
       "http://31.148.48.15/Bridge_TV_Classic/index.m3u8",
+      "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
       "http://stream.mcquack.net/272/index.m3u8",
       "http://str2.iptvhd.ru:8080/Bridge_TV_Classic/index.m3u8"
     ]
@@ -445,8 +445,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8",
       "http://31.148.48.15/Bridge_TV_Dance/index.m3u8",
+      "http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8",
       "http://s7.merlive.am/BRIDGETV/index.m3u8",
       "http://stream.mcquack.net/320/index.m3u8"
     ]
@@ -1218,8 +1218,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://5.188.159.128:8070/KINOPREMIERA/index.m3u8",
-      "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8"
+      "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8",
+      "http://5.188.159.128:8070/KINOPREMIERA/index.m3u8"
     ]
   },
   {
@@ -1262,8 +1262,8 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
-      "http://5.188.159.128:8070/kinosvidanie/index.m3u8",
       "https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv",
+      "http://5.188.159.128:8070/kinosvidanie/index.m3u8",
       "http://s7.merlive.am/Kinosvidanie/index.m3u8",
       "http://stream.mcquack.net/171/index.m3u8"
     ]
@@ -1509,9 +1509,9 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1219/tracks-v1a1/mono.m3u8",
-      "http://5.188.159.128:8070/mir_24/index.m3u8",
       "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8",
       "http://31.148.48.15/Mir_24/index.m3u8",
+      "http://5.188.159.128:8070/mir_24/index.m3u8",
       "http://s7.merlive.am/Mir24/index.m3u8",
       "http://str2.iptvhd.ru:8080/mir_24/index.m3u8"
     ]
@@ -1987,15 +1987,15 @@
   },
   {
     "id": "NTVMir.ru@SD",
-    "name": "NTV Mir (576p)",
+    "name": "НТВ Мир (576p)",
     "country": "RU",
     "categories": [
       "culture"
     ],
     "visible": true,
     "urls": [
-      "http://5.188.159.128:8070/ntvmir_TV/index.m3u8",
       "https://streaming.thestream.cyou/live/213.m3u8",
+      "http://5.188.159.128:8070/ntvmir_TV/index.m3u8",
       "http://s7.merlive.am/NTVMir/index.m3u8",
       "https://fs.uplink.kz/ntv_mir/mono.m3u8?token=onlinetv",
       "http://str2.iptvhd.ru:8080/NTV_Mir/index.m3u8"

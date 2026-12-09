@@ -25833,6 +25833,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://92.83.151.161:8808/play/a053/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8"
     ]
   },
@@ -26338,6 +26339,32 @@
     "visible": true,
     "urls": [
       "http://38.250.174.39:8199/play/a03f/index.m3u8"
+    ]
+  },
+  {
+    "id": "RiahTV.us@HD",
+    "name": "Riah TV (720p)",
+    "country": "US",
+    "categories": [
+      "comedy",
+      "classic",
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.riahstudio.com/live.m3u8"
+    ]
+  },
+  {
+    "id": "MaEzerSemayTV.us@SD",
+    "name": "MaEzer Semay TV (1080p)",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8"
     ]
   }
 ]

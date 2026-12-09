@@ -759,7 +759,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8"
+      "https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8",
+      "https://hls01ns.antenaplay.ro/hls/tvr-cultural-sd/index.m3u8"
     ]
   },
   {
@@ -824,7 +825,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8"
+      "https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8",
+      "https://hls01ns.antenaplay.ro/hls/tvr-sport-hd/index.m3u8"
     ]
   },
   {
@@ -2062,13 +2064,14 @@
   },
   {
     "id": "NHLAntenaPlay.ro@SD",
-    "name": "NHL AntenaPlay (576p) [Not 24/7]",
+    "name": "NHL AntenaPlay (576i) [Not 24/7]",
     "country": "RO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-12-1411/chunklist.m3u8"
@@ -2076,13 +2079,14 @@
   },
   {
     "id": "DigiSport4.ro@SD",
-    "name": "Digi Sport 4 (576i)",
+    "name": "Digi Sport 4 (1080i)",
     "country": "RO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://92.83.151.161:8808/play/a04d/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
       "http://sultanios.alwaysdata.net/vavo.php?ID=4124538275"
     ]
@@ -2250,13 +2254,14 @@
   },
   {
     "id": "DigiSport2.ro@SD",
-    "name": "Digi Sport 2 (576i)",
+    "name": "Digi Sport 2 (1080i)",
     "country": "RO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://92.83.151.161:8808/play/a046/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm"
     ]
   },
@@ -2900,6 +2905,112 @@
     "visible": true,
     "urls": [
       "https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TVR1.ro@HD",
+    "name": "TVR 1 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "TVR2.ro@HD",
+    "name": "TVR 2 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "TVR3.ro@HD",
+    "name": "TVR 3 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DigiSport1.ro@HD",
+    "name": "Digi Sport 1 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://92.83.151.161:8808/play/a041/index.m3u8"
+    ]
+  },
+  {
+    "id": "DigiSport3.ro@HD",
+    "name": "Digi Sport 3 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://92.83.151.161:8808/play/a048/index.m3u8"
+    ]
+  },
+  {
+    "id": "NationalGeographic.ro@HD",
+    "name": "National Geographic HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://92.83.151.161:8808/play/a042/index.m3u8"
+    ]
+  },
+  {
+    "id": "FoodNetwork.ro@HD",
+    "name": "Food Network HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "http://92.83.151.161:8808/play/a050/index.m3u8"
+    ]
+  },
+  {
+    "id": "Diva.ro@HD",
+    "name": "Diva (1080i)",
+    "country": "RO",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://92.83.151.161:8808/play/a052/index.m3u8"
+    ]
+  },
+  {
+    "id": "UTV.ro@HD",
+    "name": "UTV HD (1080i)",
+    "country": "RO",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://92.83.151.161:8808/play/a054/index.m3u8"
     ]
   }
 ]

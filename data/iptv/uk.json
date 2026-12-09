@@ -3791,5 +3791,18 @@
     "urls": [
       "http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001"
     ]
+  },
+  {
+    "id": "CelebTVUK.uk@HD",
+    "name": "Celeb TV UK (1080p)",
+    "country": "UK",
+    "categories": [
+      "music",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.phil.rocks/live/stream.m3u8"
+    ]
   }
 ]

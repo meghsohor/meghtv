@@ -174,10 +174,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.224.97.181:9999/EcuadorTV/index.m3u8",
-      "http://38.44.109.41:8003/play/a0e9/index.m3u8",
       "https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8",
-      "http://186.33.57.100:8000/play/a19h/index.m3u8"
+      "http://186.33.57.100:8000/play/a19h/index.m3u8",
+      "http://45.224.97.181:9999/EcuadorTV/index.m3u8",
+      "http://38.44.109.41:8003/play/a0e9/index.m3u8"
     ]
   },
   {
@@ -194,17 +194,17 @@
   },
   {
     "id": "Ecuavisa.ec@Quito",
-    "name": "Ecuavisa (1080p)",
+    "name": "Ecuavisa Quito (1080p) [Not 24/7]",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://45.171.108.253:8888/ECUAVISA/index.m3u8",
-      "http://45.224.97.181:9999/Ecuavisa/index.m3u8",
       "https://redirector.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8",
-      "http://186.33.57.100:8000/play/a2cl/index.m3u8"
+      "http://186.33.57.100:8000/play/a2cl/index.m3u8",
+      "http://45.171.108.253:8888/ECUAVISA/index.m3u8",
+      "http://45.224.97.181:9999/Ecuavisa/index.m3u8"
     ]
   },
   {
@@ -264,10 +264,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.224.97.181:9999/Gamavision/index.m3u8",
       "http://181.78.211.244:8000/play/a0a2/index.m3u8",
       "https://stream.esradioecuador.com/hls/stream.m3u8",
-      "http://186.33.57.100:8000/play/a19i/index.m3u8"
+      "http://186.33.57.100:8000/play/a19i/index.m3u8",
+      "http://45.224.97.181:9999/Gamavision/index.m3u8"
     ]
   },
   {
@@ -538,15 +538,15 @@
   },
   {
     "id": "OromarTV.ec@SD",
-    "name": "Oromar TV (1080p)",
+    "name": "Oromar TV (720p)",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://45.224.97.181:9999/Oromar/index.m3u8",
-      "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8"
+      "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8",
+      "http://45.224.97.181:9999/Oromar/index.m3u8"
     ]
   },
   {
@@ -694,32 +694,32 @@
   },
   {
     "id": "RTS.ec@SD",
-    "name": "RTS (1080p)",
+    "name": "RTS (720p)",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://45.171.108.253:8888/RTS/index.m3u8",
-      "http://45.224.97.181:9999/RTS/index.m3u8",
       "http://157.100.248.242:8080/RTSHD/index.m3u8",
       "http://186.33.57.100:8000/play/a19l/index.m3u8",
+      "http://45.171.108.253:8888/RTS/index.m3u8",
+      "http://45.224.97.181:9999/RTS/index.m3u8",
       "https://d2w3o8zn50cs1k.cloudfront.net/ts:abr.m3u8"
     ]
   },
   {
     "id": "RTU.ec@SD",
-    "name": "RTU (1080p)",
+    "name": "RTU (1080p) [Not 24/7]",
     "country": "EC",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://45.224.97.181:9999/RTU/index.m3u8",
       "https://video1.makrodigital.com/rtu/rtu/chunks.m3u8?nimblesessionid=",
-      "http://186.33.57.100:8000/play/a22c/index.m3u8"
+      "http://186.33.57.100:8000/play/a22c/index.m3u8",
+      "http://45.224.97.181:9999/RTU/index.m3u8"
     ]
   },
   {
@@ -758,17 +758,17 @@
   },
   {
     "id": "TCTelevision.ec@SD",
-    "name": "TC Television (1080p)",
+    "name": "TC Television",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://45.224.97.181:9999/TC/index.m3u8",
       "http://177.234.218.66:8084/play/a089/index.m3u8",
       "http://186.33.57.100:8000/play/a2bd/index.m3u8",
-      "http://186.33.57.100:8000/play/a2bn/index.m3u8"
+      "http://186.33.57.100:8000/play/a2bn/index.m3u8",
+      "http://45.224.97.181:9999/TC/index.m3u8"
     ]
   },
   {
@@ -780,10 +780,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8",
       "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
       "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
-      "https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8"
+      "https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8",
+      "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8"
     ]
   },
   {
@@ -896,16 +896,16 @@
   },
   {
     "id": "TVC.ec@SD",
-    "name": "TVC (1080p)",
+    "name": "TVC (720p)",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://45.224.97.181:9999/TVC/index.m3u8",
       "http://157.100.248.242:8080/TVCHD/index.m3u8",
       "http://186.33.57.100:8000/play/a19k/index.m3u8",
+      "http://45.224.97.181:9999/TVC/index.m3u8",
       "https://d2m7i0pvomh4vg.cloudfront.net/ts:abr.m3u8"
     ]
   },
@@ -1047,6 +1047,66 @@
     "visible": true,
     "urls": [
       "http://186.33.57.100:8000/play/a2bk/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalSur.ec@SD",
+    "name": "Canal Sur (1080p)",
+    "country": "EC",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://canalsur.streamseguro.com/hls/canalsur-master.m3u8"
+    ]
+  },
+  {
+    "id": "EcuaStereoRadioTV.ec@SD",
+    "name": "Ecua Stereo Radio TV (720p)",
+    "country": "EC",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8"
+    ]
+  },
+  {
+    "id": "Nortvision.ec@SD",
+    "name": "Nortvision (720p)",
+    "country": "EC",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://server.asilivehd.com/live/nortvisi.m3u8"
+    ]
+  },
+  {
+    "id": "RadioOnlineEC.ec@SD",
+    "name": "Radio Online EC (720p)",
+    "country": "EC",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8"
+    ]
+  },
+  {
+    "id": "RadioRocafuerteTV.ec@SD",
+    "name": "Radio Rocafuerte TV (1080p)",
+    "country": "EC",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8"
     ]
   }
 ]
