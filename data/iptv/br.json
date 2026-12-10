@@ -132,18 +132,6 @@
     ]
   },
   {
-    "id": "AugeTV.br@SD",
-    "name": "Auge TV (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/canalaugetv/canalaugetv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "AWTV.br@HD",
     "name": "AWTV (1080p) [Geo-blocked]",
     "country": "BR",
@@ -212,18 +200,6 @@
       "http://170.83.49.66:8083/BANDNEWSHD/index.m3u8",
       "http://45.162.64.114/BAND_NEWS/index.m3u8",
       "http://168.197.104.22/BAND_NEWS/index.m3u8"
-    ]
-  },
-  {
-    "id": "BemMelhor.br@SD",
-    "name": "Bem Melhor (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video01-logicahost-com-br.smartbit.co/bemmelhor/bemmelhor/playlist.m3u8"
     ]
   },
   {
@@ -476,18 +452,6 @@
     "visible": true,
     "urls": [
       "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CanalSTART.br@SD",
-    "name": "Canal START (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-srv5-zcast-com-br.smartbit.co/canalstart/canalstart/playlist.m3u8"
     ]
   },
   {
@@ -1052,18 +1016,6 @@
     ]
   },
   {
-    "id": "LiderTV.br@SD",
-    "name": "Lider TV (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video08-logicahost-com-br.smartbit.co/lidertvssp/lidertvssp/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Loading.br@SD",
     "name": "Loading (720p)",
     "country": "BR",
@@ -1514,18 +1466,6 @@
     ]
   },
   {
-    "id": "RedeMetropole.br@SD",
-    "name": "Rede Metropole (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8"
-    ]
-  },
-  {
     "id": "RedeMinas.br@SD",
     "name": "Rede Minas (720p)",
     "country": "BR",
@@ -1549,18 +1489,6 @@
     "urls": [
       "https://isaocorp.cloudecast.com/ngt/index.m3u8",
       "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/ngt/index.m3u8"
-    ]
-  },
-  {
-    "id": "RedePremiumTV.br@SD",
-    "name": "Rede Premium TV (720p)",
-    "country": "BR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-stmv2-samcast-com-br.smartbit.co/leonardo9878/leonardo9878/playlist.m3u8"
     ]
   },
   {
@@ -1763,18 +1691,6 @@
     "visible": true,
     "urls": [
       "https://video09.logicahost.com.br/sbtroo/sbtroo/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "SeriesClassic.br@SD",
-    "name": "Series Classic (720p)",
-    "country": "BR",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/serieclassic/serieclassic/playlist.m3u8"
     ]
   },
   {
@@ -1990,18 +1906,6 @@
     ]
   },
   {
-    "id": "TVAdorar.br@SD",
-    "name": "TV Adorar (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/tvadorar/index.m3u8"
-    ]
-  },
-  {
     "id": "TVAldeia.br@SD",
     "name": "TV Aldeia (720p)",
     "country": "BR",
@@ -2207,18 +2111,6 @@
       "http://168.197.104.22/CANCAO_NOVA/index.m3u8",
       "https://5c65286fc6ace.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8",
       "https://cdn-5.nxplay.com.br/CANCAO_NOVA/index.m3u8"
-    ]
-  },
-  {
-    "id": "TVCarioca.br@SD",
-    "name": "TV Carioca (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video03-logicahost-com-br.smartbit.co/cariocainternacional1/cariocainternacional1/playlist.m3u8"
     ]
   },
   {
@@ -2436,18 +2328,6 @@
     ]
   },
   {
-    "id": "TVGazin.br@SD",
-    "name": "TV Gazin (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video09-logicahost-com-br.smartbit.co/tvgazin/tvgazin/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVGideoes.br@SD",
     "name": "TV Gideoes (1080p) [Not 24/7]",
     "country": "BR",
@@ -2599,18 +2479,6 @@
     ]
   },
   {
-    "id": "TVMeio.br@SD",
-    "name": "TV Meio (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-maystreaming-cloudecast-com.smartbit.co/redemeio/index.m3u8"
-    ]
-  },
-  {
     "id": "TVMetropole.br@SD",
     "name": "TV Metropole (720p) [Not 24/7]",
     "country": "BR",
@@ -2620,16 +2488,6 @@
     "visible": true,
     "urls": [
       "https://cdn-fundacao-2110.ciclano.io:1443/fundacao-2110/fundacao-2110/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVMon.br@SD",
-    "name": "TV Mon (720p)",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdn-tiva-video10-logicahost-com-br.smartbit.co/tvmon/tvmon/playlist.m3u8"
     ]
   },
   {

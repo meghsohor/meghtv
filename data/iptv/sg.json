@@ -306,19 +306,6 @@
     ]
   },
   {
-    "id": "AXNAsia.sg@Thailand",
-    "name": "AXN Asia Thailand",
-    "country": "SG",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.253.74.210:7070/stream/89/index.m3u8"
-    ]
-  },
-  {
     "id": "CartoonNetworkAsia.sg@Thailand",
     "name": "Cartoon Network Asia Thailand",
     "country": "SG",

@@ -97,19 +97,6 @@
     ]
   },
   {
-    "id": "ART.gr@SD",
-    "name": "ART (480p)",
-    "country": "GR",
-    "categories": [
-      "culture"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rumble.com/live-hls-dvr/blZcqyKxIWU/playlist.m3u8",
-      "https://rumble.com/live-hls-dvr/78ixwi/playlist.m3u8"
-    ]
-  },
-  {
     "id": "AstraTV.gr@SD",
     "name": "Astra TV (1080p)",
     "country": "GR",

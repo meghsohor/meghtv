@@ -1393,16 +1393,6 @@
     ]
   },
   {
-    "id": "TopMoviesPolska.pl@SD",
-    "name": "Top Movies Polska (1080p)",
-    "country": "PL",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://top-movies-rakuten-tv-pl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6059/master.m3u8"
-    ]
-  },
-  {
     "id": "ViasatExploreClassic.pl@SD",
     "name": "Viasat Explore Classic (720p)",
     "country": "PL",

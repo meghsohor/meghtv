@@ -136,15 +136,15 @@
   },
   {
     "id": "Kinoteatr.uz@SD",
-    "name": "Kinoteatr (1080p)",
+    "name": "Kinoteatr (576p)",
     "country": "UZ",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8",
-      "http://185.121.1.163:8083/Kinoteatr/index.m3u8"
+      "http://185.121.1.163:8083/Kinoteatr/index.m3u8",
+      "https://stream8.cinerama.uz/1009/tracks-v1a1/playlist.m3u8"
     ]
   },
   {
@@ -183,15 +183,15 @@
   },
   {
     "id": "Milliy.uz@SD",
-    "name": "Milliy (1080p)",
+    "name": "Milliy (480p) [Not 24/7]",
     "country": "UZ",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8",
-      "http://milliy.tv/hls/index.m3u8"
+      "http://milliy.tv/hls/index.m3u8",
+      "https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8"
     ]
   },
   {
@@ -227,8 +227,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8",
-      "http://185.121.1.163:8083/Navo/index.m3u8"
+      "http://185.121.1.163:8083/Navo/index.m3u8",
+      "https://stream8.cinerama.uz/1008/tracks-v1a1/playlist.m3u8"
     ]
   },
   {

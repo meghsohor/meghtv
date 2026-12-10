@@ -249,7 +249,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8"
+      "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
+      "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
     ]
   },
   {
@@ -2491,6 +2492,16 @@
     "visible": true,
     "urls": [
       "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8"
+    ]
+  },
+  {
+    "id": "TrabzonBuyuksehirBelediyesiTV.tr@FHD",
+    "name": "Trabzon Buyuksehir Belediyesi TV",
+    "country": "TR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8"
     ]
   }
 ]

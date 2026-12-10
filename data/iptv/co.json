@@ -1736,5 +1736,161 @@
     "urls": [
       "https://server.asilivehd.com:3333/live/huilatvlive.m3u8"
     ]
+  },
+  {
+    "id": "ATVColombia.co@SD",
+    "name": "ATV Colombia",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://movil.ejeserver.com/live/atvcol.m3u8"
+    ]
+  },
+  {
+    "id": "SalsaLatinaFM.co@SD",
+    "name": "Salsa Latina FM (720p)",
+    "country": "CO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8"
+    ]
+  },
+  {
+    "id": "SatelCanal4.co@SD",
+    "name": "Satel Canal 4",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://server.asilivehd.com/live/canal4tv.m3u8"
+    ]
+  },
+  {
+    "id": "TeleAndes.co@SD",
+    "name": "TeleAndes (720p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://eu1.servers10.com:8081/teleandes/index.m3u8"
+    ]
+  },
+  {
+    "id": "Telebolivar.co@SD",
+    "name": "Telebolivar (720p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8"
+    ]
+  },
+  {
+    "id": "TVNGlobal.co@SD",
+    "name": "TVN Global",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8"
+    ]
+  },
+  {
+    "id": "VeoTelevision.co@SD",
+    "name": "Veo Television",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://movil.ejeserver.com/live/veotv.m3u8"
+    ]
+  },
+  {
+    "id": "CanalC.co@SD",
+    "name": "Canal C (720p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CanalCartagena.co@SD",
+    "name": "Canal Cartagena (1080p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.teveo.net/live/AeABZ8RuZMgANNctBwFHTmmkz-S1iw7OR8vjN8_sLs6rY0NNJ4IBRBcHqXbiMICuHVQBMuAXmnuHkdwJT8Z4lkjMI6rXEuefPfFSAxl80xK2Eo5ALA/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CristiaccionPlus.co@SD",
+    "name": "Cristiaccion Plus (720p)",
+    "country": "CO",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ElCanalco.co@SD",
+    "name": "ElCanal.co (720p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Telepetroleo.co@SD",
+    "name": "Telepetroleo (720p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TeleSucre.co@SD",
+    "name": "TeleSucre (1080p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8"
+    ]
   }
 ]

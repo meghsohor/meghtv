@@ -318,20 +318,6 @@
     ]
   },
   {
-    "id": "OutdoorChannel.us@SD",
-    "name": "Outdoor Channel (1080p)",
-    "country": "US",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg00718-outdoorchannela-outdoortv-samsungau-uc7mp.amagi.tv/playlist/amg00718-outdoorchannela-outdoortv-samsungau/playlist.m3u8",
-      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8",
-      "https://d3ehdya3kqqd52.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/DistroTV-MuxIP-OutdoorChannelV2/455.m3u8?ads.vf=z_DyaXIqL6G"
-    ]
-  },
-  {
     "id": "AntiquesRoadTrip.us@SD",
     "name": "PBS Antiques Road Trip (1080p)",
     "country": "US",
@@ -681,18 +667,6 @@
       "https://jmp2.uk/plu-60faffc3fbbc120007fc4376.m3u8",
       "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8",
       "https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=US17000208H&channel_id=newid_346&tp=samsung_tvplus"
-    ]
-  },
-  {
-    "id": "BabyFirst.us@Brazil",
-    "name": "Babyfirst",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8"
     ]
   },
   {
@@ -1505,18 +1479,6 @@
     ]
   },
   {
-    "id": "PlutoTVKaraokeporStingray.us@BR",
-    "name": "Pluto TV Karaokê por Stingray (720p)",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVKFOOD.us@BR",
     "name": "Pluto TV KFOOD",
     "country": "US",
@@ -1551,18 +1513,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVMinhaObsessaoFavorita.us@BR",
-    "name": "Pluto TV Minha Obsessão Favorita",
-    "country": "US",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-61843f5e491af10007f7eefa.m3u8"
     ]
   },
   {
@@ -3222,18 +3172,6 @@
     ]
   },
   {
-    "id": "SummerofMovies.us@CA",
-    "name": "Summer of Movies",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-6654adb1f99922000854388c.m3u8"
-    ]
-  },
-  {
     "id": "Survivor.us@SD",
     "name": "Survivor",
     "country": "US",
@@ -3422,18 +3360,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-62e95265c9fd030007268fb9.m3u8"
-    ]
-  },
-  {
-    "id": "TransformersTV.us@CA",
-    "name": "Transformers",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8"
     ]
   },
   {
@@ -3743,21 +3669,6 @@
     ]
   },
   {
-    "id": "HomicideHunter.us@UK",
-    "name": "Homicide Hunter",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-619e21b213ef6b0007d8c17a.m3u8",
-      "https://jmp2.uk/plu-619e286e093e7c0007489e6a.m3u8",
-      "https://jmp2.uk/plu-619e4a3518d6970008bebc95.m3u8",
-      "https://jmp2.uk/plu-60e452730e76f20007598de8.m3u8"
-    ]
-  },
-  {
     "id": "OnTheCase.us@UK",
     "name": "On the Case",
     "country": "US",
@@ -3862,19 +3773,6 @@
     "urls": [
       "https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
       "https://jmp2.uk/plu-5efb8c19b2678b000780d032.m3u8"
-    ]
-  },
-  {
-    "id": "CazadordeHomicidas.us@Spain",
-    "name": "Cazador de Homicidas",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-60ed5fb9c4716d0007d180c5.m3u8",
-      "https://jmp2.uk/plu-6109a9f5531b840007a4a187.m3u8"
     ]
   },
   {
@@ -4013,18 +3911,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8"
-    ]
-  },
-  {
-    "id": "MiExtranaObsesion.us@Spain",
-    "name": "Mi Extraña Obsesión",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-60e4573c9f963e00077ecf25.m3u8"
     ]
   },
   {
@@ -5013,18 +4899,6 @@
     ]
   },
   {
-    "id": "PlutoTVKaraokeporStingray.us@LatAm",
-    "name": "Karaoke por Stingray (720p)",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8"
-    ]
-  },
-  {
     "id": "KenanKel.us@LatAm",
     "name": "Kenan y Kel",
     "country": "US",
@@ -5651,18 +5525,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVMiObsesionFavorita.us@LatAm",
-    "name": "Pluto TV Mi Obsesión Favorita",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-6109ab25b84d6a0007504886.m3u8"
     ]
   },
   {
@@ -8848,20 +8710,6 @@
     ]
   },
   {
-    "id": "DisneyXD.us@East",
-    "name": "Disney XD (720p)",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://89.187.179.148:826/1368/gXwiagaXda/1672",
-      "https://tvnow.hostless.app/disney-xd.m3u8",
-      "http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8"
-    ]
-  },
-  {
     "id": "DocumentaryPlus.us@US",
     "name": "Documentary+ (1080p)",
     "country": "US",
@@ -8872,18 +8720,6 @@
     "urls": [
       "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
       "https://d1kx9y4yhe8h6h.cloudfront.net/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "DocumentaryPlus.us@International",
-    "name": "Documentary+ International (1080p)",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -10348,19 +10184,6 @@
     "visible": false,
     "urls": [
       "https://livestream.telvue.com/lexmedia3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/lexmedia3/stream1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "LifetimeAsia.us@SD",
-    "name": "Lifetime Asia (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://nmk.ioapk.com:5050/4gtv-live029/index.m3u8",
-      "http://58.8.186.128:10006/bysid/2615"
     ]
   },
   {
@@ -20443,18 +20266,6 @@
     ]
   },
   {
-    "id": "StoriesbyAMC.us@PlutoTV",
-    "name": "Stories by AMC",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-62f2ce24f328e00007e7f55a.m3u8"
-    ]
-  },
-  {
     "id": "SupernaturalDrama.us@SD",
     "name": "Supernatural Drama",
     "country": "US",
@@ -20755,18 +20566,6 @@
     ]
   },
   {
-    "id": "TransformersTV.us@SD",
-    "name": "Transformers TV (720p)",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8"
-    ]
-  },
-  {
     "id": "TVLandDrama.us@SD",
     "name": "TV Land Drama",
     "country": "US",
@@ -21054,18 +20853,6 @@
     "visible": true,
     "urls": [
       "https://d11r33s5i066xh.cloudfront.net/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "BBCKids.us@SD",
-    "name": "BBC Kids (720p)",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8"
     ]
   },
   {
@@ -21609,30 +21396,6 @@
     "visible": true,
     "urls": [
       "https://amg01942-amg01942c3-stirr-us-10196.playouts.now.amagi.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Roar.us@WKEF",
-    "name": "ABC 22 Dayton OH (WKEF) (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-690.frequency.stream/dist/stirr/690/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Roar.us@WSBTTV",
-    "name": "CBS 22 South Bend IN (WSBT) (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-693.frequency.stream/dist/stirr/693/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -24696,19 +24459,6 @@
     "visible": true,
     "urls": [
       "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8"
-    ]
-  },
-  {
-    "id": "Doraemon.us@SD",
-    "name": "Doraemon (720p)",
-    "country": "US",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8"
     ]
   },
   {

@@ -828,18 +828,6 @@
     ]
   },
   {
-    "id": "La5.it@SD",
-    "name": "La5 [Geo-blocked]",
-    "country": "IT",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8"
-    ]
-  },
-  {
     "id": "LA7d.it@SD",
     "name": "LA7d (720p)",
     "country": "IT",

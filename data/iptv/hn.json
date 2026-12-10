@@ -306,19 +306,6 @@
     ]
   },
   {
-    "id": "HCH.hn@SD",
-    "name": "HCH (720p)",
-    "country": "HN",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.228.234.9:8000/play/a06t/index.m3u8",
-      "https://live.streamhch.com/live/streams/hch1.m3u8"
-    ]
-  },
-  {
     "id": "ICNDigital.hn@SD",
     "name": "ICN Digital",
     "country": "HN",
@@ -885,18 +872,6 @@
     "visible": true,
     "urls": [
       "https://media.streambrothers.com:19360/8308/8308.m3u8"
-    ]
-  },
-  {
-    "id": "PicosaTV.hn@SD",
-    "name": "Picosa TV (720p)",
-    "country": "HN",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.167.2.101:8000/play/a0sd/index.m3u8"
     ]
   },
   {

@@ -512,16 +512,16 @@
   },
   {
     "id": "EuronewsRussian.fr@SD",
-    "name": "Euronews Russian (1080p)",
+    "name": "Euronews Russian (720p)",
     "country": "FR",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
       "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
       "http://tmptv.sunduk.tv/CH31/index.m3u8",
+      "https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8",
       "http://s7.merlive.am/EURONEWS/index.m3u8",
       "http://str2.iptvhd.ru:8080/Euronews/index.m3u8"
     ]
@@ -1292,6 +1292,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://tvs.kasumay.international:8080/hls/radioalsace.m3u8",
       "http://194.163.157.137:8080/hls/radioalsace.m3u8"
     ]
   },
@@ -1304,6 +1305,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8",
       "http://194.163.157.137:8080/hls/radiomulhouse.m3u8"
     ]
   },
@@ -1429,18 +1431,6 @@
       "http://91.228.35.249:8001/1:0:1:422B:2F44:13E:820000:0:0:0:",
       "http://158.101.222.193:88/georgia_play.php?id=mezzo",
       "http://str2.iptvhd.ru:8080/Mezzo_HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "France24.fr@EnglishHD",
-    "name": "France 24 English HD (1080p)",
-    "country": "FR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://nmk.ioapk.com:5050/4gtv-live146/index.m3u8"
     ]
   },
   {
@@ -2325,18 +2315,6 @@
     "visible": true,
     "urls": [
       "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "AfricanewsEnglish.fr@Poland",
-    "name": "Africanews (720p)",
-    "country": "FR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://c3c275b999764df8a2dd55ffe2996818.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6576/bitok/eyJzdGlkIjoiOTU0NDAyODQtOTU0My00Yzc2LThmZjQtNDRhY2YwYmQxYTYwIiwibWt0IjoicGwiLCJjaCI6NjYwNiwicHRmIjo1fQ==/26036/africanews-en.m3u8"
     ]
   },
   {

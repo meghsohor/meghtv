@@ -1335,16 +1335,6 @@
     ]
   },
   {
-    "id": "ProArena.ro@SD",
-    "name": "Pro Arena (1080p)",
-    "country": "RO",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-prox/live_fullhd?offsetSeconds=0"
-    ]
-  },
-  {
     "id": "Acasa.ro@SD",
     "name": "Acasa (576p)",
     "country": "RO",
@@ -2656,7 +2646,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8"
+      "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8",
+      "http://85.122.151.4:2323/"
     ]
   },
   {

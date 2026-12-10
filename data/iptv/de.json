@@ -426,11 +426,11 @@
       "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
       "https://freem3u.xyz/api/live/play.m3u8?vid=109",
       "http://170.83.16.50/DW/index.m3u8",
-      "https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8",
       "https://cdn-7.pishow.tv/live/431/master.m3u8",
       "https://fta.ektv.in/live/116/116_0.m3u8",
       "https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8",
       "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
+      "https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8",
       "http://stream.mcquack.net/440/index.m3u8",
       "https://live.fptplay53.net/fnxhd2/dwenglish_hls.smil/chunklist.m3u8"
     ]
@@ -1769,19 +1769,6 @@
     ]
   },
   {
-    "id": "TerraMaterWILD.de@English",
-    "name": "Terra Mater WILD English (1080p)",
-    "country": "DE",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
-      "https://amg01775-amg01775c1-amgplt0002.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0002/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TideTV.de@SD",
     "name": "Tide TV (1080p)",
     "country": "DE",
@@ -2216,19 +2203,6 @@
     ]
   },
   {
-    "id": "DisneyChannel.de@SD",
-    "name": "Disney Channel (576p)",
-    "country": "DE",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://s6.hopslan.com/disneyX/index.m3u8",
-      "http://178.27.12.3:9981/stream/channelid/269948147?profile=pass"
-    ]
-  },
-  {
     "id": "ProSiebenMaxx.de@SD",
     "name": "ProSieben Maxx (576p)",
     "country": "DE",
@@ -2375,18 +2349,6 @@
     ]
   },
   {
-    "id": "FrasierBeruhmteGaste.de@DACH",
-    "name": "Frasier: Berühmte Gäste",
-    "country": "DE",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-6790fa9e1cfc4aa96dfadcef.m3u8"
-    ]
-  },
-  {
     "id": "GermanyShore.de@DACH",
     "name": "Germany Shore",
     "country": "DE",
@@ -2496,18 +2458,6 @@
     ]
   },
   {
-    "id": "PlutoTVComedyTherapie.de@DACH",
-    "name": "Pluto TV Comedy Therapie",
-    "country": "DE",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-69b968ba255fecb01f602257.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVCrime.de@DACH",
     "name": "Pluto TV Crime",
     "country": "DE",
@@ -2544,18 +2494,6 @@
     ]
   },
   {
-    "id": "PlutoTVFerneGalaxien.de@DACH",
-    "name": "Pluto TV Ferne Galaxien",
-    "country": "DE",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-68ada46d5190a45dc9c45af1.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVFood.de@DACH",
     "name": "Pluto TV Food",
     "country": "DE",
@@ -2569,18 +2507,6 @@
     ]
   },
   {
-    "id": "PlutoTVFranBesteMamaMomente.de@DACH",
-    "name": "Pluto TV Fran: Beste Mama-Momente",
-    "country": "DE",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-69b968e011fc7b9e27c0d958.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVHaialarm.de@DACH",
     "name": "Pluto TV Haialarm",
     "country": "DE",
@@ -2591,18 +2517,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-69b015c5d29cc97de7da4af8.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVHistorischeSerien.de@DACH",
-    "name": "Pluto TV Historische Serien",
-    "country": "DE",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-68ada3395190a45dc9c445cf.m3u8"
     ]
   },
   {
@@ -2643,18 +2557,6 @@
     ]
   },
   {
-    "id": "PlutoTVLaughsinSpanish.de@DACH",
-    "name": "Pluto TV Laughs in Spanish",
-    "country": "DE",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-69a554179a3f3bb488c7d2be.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVMovies.de@DACH",
     "name": "Pluto TV Movies",
     "country": "DE",
@@ -2691,18 +2593,6 @@
     ]
   },
   {
-    "id": "PlutoTVNordicCrime.de@DACH",
-    "name": "Pluto TV Nordic Crime",
-    "country": "DE",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-67d984408d8dc3d7754dccf2.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVPolizeiserien.de@DACH",
     "name": "Pluto TV Polizeiserien",
     "country": "DE",
@@ -2712,18 +2602,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVReportagen.de@DACH",
-    "name": "Pluto TV Reportagen",
-    "country": "DE",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-68ada3edf84960586ad31c7d.m3u8"
     ]
   },
   {
@@ -2789,18 +2667,6 @@
     ]
   },
   {
-    "id": "PlutoTVWeihnachtenimSommer.de@DACH",
-    "name": "Pluto TV Weihnachten im Sommer",
-    "country": "DE",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-642ad072283aa4000806148c.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVWestern.de@DACH",
     "name": "Pluto TV Western",
     "country": "DE",
@@ -2822,18 +2688,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-682453215c646751955e1204.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVWorstofBundy.de@DACH",
-    "name": "Pluto TV Worst of Bundy",
-    "country": "DE",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-69b968ca1c36025fd0a3d92d.m3u8"
     ]
   },
   {
@@ -3012,18 +2866,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-5f98537a5a4341000733aefe.m3u8"
-    ]
-  },
-  {
-    "id": "MTVGeordies.de@ES",
-    "name": "MTV Geordies",
-    "country": "DE",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-627d3176d7dfa500077042f1.m3u8"
     ]
   },
   {
@@ -3949,18 +3791,6 @@
     ]
   },
   {
-    "id": "PlutoTVFilmAncoraPiuRomantici.de@IT",
-    "name": "Pluto TV Film Ancora Più Romantici",
-    "country": "DE",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVFilmAzione.de@IT",
     "name": "Pluto TV Film Azione",
     "country": "DE",
@@ -4054,30 +3884,6 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-6911c9704316999535eb21cf.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVNottidiSangue.de@IT",
-    "name": "Pluto TV Notti di Sangue",
-    "country": "DE",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-6911c92b4316999535eb1e08.m3u8"
-    ]
-  },
-  {
-    "id": "PlutoTVNottidiTerrore.de@IT",
-    "name": "Pluto TV Notti di Terrore",
-    "country": "DE",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-6911c8dd8caba6f046c5c5d5.m3u8"
     ]
   },
   {
@@ -4427,19 +4233,6 @@
     ]
   },
   {
-    "id": "MoreTVScifi.de@GB",
-    "name": "More TV Sci-fi",
-    "country": "DE",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-645e00d5d3fdde000829463a.m3u8"
-    ]
-  },
-  {
     "id": "PlutoTVAlienInvasion.de@GB",
     "name": "Pluto TV Alien Invasion",
     "country": "DE",
@@ -4710,30 +4503,6 @@
     ]
   },
   {
-    "id": "Scorpion.de@GB",
-    "name": "Scorpion",
-    "country": "DE",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-63d000ef4e83e700086e0d6c.m3u8"
-    ]
-  },
-  {
-    "id": "TheYellowCouchwithJeremyLynch.de@GB",
-    "name": "The Yellow Couch with Jeremy Lynch",
-    "country": "DE",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-68e8ffee9d1d49e672fe790f.m3u8"
-    ]
-  },
-  {
     "id": "CuriosityNOW.de@EN",
     "name": "Curiosity NOW EN (1080p)",
     "country": "DE",
@@ -4756,16 +4525,6 @@
     "visible": true,
     "urls": [
       "http://5.180.164.197:8080/DMAX/index.m3u8"
-    ]
-  },
-  {
-    "id": "ProSiebenMaxx.de@HD",
-    "name": "ProSieben Maxx HD (360p)",
-    "country": "DE",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://lb.iptvnetwork.net/ls28/10828/playlist.m3u8"
     ]
   },
   {
@@ -4816,18 +4575,6 @@
     "visible": true,
     "urls": [
       "https://rtmp.radiobozsike.com/hls/stream1.m3u8"
-    ]
-  },
-  {
-    "id": "DisneyChannel.de@HD",
-    "name": "Disney Channel HD",
-    "country": "DE",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://109.85.181.77:9981/stream/channelid/652495718?profile=pass"
     ]
   },
   {
