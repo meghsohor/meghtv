@@ -130,18 +130,6 @@
     ]
   },
   {
-    "id": "MindanowNetworkTV.ph@HD",
-    "name": "Mindanow Network TV (1080p)",
-    "country": "PH",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TAPSports.ph@SD",
     "name": "TAP Sports (1080p) [Geo-blocked]",
     "country": "PH",

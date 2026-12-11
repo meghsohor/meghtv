@@ -26116,5 +26116,77 @@
     "urls": [
       "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8"
     ]
+  },
+  {
+    "id": "AVI.us@SD",
+    "name": "AVI (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a05j/index.m3u8"
+    ]
+  },
+  {
+    "id": "HorizonsWild.us@SD",
+    "name": "Horizons Wild (1080p)",
+    "country": "US",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a05m/index.m3u8"
+    ]
+  },
+  {
+    "id": "DisneyXD.us@East",
+    "name": "Disney XD (1080p)",
+    "country": "US",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9"
+    ]
+  },
+  {
+    "id": "FXX.us@East",
+    "name": "FXX (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0"
+    ]
+  },
+  {
+    "id": "FYI.us@East",
+    "name": "FYI (1080p)",
+    "country": "US",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0"
+    ]
+  },
+  {
+    "id": "LifetimeMovies.us@East",
+    "name": "Lifetime Movies (1080p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
+    ]
   }
 ]

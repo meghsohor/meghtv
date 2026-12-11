@@ -3464,19 +3464,6 @@
     ]
   },
   {
-    "id": "CartoonNetworkCEE.uk@Russia",
-    "name": "Cartoon Network CEE Russia (576p)",
-    "country": "UK",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/CartoonNetwork/index.m3u8"
-    ]
-  },
-  {
     "id": "CartoonitoCEE.uk@Romania",
     "name": "Cartoonito CEE Romania (576i)",
     "country": "UK",
@@ -3598,6 +3585,18 @@
     "visible": true,
     "urls": [
       "https://tv.phil.rocks/live/stream.m3u8"
+    ]
+  },
+  {
+    "id": "AMCEurope.uk@Ukraine",
+    "name": "AMC Europe Ukraine",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://allinonereborn2.online/xc/index.php?id=293286"
     ]
   }
 ]

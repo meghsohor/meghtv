@@ -33,7 +33,8 @@
     "visible": true,
     "urls": [
       "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
-      "https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8"
+      "https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8",
+      "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8"
     ]
   },
   {
@@ -46,7 +47,8 @@
     "visible": true,
     "urls": [
       "https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8",
-      "https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8"
+      "https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8",
+      "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8"
     ]
   },
   {

@@ -167,5 +167,17 @@
     "urls": [
       "http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8"
     ]
+  },
+  {
+    "id": "4Y.lv@SD",
+    "name": "4Y",
+    "country": "LV",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://allinonereborn2.online/xc/index.php?id=293545"
+    ]
   }
 ]

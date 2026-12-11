@@ -132,5 +132,17 @@
     "urls": [
       "http://186.33.57.100:8000/play/a2o3/index.m3u8"
     ]
+  },
+  {
+    "id": "VTVPlus.uy@SD",
+    "name": "VTV Plus (1080p)",
+    "country": "UY",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.33.57.100:8000/play/a1st/index.m3u8"
+    ]
   }
 ]

@@ -457,7 +457,6 @@
     ],
     "visible": true,
     "urls": [
-      "http://38.190.100.202:8000/play/a09v/index.m3u8",
       "http://38.211.118.56:50002/play/a0gq/index.m3u8",
       "http://45.166.93.156:9999/play/a0f5/index.m3u8",
       "http://45.173.12.70:8000/play/a0f9",
@@ -504,7 +503,8 @@
       "http://181.79.86.130:8000/play/a04w/index.m3u8",
       "http://181.79.86.130:8000/play/a077/index.m3u8",
       "http://186.33.57.100:8000/play/a2nr/index.m3u8",
-      "https://tinyurl.com/COLcanalcaracol"
+      "https://tinyurl.com/COLcanalcaracol",
+      "http://38.190.100.202:8000/play/a09v/index.m3u8"
     ]
   },
   {
@@ -517,8 +517,8 @@
     "visible": true,
     "urls": [
       "http://138.121.15.230:9002/CITY-TV/index.m3u8",
-      "http://190.61.47.54:8000/play/a03l/index.m3u8",
       "http://200.122.223.13:55000/play/city-tv-banda-ku/index.m3u8",
+      "http://190.61.47.54:8000/play/a03l/index.m3u8",
       "http://168.228.44.241:9999/play/a04v/index.m3u8"
     ]
   },
@@ -1625,6 +1625,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://190.60.41.52:25000/play/a03f/index.m3u8",
       "http://200.122.223.13:55000/play/raizal-tv-ses-6/index.m3u8"
     ]
   },
@@ -1891,6 +1892,138 @@
     "visible": true,
     "urls": [
       "https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Radionica.co@SD",
+    "name": "Radionica (720p)",
+    "country": "CO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TVIpiales.co@SD",
+    "name": "TV Ipiales (720p)",
+    "country": "CO",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://server.asilivehd.com/live/tvipiale.m3u8"
+    ]
+  },
+  {
+    "id": "MemoriasTVClassic.co@SD",
+    "name": "Memorias TV Classic (1080p)",
+    "country": "CO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a050/index.m3u8"
+    ]
+  },
+  {
+    "id": "MemoriasdelCorazon.co@SD",
+    "name": "Memorias del Corazon (1080p)",
+    "country": "CO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a051/index.m3u8"
+    ]
+  },
+  {
+    "id": "MemoriasTVFilm.co@SD",
+    "name": "Memorias TV Film (1080p)",
+    "country": "CO",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a052/index.m3u8"
+    ]
+  },
+  {
+    "id": "MemoriasTVSeries.co@SD",
+    "name": "Memorias TV Series (1080p)",
+    "country": "CO",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a053/index.m3u8"
+    ]
+  },
+  {
+    "id": "MemoriasTVToons.co@SD",
+    "name": "Memorias TV Toons (1080p)",
+    "country": "CO",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a054/index.m3u8"
+    ]
+  },
+  {
+    "id": "MemoriasTVTropical.co@SD",
+    "name": "Memorias TV Tropical (1080p)",
+    "country": "CO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.41.52:25000/play/a055/index.m3u8"
+    ]
+  },
+  {
+    "id": "TDIColombia.co@SD",
+    "name": "TDI Colombia (1080p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.amelbatv.co:81/tdicolombiatv/index.m3u8"
+    ]
+  },
+  {
+    "id": "Canal55TelemoriscoTV.co@SD",
+    "name": "Canal 55 Telemorisco TV (1080p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://canal.mediaserver.com.co/live/telemorisco.m3u8"
+    ]
+  },
+  {
+    "id": "TeleSanJacinto.co@SD",
+    "name": "Tele San Jacinto (720p)",
+    "country": "CO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8"
     ]
   }
 ]

@@ -119,13 +119,14 @@
   },
   {
     "id": "CuriquingueTV.ec@SD",
-    "name": "Curiquingue TV (720p)",
+    "name": "Curiquingue TV (1080p)",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live.teve.pro/live/oscar-martinez/index.m3u8",
       "https://video2.lhdserver.es/pjtv/live.m3u8"
     ]
   },
@@ -233,13 +234,14 @@
   },
   {
     "id": "ElSolNetworkTV.ec@SD",
-    "name": "El Sol Network TV (1080p)",
+    "name": "El Sol Network TV",
     "country": "EC",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
+      "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
       "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8"
     ]
   },
@@ -416,13 +418,14 @@
   },
   {
     "id": "MajestadTelevision.ec@SD",
-    "name": "Majestad Televisión (720p)",
+    "name": "Majestad Television (720p)",
     "country": "EC",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://revo2.discovr.now/majestadtv.m3u8",
       "https://videoserver.tmcreativos.com:19360/majestadtv/majestadtv.m3u8"
     ]
   },
@@ -478,13 +481,14 @@
   },
   {
     "id": "MelRadioTV.ec@SD",
-    "name": "Mel Radio TV (360p)",
+    "name": "Mel Radio TV (720p)",
     "country": "EC",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
       "https://eu1.servers10.com:8081/8334/index.m3u8"
     ]
   },
@@ -1107,6 +1111,66 @@
     "visible": true,
     "urls": [
       "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8"
+    ]
+  },
+  {
+    "id": "UTV.ec@SD",
+    "name": "UTV (1080p) [Geo-blocked]",
+    "country": "EC",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.utn.edu.ec/hls/canal1.m3u8"
+    ]
+  },
+  {
+    "id": "MileniumTvi.ec@SD",
+    "name": "Milenium Tvi (1080p)",
+    "country": "EC",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://app.viloud.tv/hls/channel/c8984eee3163b175a0c725860f53749d.m3u8"
+    ]
+  },
+  {
+    "id": "Sonovision.ec@SD",
+    "name": "Sonovision (614p)",
+    "country": "EC",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.miasonovision.ec/sonovision/index.m3u8"
+    ]
+  },
+  {
+    "id": "RadioAlegria985FM.ec@SD",
+    "name": "Radio Alegria 98.5 FM",
+    "country": "EC",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://video.compuwebecuador.com:3844/stream/play.m3u8"
+    ]
+  },
+  {
+    "id": "UCSGTV.ec@SD",
+    "name": "UCSG TV (1080p)",
+    "country": "EC",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "https://webcato.laouy.win/canal/index.m3u8"
     ]
   }
 ]

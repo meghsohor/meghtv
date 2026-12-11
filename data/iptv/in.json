@@ -5286,18 +5286,6 @@
     ]
   },
   {
-    "id": "ZeeCinema.in@APAC",
-    "name": "Zee Cinema APAC (720p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8"
-    ]
-  },
-  {
     "id": "ZeeComedyNation.in@HD",
     "name": "Zee Comedy Nation (1080p)",
     "country": "IN",

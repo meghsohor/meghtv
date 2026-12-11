@@ -442,7 +442,9 @@
     "id": "BailenTV.es@SD",
     "name": "Bailén TV (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://cpd.bailen.tv:8080/Playlist_CANAL_24H/playlist.m3u8"
@@ -514,7 +516,9 @@
     "id": "Canal4ManchaCentro.es@SD",
     "name": "Canal 4 Mancha Centro (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://5924d3ad0efcf.streamlock.net/canal4/canal4live/playlist.m3u8"
@@ -524,7 +528,9 @@
     "id": "Canal10Emporda.es@SD",
     "name": "Canal 10 Empordà (360p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://ventdelnord.tv:8080/escala/directe.m3u8"
@@ -573,7 +579,9 @@
     "id": "Canal33Madrid.es@SD",
     "name": "Canal 33 Madrid (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8"
@@ -603,7 +611,9 @@
     "id": "Canal2000.es@SD",
     "name": "Canal 2000 La Solana (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://canal2000.berkano-systems.net/streaming/streams/canal2000.m3u8"
@@ -613,7 +623,9 @@
     "id": "CanalDiocesano.es@SD",
     "name": "Canal Diocesano (576p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8"
@@ -623,7 +635,9 @@
     "id": "CanalDonana.es@SD",
     "name": "Canal Doñana (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://secure5.todostreaming.es/live/division-alm.m3u8"
@@ -758,7 +772,9 @@
     "id": "CanalTerrassa.es@SD",
     "name": "Canal Terrassa (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8"
@@ -1041,7 +1057,9 @@
     "id": "Elche7TV.es@SD",
     "name": "Elche 7 TV (576p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://elche7tv.gestec-video.com/hls/canal2.m3u8"
@@ -1103,7 +1121,9 @@
     "id": "EsteponaTelevision.es@SD",
     "name": "Estepona Televisión (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cloudvideo.servers10.com:8081/8022/index.m3u8"
@@ -1227,7 +1247,9 @@
     "id": "GoienaEus.es@SD",
     "name": "Goiena Eus (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://zuzenean.goienamedia.eus/goiena-telebista.m3u8"
@@ -1605,7 +1627,9 @@
     "id": "Nortevision.es@SD",
     "name": "Nortevision (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "news"
+    ],
     "visible": true,
     "urls": [
       "http://amaru.dyndns.org:8870/1.m3u8",
@@ -1714,7 +1738,9 @@
     "id": "PieraTV.es@SD",
     "name": "Piera TV (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8"
@@ -1748,7 +1774,9 @@
     "id": "PopularTVMurcia.es@SD",
     "name": "Popular TV Murcia (1080p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cloud.fastchannel.es/mic/manifiest/populartvrm.m3u8"
@@ -1794,7 +1822,9 @@
     "id": "PTVMalaga.es@SD",
     "name": "PTV Málaga (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streamer.zapitv.com/PTV-malaga/index.m3u8"
@@ -1816,7 +1846,9 @@
     "id": "Punt3.es@SD",
     "name": "Punt 3 Vall Uixó (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8"
@@ -1926,7 +1958,9 @@
     "id": "RadioTelevisionMarbella.es@SD",
     "name": "RTV Marbella (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8"
@@ -1948,7 +1982,9 @@
     "id": "RTVCCardedeu.es@SD",
     "name": "RTVC Cardedeu (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://liveingesta118.cdnmedia.tv/cardedeutvlive/smil:live.smil/playlist.m3u8"
@@ -2065,7 +2101,9 @@
     "id": "TeleSafor.es@SD",
     "name": "Tele Safor (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://video.telesafor.com/hls/video.m3u8"
@@ -2100,7 +2138,9 @@
     "id": "Teleganes.es@SD",
     "name": "Teleganés (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8"
@@ -2110,7 +2150,10 @@
     "id": "Telemadrid.es@HD",
     "name": "Telemadrid HD (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8"
@@ -2120,7 +2163,9 @@
     "id": "Teleonuba.es@SD",
     "name": "Teleonuba (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8",
@@ -2131,7 +2176,9 @@
     "id": "TeleRibera.es@SD",
     "name": "TeleRibera (720p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://video1.lhdserver.es/teleribera/live.m3u8"
@@ -2141,7 +2188,9 @@
     "id": "TeleVigo.es@SD",
     "name": "TeleVigo (1080p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8"
@@ -2161,7 +2210,10 @@
     "id": "TelevisionCanaria.es@SD",
     "name": "Television Canaria (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
@@ -2184,7 +2236,9 @@
     "id": "TitoTV.es@HD",
     "name": "Tito TV (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "music"
+    ],
     "visible": true,
     "urls": [
       "https://cloud.tvomix.com/TITOTV/index.m3u8"
@@ -2206,7 +2260,10 @@
     "id": "TV3.es@SD",
     "name": "TV3 (1080p) [Geo-blocked]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8",
@@ -2217,7 +2274,10 @@
     "id": "TV3CAT.es@SD",
     "name": "TV3CAT (1080p) [Geo-blocked]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8",
@@ -2238,7 +2298,9 @@
     "id": "TVCostaBrava.es@SD",
     "name": "TV Costa Brava (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8"
@@ -2258,7 +2320,9 @@
     "id": "TVLHospitalet.es@SD",
     "name": "TV L'Hospitalet (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://liveingesta318.cdnmedia.tv/tvhospitaletlive/smil:tvhospitalet.smil/playlist.m3u8?DVR="
@@ -2292,7 +2356,10 @@
     "id": "TVEInternacionalAmerica.es@SD",
     "name": "TVE Internacional America (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8",
@@ -2305,7 +2372,10 @@
     "id": "TVEInternacionalAmerica.es@HD",
     "name": "TVE Internacional America HD (1080p) [Geo-blocked]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8"
@@ -2315,7 +2385,10 @@
     "id": "TVEInternacionalAsiaOceania.es@SD",
     "name": "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
@@ -2326,7 +2399,10 @@
     "id": "TVEInternacionalAsiaOceania.es@HD",
     "name": "TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8"
@@ -2336,7 +2412,10 @@
     "id": "TVEInternacionalEurope.es@SD",
     "name": "TVE Internacional Europe (576p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
@@ -2348,7 +2427,10 @@
     "id": "TVEInternacionalEurope.es@HD",
     "name": "TVE Internacional Europe HD (1080p) [Geo-blocked]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general",
+      "public"
+    ],
     "visible": true,
     "urls": [
       "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8"
@@ -2396,7 +2478,9 @@
     "id": "TVMCordoba.es@SD",
     "name": "TVM Córdoba (1080p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://teledifusion.tv/cordoba/cordobalive/playlist.m3u8",
@@ -2407,7 +2491,9 @@
     "id": "TVOJesus.es@SD",
     "name": "TVO Jesus (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://cloud.tvomix.com/TVOJESUS/index.m3u8"
@@ -2441,7 +2527,9 @@
     "id": "UneVinalopo.es@SD",
     "name": "Une Vinalopó (576p) [Not 24/7]",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streamingtvi.gestec-video.com/hls/unesd.m3u8"
@@ -2475,7 +2563,9 @@
     "id": "VentdelnordTV.es@SD",
     "name": "Ventdelnord TV (480p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://ventdelnord.tv:8080/hls/directe.m3u8",
@@ -2935,7 +3025,9 @@
     "id": "LaSeptima.es@HD",
     "name": "La Septima (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd"
@@ -2957,7 +3049,9 @@
     "id": "TV4LaVall.es@SD",
     "name": "TV4 La Vall (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://valldeuxo.gestec-video.com/hls/lavall.m3u8"
@@ -3206,7 +3300,9 @@
     "id": "TuyaLaJandaTelevision.es@SD",
     "name": "Tuya La Janda Television (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://nimble.tuyapro.es/app/tv/playlist.m3u8"
@@ -3216,7 +3312,9 @@
     "id": "AfortunadasTV.es@SD",
     "name": "Afortunadas TV (720p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cloudvideo.servers10.com:8081/8108/index.m3u8"
@@ -3238,7 +3336,9 @@
     "id": "Canal4Tenerife.es@Main",
     "name": "Canal 4 Tenerife",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8"
@@ -3272,7 +3372,9 @@
     "id": "Beteve.es@SD",
     "name": "Beteve (1080p)",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0"
@@ -3306,7 +3408,9 @@
     "id": "PopularTVCantabria.es@SD",
     "name": "Popular TV Cantabria",
     "country": "ES",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8"
@@ -3366,6 +3470,113 @@
     "visible": true,
     "urls": [
       "https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8"
+    ]
+  },
+  {
+    "id": "OcioNewsTV.es@HD",
+    "name": "OcioNews TV (1080p)",
+    "country": "ES",
+    "categories": [
+      "general",
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.ocionews.com/ocionews/index.m3u8"
+    ]
+  },
+  {
+    "id": "OizmendiTelebista.es@SD",
+    "name": "Oizmendi Telebista",
+    "country": "ES",
+    "categories": [
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "https://zuzenean.oizmendi.eus/hls/z.m3u8"
+    ]
+  },
+  {
+    "id": "Telemotril.es@SD",
+    "name": "Telemotril (1080p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://video.telemotril.com/telemotril-channel-1/index.m3u8"
+    ]
+  },
+  {
+    "id": "Canal4Mallorca.es@SD",
+    "name": "Canal 4 Mallorca (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Canal4Catalunya.es@SD",
+    "name": "Canal 4 Catalunya (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "XaloaTelebista.es@SD",
+    "name": "Xaloa Telebista (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.mediacast.pro/live/xaloa/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TVGInfantil.es@SD",
+    "name": "TVG Infantil (1080p)",
+    "country": "ES",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TelemadridINT.es@SD",
+    "name": "Telemadrid INT (720p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8"
+    ]
+  },
+  {
+    "id": "OndaMadrid.es@SD",
+    "name": "Onda Madrid (720p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.telemadrid.cross-media.es/6389769037112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY5MDM3MTEyIn0.mSEPQICNIKBAWWzolDpDk6cERGe7k93rkqQunSc6cG4/playlist-hls.m3u8"
     ]
   }
 ]

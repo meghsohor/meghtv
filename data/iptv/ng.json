@@ -668,5 +668,17 @@
     "urls": [
       "https://live.aloreisdigilab.com/master.m3u8"
     ]
+  },
+  {
+    "id": "GalaxyTV.ng@SD",
+    "name": "Galaxy TV (1080p)",
+    "country": "NG",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://www.galaxytvonline.com/hls/flip/master.m3u8"
+    ]
   }
 ]

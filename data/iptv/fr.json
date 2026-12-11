@@ -1292,6 +1292,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://tvs.kasumay.international/hls/radioalsace.m3u8",
       "https://tvs.kasumay.international:8080/hls/radioalsace.m3u8",
       "http://194.163.157.137:8080/hls/radioalsace.m3u8"
     ]
@@ -1305,6 +1306,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
       "https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8",
       "http://194.163.157.137:8080/hls/radiomulhouse.m3u8"
     ]
@@ -2709,6 +2711,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
       "http://192.99.186.30/stream/250/index.m3u8"
     ]
   },
@@ -3193,6 +3196,30 @@
     "visible": true,
     "urls": [
       "https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8"
+    ]
+  },
+  {
+    "id": "MGGTV.fr@SD",
+    "name": "MGG TV",
+    "country": "FR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "M6International.fr@SD",
+    "name": "M6 International",
+    "country": "FR",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://allinonereborn2.online/xc/index.php?id=356133"
     ]
   }
 ]
