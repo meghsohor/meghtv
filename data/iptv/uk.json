@@ -3204,18 +3204,6 @@
     ]
   },
   {
-    "id": "DAZN3.uk@Portugal",
-    "name": "DAZN 3 Portugal (720p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://23.237.104.106:8080/DAZN_3/index.m3u8"
-    ]
-  },
-  {
     "id": "GODTVAsia.uk@SD",
     "name": "GOD TV Asia (576p)",
     "country": "UK",

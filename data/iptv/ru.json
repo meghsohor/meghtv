@@ -5806,16 +5806,6 @@
     ]
   },
   {
-    "id": "YaltaTV.ru@SD",
-    "name": "Yalta TV (480p) [Geo-blocked]",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://195.26.83.96:7029/play/a006"
-    ]
-  },
-  {
     "id": "Channel8International.ru@SD",
     "name": "Channel 8 International (576p) [Geo-blocked]",
     "country": "RU",

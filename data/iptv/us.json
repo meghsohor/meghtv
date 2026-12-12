@@ -3496,9 +3496,9 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8",
       "https://jmp2.uk/plu-64be745340962900080b55e7.m3u8",
       "https://jmp2.uk/plu-62a0ae0e4e47a30007fe21bb.m3u8",
-      "https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8",
       "https://jmp2.uk/plu-62a0ada2f1bdc5000738e020.m3u8",
       "https://jmp2.uk/plu-62a0b070d4566c0007a0d1bd.m3u8"
     ]
@@ -7152,19 +7152,6 @@
     "visible": true,
     "urls": [
       "https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8"
-    ]
-  },
-  {
-    "id": "AMC.us@EastHD",
-    "name": "AMC (1080p) [Geo-blocked]",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://41.205.93.154/AMC/index.m3u8",
-      "http://23.239.31.26:8989/amc/index.m3u8"
     ]
   },
   {

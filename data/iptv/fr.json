@@ -1467,18 +1467,6 @@
     ]
   },
   {
-    "id": "CanalPlusSport.fr@SD",
-    "name": "Canal+ Sport (1080p) [Geo-blocked]",
-    "country": "FR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8"
-    ]
-  },
-  {
     "id": "GolfPlus.fr@SD",
     "name": "Golf + (1080p) [Geo-blocked]",
     "country": "FR",
