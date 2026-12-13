@@ -769,15 +769,15 @@
   },
   {
     "id": "FishTV.br@SD",
-    "name": "Fish TV (1080p)",
+    "name": "Fish TV (720p)",
     "country": "BR",
     "categories": [
       "outdoor"
     ],
     "visible": true,
     "urls": [
-      "http://190.128.214.97:64333/play/a006/index.m3u8",
       "http://170.83.16.50/FISH_TV/index.m3u8",
+      "http://190.128.214.97:64333/play/a006/index.m3u8",
       "http://45.162.64.114/FISH_TV/index.m3u8",
       "http://168.197.104.22/FISH_TV/index.m3u8"
     ]
@@ -3321,7 +3321,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://bob.x1colegal.com/hls/stream.m3u8"
+      "https://bob.x1colegal.com/hls/stream.m3u8",
+      "https://bob.x1co.com.br/hls/stream.m3u8"
     ]
   },
   {

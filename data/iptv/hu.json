@@ -1945,5 +1945,67 @@
     "urls": [
       "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608"
     ]
+  },
+  {
+    "id": "CoolTV.hu@SD",
+    "name": "Cool TV (1080p) [Geo-blocked]",
+    "country": "HU",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://141.94.193.53/Cool_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBOCentralEurope.hu@HD",
+    "name": "HBO Central Europe HD (1080p) [Geo-blocked]",
+    "country": "HU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://141.94.193.53/HBO_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBO2CentralEurope.hu@HD",
+    "name": "HBO 2 Central Europe HD (1080p) [Geo-blocked]",
+    "country": "HU",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://141.94.193.53/HBO2_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBO3CentralEurope.hu@HD",
+    "name": "HBO 3 Central Europe HD (1080p) [Geo-blocked]",
+    "country": "HU",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://141.94.193.53/HBO3_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "FilmMania.hu@Romania",
+    "name": "Film Mania Romania (480p)",
+    "country": "HU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.colatvromania.com/filmmania/manifest"
+    ]
   }
 ]

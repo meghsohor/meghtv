@@ -1491,11 +1491,11 @@
     "urls": [
       "http://45.224.96.220:18000/play/a098/index.m3u8",
       "http://45.226.205.96:48000/play/a0af/index.m3u8",
-      "http://190.128.214.97:64333/play/a04v/index.m3u8",
       "https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8",
       "https://jmp2.uk/plu-69de4ad924a6d521f8b0a348.m3u8",
       "https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8",
-      "https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8"
+      "https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8",
+      "http://190.128.214.97:64333/play/a04v/index.m3u8"
     ]
   },
   {
@@ -2024,6 +2024,19 @@
     "visible": true,
     "urls": [
       "https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8"
+    ]
+  },
+  {
+    "id": "RadioLaKalle969FMBogota.co@SD",
+    "name": "Radio La Kalle 96.9 FM Bogota (1080p)",
+    "country": "CO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
+      "https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8"
     ]
   }
 ]

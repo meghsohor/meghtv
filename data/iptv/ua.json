@@ -1002,13 +1002,14 @@
   },
   {
     "id": "PLUSPLUS.ua@SD",
-    "name": "PLUSPLUS (1080p)",
+    "name": "PLUSPLUS",
     "country": "UA",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://194.213.121.1:4321/udp/228.0.3.61:1234",
       "http://stream.mcquack.net/339/index.m3u8"
     ]
   },

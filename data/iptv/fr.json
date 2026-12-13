@@ -1061,7 +1061,8 @@
     "visible": true,
     "urls": [
       "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8",
-      "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8"
+      "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8",
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8"
     ]
   },
   {
@@ -2591,7 +2592,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://185.228.163.146:8000/play/a00g/index.m3u8"
+      "http://185.228.163.146:8000/play/a00g/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8"
     ]
   },
   {
@@ -3208,6 +3210,18 @@
     "visible": true,
     "urls": [
       "https://allinonereborn2.online/xc/index.php?id=356133"
+    ]
+  },
+  {
+    "id": "TVAlsaceInternational.fr@HD",
+    "name": "TV Alsace International (1080p)",
+    "country": "FR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8"
     ]
   }
 ]

@@ -3579,5 +3579,282 @@
     "urls": [
       "https://live.telemadrid.cross-media.es/6389769037112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY5MDM3MTEyIn0.mSEPQICNIKBAWWzolDpDk6cERGe7k93rkqQunSc6cG4/playlist-hls.m3u8"
     ]
+  },
+  {
+    "id": "AhoraTVTenerife.es@SD",
+    "name": "Ahora TV Tenerife",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8"
+    ]
+  },
+  {
+    "id": "12tvAlicante.es@SD",
+    "name": "12tv Alicante (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8",
+      "https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8"
+    ]
+  },
+  {
+    "id": "28KanalaTolosa.es@SD",
+    "name": "28 Kanala Tolosa",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.28kanala.eus/hls/z.m3u8"
+    ]
+  },
+  {
+    "id": "ArabiTVYecla.es@SD",
+    "name": "Arabi TV Yecla (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8"
+    ]
+  },
+  {
+    "id": "BDNBadalona.es@SD",
+    "name": "BDN Badalona (1080p)",
+    "country": "ES",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CadenaEliteGranada.es@SD",
+    "name": "Cadena Elite Granada (720p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cloudvideo.servers10.com:8081/8004/index.m3u8"
+    ]
+  },
+  {
+    "id": "Canal25TVBarbastro.es@SD",
+    "name": "Canal 25 TV Barbastro (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8"
+    ]
+  },
+  {
+    "id": "Canal45Andujar.es@SD",
+    "name": "Canal 45 Andujar (576p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8"
+    ]
+  },
+  {
+    "id": "Canal56Castellon.es@SD",
+    "name": "Canal 56 Castellon (576p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://videos.canal56.com/directe/stream/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalCostaHuelva.es@SD",
+    "name": "CanalCosta Huelva (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CostaNoroesteTVSanlucardeBarrameda.es@SD",
+    "name": "Costa Noroeste TV Sanlucar de Barrameda (1080p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8"
+    ]
+  },
+  {
+    "id": "EsTuTeleMadrid.es@SD",
+    "name": "EsTuTele Madrid (720p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8"
+    ]
+  },
+  {
+    "id": "ImasTVCiudadReal.es@SD",
+    "name": "Imas TV Ciudad Real (1080p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://secure3.todostreaming.es/live/imastv-livestream.m3u8"
+    ]
+  },
+  {
+    "id": "IntercomarcalTVAlicante.es@SD",
+    "name": "Intercomarcal TV Alicante (576p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streamingtvi.gestec-video.com/hls/tvixa.m3u8"
+    ]
+  },
+  {
+    "id": "LancelotTVLanzarote.es@SD",
+    "name": "Lancelot TV Lanzarote (404p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8"
+    ]
+  },
+  {
+    "id": "SalTelevisionCadiz.es@SD",
+    "name": "Sal Television Cadiz",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TEFEivissaiFormentera.es@SD",
+    "name": "TEF Eivissa i Formentera",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tef.servertv.online:3268/live/teflive.m3u8"
+    ]
+  },
+  {
+    "id": "TVRLaRioja.es@SD",
+    "name": "TVR La Rioja (360p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Tele7Bizkaia.es@SD",
+    "name": "Tele 7 Bizkaia (720p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TelevisionArandadeDuero.es@SD",
+    "name": "Television Aranda de Duero (720p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8"
+    ]
+  },
+  {
+    "id": "TorrevisionAlhaurindelaTorre.es@SD",
+    "name": "Torrevision Alhaurin de la Torre",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "VOTVVallesOriental.es@SD",
+    "name": "VOTV Valles Oriental (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Tac12CampdeTarragona.es@SD",
+    "name": "Tac12 Camp de Tarragona (1080p)",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
+    ]
   }
 ]

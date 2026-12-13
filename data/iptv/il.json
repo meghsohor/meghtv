@@ -27,13 +27,14 @@
   },
   {
     "id": "Channel24.il@SD",
-    "name": "Channel 24 (1080p)",
+    "name": "Channel 24",
     "country": "IL",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8",
       "http://stream.mcquack.net/42/index.m3u8"
     ]
   },
@@ -623,6 +624,138 @@
     "visible": true,
     "urls": [
       "https://allinonereborn2.online/xc/index.php?id=812449"
+    ]
+  },
+  {
+    "id": "APlusKids.il@SD",
+    "name": "A+ Kids",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Beautyz.il@SD",
+    "name": "Beautyz",
+    "country": "IL",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "DailyDramaChannel.il@SD",
+    "name": "Daily Drama Channel",
+    "country": "IL",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FOMO.il@SD",
+    "name": "FOMO",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesFeelGood.il@SD",
+    "name": "FreeTV Movies Feel Good",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "KaraokeChannel.il@SD",
+    "name": "Karaoke Channel",
+    "country": "IL",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Logi.il@SD",
+    "name": "Logi",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Yalduti.il@SD",
+    "name": "Yalduti",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "YaldutiSongs.il@SD",
+    "name": "Yalduti Songs",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Yoyo.il@SD",
+    "name": "Yoyo",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Pele.il@SD",
+    "name": "Pele",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8"
     ]
   }
 ]

@@ -306,13 +306,13 @@
   },
   {
     "id": "Canal4Posadas.ar@SD",
-    "name": "Canal 4 Posadas (1080p)",
+    "name": "Canal 4 Posadas (576p)",
     "country": "AR",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://190.128.214.97:64333/play/a06l/index.m3u8",
-      "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8"
+      "https://iptv.ixfo.com.ar:30443/live/C4POS/playlist.m3u8",
+      "http://190.128.214.97:64333/play/a06l/index.m3u8"
     ]
   },
   {
@@ -1214,8 +1214,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://190.128.214.97:64333/play/a06o/index.m3u8",
-      "https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8"
+      "https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8",
+      "http://190.128.214.97:64333/play/a06o/index.m3u8"
     ]
   },
   {
@@ -2460,6 +2460,20 @@
     "visible": true,
     "urls": [
       "https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8"
+    ]
+  },
+  {
+    "id": "CNMNoticias.ar@HD",
+    "name": "CNM Noticias (720p)",
+    "country": "AR",
+    "categories": [
+      "news",
+      "weather",
+      "outdoor"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8"
     ]
   }
 ]

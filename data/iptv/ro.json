@@ -1094,13 +1094,14 @@
   },
   {
     "id": "ProCinema.ro@SD",
-    "name": "Pro Cinema (576i)",
+    "name": "Pro Cinema (480p)",
     "country": "RO",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "https://live.colatvromania.com/procinema/manifest",
       "https://dokagents.site/live/procinema/mono.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0",
       "http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6951/index.m3u8"
@@ -1864,17 +1865,6 @@
     "visible": true,
     "urls": [
       "https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8"
-    ]
-  },
-  {
-    "id": "Digi4K.ro@UHD",
-    "name": "Digi 4K (2160p)",
-    "country": "RO",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://92.5.166.217:3000/direct/2467663593",
-      "https://vip-acasatv.online:25463/lrZuGxAuP3/6782859900/5928.m3u8"
     ]
   },
   {
@@ -2805,35 +2795,38 @@
   },
   {
     "id": "CineMaraton.ro@SD",
-    "name": "CineMaraton",
+    "name": "CineMaraton (480p)",
     "country": "RO",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "https://live.colatvromania.com/cinemaraton/manifest",
       "https://dokagents.site/live/cinemaraton/mono.m3u8"
     ]
   },
   {
     "id": "DigiAnimalWorld.ro@SD",
-    "name": "Digi Animal World",
+    "name": "Digi Animal World (480p)",
     "country": "RO",
     "categories": [
       "outdoor"
     ],
     "visible": true,
     "urls": [
+      "https://live.colatvromania.com/digianimalw/manifest",
       "https://dokagents.site/live/digianimalw/mono.m3u8"
     ]
   },
   {
     "id": "DigiLife.ro@SD",
-    "name": "Digi Life",
+    "name": "Digi Life (480p)",
     "country": "RO",
     "categories": [],
     "visible": true,
     "urls": [
+      "https://live.colatvromania.com/digilife/manifest",
       "https://dokagents.site/live/digilife/mono.m3u8"
     ]
   },
@@ -2851,25 +2844,27 @@
   },
   {
     "id": "DigiWorld.ro@SD",
-    "name": "Digi World (576i)",
+    "name": "Digi World (480p)",
     "country": "RO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live.colatvromania.com/digiworld/manifest",
       "https://dokagents.site/live/digiworld/mono.m3u8"
     ]
   },
   {
     "id": "PrimaComedy.ro@SD",
-    "name": "Prima Comedy",
+    "name": "Prima Comedy (480p)",
     "country": "RO",
     "categories": [
       "comedy"
     ],
     "visible": true,
     "urls": [
+      "https://live.colatvromania.com/primacomedy/manifest",
       "https://dokagents.site/live/primacomedy/mono.m3u8"
     ]
   },

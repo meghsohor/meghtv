@@ -8032,5 +8032,15 @@
     "urls": [
       "https://allinonereborn2.online/xc/index.php?id=293310"
     ]
+  },
+  {
+    "id": "Smotrim100Serial.ru@SD",
+    "name": "Smotrim 100% Serial (1080p)",
+    "country": "RU",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8"
+    ]
   }
 ]

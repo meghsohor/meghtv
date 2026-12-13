@@ -402,18 +402,6 @@
     ]
   },
   {
-    "id": "Racingcom.au@SD",
-    "name": "Racing.com (720p)",
-    "country": "AU",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8"
-    ]
-  },
-  {
     "id": "SkyNewsExtra1.au@SD",
     "name": "Sky News Extra 1 (540p)",
     "country": "AU",

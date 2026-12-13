@@ -8187,7 +8187,8 @@
     "visible": true,
     "urls": [
       "http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8",
-      "http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8"
+      "http://media.smc-host.com:1935/cycnow.com/cyc2/playlist.m3u8",
+      "https://m1.livecdn.io/redirect/cycnow.com/cyc.smil?type=m3u8"
     ]
   },
   {
@@ -26174,6 +26175,42 @@
     "visible": true,
     "urls": [
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
+    ]
+  },
+  {
+    "id": "AlkalemaTV.us@SD",
+    "name": "Alkalema TV (1080p)",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ca1.buximedia.com/coa/alkalema/index.m3u8"
+    ]
+  },
+  {
+    "id": "60DaysInbyAE.us@SD",
+    "name": "60 Days In by A&E (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://jmp2.uk/stvp-USBD42000073E"
+    ]
+  },
+  {
+    "id": "UncionTV.us@SD",
+    "name": "Uncion TV (1080p)",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://edge.enhdtv.com/unciontv/index.m3u8"
     ]
   }
 ]

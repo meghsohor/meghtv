@@ -8,7 +8,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8"
+      "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+      "https://stream.7info.net/live/7info/index.m3u8"
     ]
   },
   {
@@ -215,6 +216,18 @@
     "visible": true,
     "urls": [
       "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TVAlBayane.ci@SD",
+    "name": "TV Al Bayane (1080p)",
+    "country": "CI",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://api.albayane.ci/streams/tv/playlist.m3u8"
     ]
   }
 ]
