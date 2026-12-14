@@ -33,7 +33,10 @@ class ListChannel(val id: String, val name: String, val country: String, val cat
 
 class ChannelList(val categories: List<ListCategory>, val countries: List<ListCountry>, val channels: List<ListChannel>)
 
-class ChannelListClient(private val http: OkHttpClient = OkHttpClient()) {
+class ChannelListClient(client: OkHttpClient? = null) {
+
+  // Built on first use, which is off the main thread: with the bundled roots, building it indexes every trusted root.
+  private val http by lazy { client ?: OkHttpClient.Builder().apply { Tls.setup?.let { sslSocketFactory(it.socketFactory, it.trustManager) } }.build() }
 
   suspend fun fetchManifest(): ListManifest =
     withContext(Dispatchers.IO) {

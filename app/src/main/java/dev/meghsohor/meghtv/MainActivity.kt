@@ -15,6 +15,7 @@ import androidx.core.view.WindowInsetsControllerCompat
 import dev.meghsohor.meghtv.data.ChannelListPrefs
 import dev.meghsohor.meghtv.data.MeghTVRepository
 import dev.meghsohor.meghtv.data.db.MeghTVDatabase
+import dev.meghsohor.meghtv.data.remote.Tls
 import dev.meghsohor.meghtv.theme.MeghTVTheme
 
 class MainActivity : ComponentActivity() {
@@ -23,6 +24,7 @@ class MainActivity : ComponentActivity() {
 
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
+    Tls.installDefault()
 
     // Always dark, so light system bar icons whatever the device theme.
     enableEdgeToEdge(
