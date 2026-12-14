@@ -3516,7 +3516,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://95.141.36.9:8080/stream/156/index.m3u8"
+      "http://95.141.36.9:8080/stream/156/index.m3u8",
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
     ]
   },
   {

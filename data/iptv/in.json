@@ -10459,18 +10459,6 @@
     ]
   },
   {
-    "id": "SonySportsTen3Hindi.in@SD",
-    "name": "Sony Sports Ten 3 Hindi (1080p)",
-    "country": "IN",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://r2.amml.in/sony-ten-3-hd/live.m3u8"
-    ]
-  },
-  {
     "id": "AnjaliTV.in@SD",
     "name": "Anjali TV (720p)",
     "country": "IN",

@@ -555,5 +555,51 @@
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
     ]
+  },
+  {
+    "id": "MBCPlusVariety.ae@SD",
+    "name": "MBC+ Variety (1080p)",
+    "country": "AE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8"
+    ]
+  },
+  {
+    "id": "MBCPlusPower.ae@SD",
+    "name": "MBC+ Power (1080p)",
+    "country": "AE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
+    ]
+  },
+  {
+    "id": "NicktoonsArabia.ae@SD",
+    "name": "Nicktoons Arabia (1080i)",
+    "country": "AE",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "NickJrArabia.ae@SD",
+    "name": "Nick Jr. Arabia (1080p)",
+    "country": "AE",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8"
+    ]
   }
 ]

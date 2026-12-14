@@ -3586,5 +3586,18 @@
     "urls": [
       "https://allinonereborn2.online/xc/index.php?id=293286"
     ]
+  },
+  {
+    "id": "CartoonNetworkMENA.uk@SD",
+    "name": "Cartoon Network MENA (720p)",
+    "country": "UK",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8"
+    ]
   }
 ]
