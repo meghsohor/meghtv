@@ -12,10 +12,7 @@ import javax.net.ssl.SSLSocketFactory
 import javax.net.ssl.TrustManagerFactory
 import javax.net.ssl.X509TrustManager
 
-/**
- * Android before 7.1.1 lacks Let's Encrypt's roots, so the channel list and many streams fail there with "Trust anchor
- * for certification path not found". There, and only there, these roots are trusted as well as the system's.
- */
+/** Android before 7.1.1 lacks Let's Encrypt's roots; there, and only there, they're trusted as well as the system's. */
 object Tls {
   class Setup(val trustManager: X509TrustManager, val socketFactory: SSLSocketFactory)
 
@@ -38,7 +35,7 @@ object Tls {
 }
 
 // Not an X509ExtendedTrustManager: that class doesn't exist on Android 6.0, so loading this would crash.
-private class WithBundledRoots(private val system: X509TrustManager, private val bundled: X509TrustManager) : X509TrustManager {
+internal class WithBundledRoots(private val system: X509TrustManager, private val bundled: X509TrustManager) : X509TrustManager {
   override fun checkClientTrusted(chain: Array<X509Certificate>, authType: String) = system.checkClientTrusted(chain, authType)
 
   override fun checkServerTrusted(chain: Array<X509Certificate>, authType: String) {
@@ -63,7 +60,7 @@ private fun trustManager(keyStore: KeyStore?): X509TrustManager =
     trustManagers.filterIsInstance<X509TrustManager>().single()
   }
 
-private fun bundledRoots(): KeyStore {
+internal fun bundledRoots(): KeyStore {
   val certificates = CertificateFactory.getInstance("X.509")
   return KeyStore.getInstance(KeyStore.getDefaultType()).apply {
     load(null, null)
