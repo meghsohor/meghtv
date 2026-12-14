@@ -1,6 +1,6 @@
 ## What's new
 
-- **Works on older TVs.** On Android 6.0 and 7.0 the channel list now downloads, and channels that failed there with a security error play.
+- **Works on older TVs.** On Android 6.0 and 7.0 the channel list now downloads, and many channels that failed there with a security error play.
 
 ## Install
 
