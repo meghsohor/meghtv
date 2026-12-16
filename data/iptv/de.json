@@ -1270,19 +1270,6 @@
     ]
   },
   {
-    "id": "OstWest24.de@SD",
-    "name": "Ost West 24 (1080p)",
-    "country": "DE",
-    "categories": [
-      "culture",
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/455/index.m3u8"
-    ]
-  },
-  {
     "id": "Parlamentsfernsehen1.de@SD",
     "name": "Parlamentsfernsehen 1 (1080p) [Not 24/7]",
     "country": "DE",

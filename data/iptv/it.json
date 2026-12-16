@@ -3585,5 +3585,17 @@
     "urls": [
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d"
     ]
+  },
+  {
+    "id": "MTV.it@SD",
+    "name": "MTV",
+    "country": "IT",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622"
+    ]
   }
 ]

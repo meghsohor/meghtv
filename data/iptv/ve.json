@@ -902,7 +902,8 @@
     ],
     "visible": false,
     "urls": [
-      "http://181.78.8.199:8000/play/a0fo/index.m3u8"
+      "http://181.78.8.199:8000/play/a0fo/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/antv/index.m3u8"
     ]
   },
   {
@@ -939,7 +940,8 @@
     "visible": true,
     "urls": [
       "http://45.226.205.96:48000/play/a0dn/index.m3u8",
-      "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8"
+      "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/tves/index.m3u8"
     ]
   },
   {
@@ -1033,7 +1035,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://200.59.191.177:8000/play/a0l5/index.m3u8"
+      "http://200.59.191.177:8000/play/a0l5/index.m3u8",
+      "https://cdnbarinas.tvzamora.com/vtv/index.m3u8"
     ]
   },
   {

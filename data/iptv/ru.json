@@ -208,35 +208,6 @@
     ]
   },
   {
-    "id": "black.ru@SD",
-    "name": ".black (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/263/index.m3u8",
-      "http://s1.merlive.am/black/index.m3u8",
-      "http://116.90.120.149:8000/play/a0s4/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Sony_Turbo/index.m3u8"
-    ]
-  },
-  {
-    "id": "red.ru@SD",
-    "name": ".red (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://5.188.159.128:8070/RED/index.m3u8",
-      "http://stream.mcquack.net/69/index.m3u8",
-      "http://116.90.120.149:8000/play/a0an/index.m3u8"
-    ]
-  },
-  {
     "id": "scifi.ru@SD",
     "name": ".sci-fi (576p)",
     "country": "RU",
@@ -365,18 +336,6 @@
     ]
   },
   {
-    "id": "Blokbaster.ru@HD",
-    "name": "Blokbaster HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/364/index.m3u8"
-    ]
-  },
-  {
     "id": "BoksTV.ru@SD",
     "name": "Бокс ТВ (720p)",
     "country": "RU",
@@ -422,18 +381,6 @@
       "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
       "http://stream.mcquack.net/272/index.m3u8",
       "http://str2.iptvhd.ru:8080/Bridge_TV_Classic/index.m3u8"
-    ]
-  },
-  {
-    "id": "BRIDGEDeluxe.ru@HD",
-    "name": "BRIDGE Deluxe HD (576p)",
-    "country": "RU",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/92/index.m3u8"
     ]
   },
   {
@@ -607,19 +554,6 @@
     ]
   },
   {
-    "id": "ClassicMusic.ru@SD",
-    "name": "Classic Music (1080p)",
-    "country": "RU",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/312/index.m3u8",
-      "http://str2.iptvhd.ru:8080/c-music/index.m3u8"
-    ]
-  },
-  {
     "id": "DaVinci.ru@SD",
     "name": "Da Vinci (576p)",
     "country": "RU",
@@ -646,30 +580,6 @@
     "visible": true,
     "urls": [
       "http://dancehits80.denvs.ru:8080/index.m3u8"
-    ]
-  },
-  {
-    "id": "Dikayaokhota.ru@HD",
-    "name": "Dikaya okhota HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/274/index.m3u8"
-    ]
-  },
-  {
-    "id": "Dikayarybalka.ru@HD",
-    "name": "Dikaya rybalka HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/275/index.m3u8"
     ]
   },
   {
@@ -766,19 +676,6 @@
     ]
   },
   {
-    "id": "Dorama.ru@HD",
-    "name": "Dorama HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/412/index.m3u8",
-      "http://str2.iptvhd.ru:8080/dorama_hd/index.m3u8"
-    ]
-  },
-  {
     "id": "Drive.ru@SD",
     "name": "Drive (576i)",
     "country": "RU",
@@ -789,16 +686,6 @@
     "urls": [
       "https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
       "http://str2.iptvhd.ru:8080/Drayv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Dushevnoe.ru@HD",
-    "name": "Dushevnoe HD (1080p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/213/index.m3u8"
     ]
   },
   {
@@ -827,18 +714,6 @@
       "http://31.148.48.15/Europa_Plus_HD/index.m3u8",
       "http://stream.mcquack.net/184/index.m3u8",
       "http://str2.iptvhd.ru:8080/Evropa_Plyus_TV/index.m3u8"
-    ]
-  },
-  {
-    "id": "Evrokino.ru@HD",
-    "name": "Evrokino HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/385/index.m3u8"
     ]
   },
   {
@@ -893,30 +768,6 @@
     "urls": [
       "http://31.148.48.15/Eda_Premium_HD/index.m3u8",
       "http://stream.mcquack.net/216/index.m3u8"
-    ]
-  },
-  {
-    "id": "Fox.ru@SD",
-    "name": "Fox (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/182/index.m3u8"
-    ]
-  },
-  {
-    "id": "FoxLife.ru@SD",
-    "name": "Fox Life (576p)",
-    "country": "RU",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/129/index.m3u8"
     ]
   },
   {
@@ -979,19 +830,6 @@
       "https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8",
       "http://stream.mcquack.net/305/index.m3u8",
       "http://str2.iptvhd.ru:8080/Gulli/index.m3u8"
-    ]
-  },
-  {
-    "id": "Hit.ru@HD",
-    "name": "Hit HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/363/index.m3u8",
-      "http://hls127.freeott.top:8080/XitHD/video.m3u8"
     ]
   },
   {
@@ -1300,18 +1138,6 @@
     ]
   },
   {
-    "id": "Komediynoe.ru@HD",
-    "name": "Komediynoe HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/74/index.m3u8"
-    ]
-  },
-  {
     "id": "KongressTV.ru@SD",
     "name": "Kongress TV (1080p)",
     "country": "RU",
@@ -1364,18 +1190,6 @@
       "http://31.148.48.15/KVN_TV/index.m3u8",
       "http://s7.merlive.am/kvntv/index.m3u8",
       "http://str2.iptvhd.ru:8080/KVN_TV/index.m3u8"
-    ]
-  },
-  {
-    "id": "LawTV.ru@SD",
-    "name": "Law TV (1080p)",
-    "country": "RU",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/406/index.m3u8"
     ]
   },
   {
@@ -1629,18 +1443,6 @@
     ]
   },
   {
-    "id": "Moyastikhiya.ru@HD",
-    "name": "Moya stikhiya HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/141/index.m3u8"
-    ]
-  },
-  {
     "id": "Mult.ru@SD",
     "name": "Mult (576p)",
     "country": "RU",
@@ -1726,19 +1528,6 @@
     ]
   },
   {
-    "id": "MuzykaLive.ru@SD",
-    "name": "Muzyka Live (576p)",
-    "country": "RU",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/303/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Lya-minor/index.m3u8"
-    ]
-  },
-  {
     "id": "MuzykaPervogo.ru@SD",
     "name": "Muzyka Pervogo (576p)",
     "country": "RU",
@@ -1752,44 +1541,6 @@
       "http://stream.mcquack.net/153/index.m3u8",
       "http://88.212.15.17/live/test_muzyka_pervogo/playlist.m3u8",
       "http://88.212.15.19/live/test_muzyka_pervogo/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Nano.ru@SD",
-    "name": "Nano (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/419/index.m3u8"
-    ]
-  },
-  {
-    "id": "Nashe.ru@HD",
-    "name": "Nashe HD (576p)",
-    "country": "RU",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/217/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Nashe_HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "Nashemuzhskoe.ru@HD",
-    "name": "Nashe muzhskoe HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/362/index.m3u8"
     ]
   },
   {
@@ -1877,20 +1628,6 @@
     "urls": [
       "https://stream8.cinerama.uz/1501/playlist.m3u8",
       "http://stream.mcquack.net/220/index.m3u8"
-    ]
-  },
-  {
-    "id": "Nickelodeon.ru@SD",
-    "name": "Nickelodeon (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/443/index.m3u8",
-      "http://s7.merlive.am/Nickelodeon/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Nickelodeon/index.m3u8"
     ]
   },
   {
@@ -2043,19 +1780,6 @@
     ]
   },
   {
-    "id": "O.ru@SD",
-    "name": "O! (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/60/index.m3u8",
-      "http://str2.iptvhd.ru:8080/O!/index.m3u8"
-    ]
-  },
-  {
     "id": "Ohotnikirybolov.ru@SD",
     "name": "Ohotnik i rybolov (576i)",
     "country": "RU",
@@ -2065,19 +1789,6 @@
     "visible": true,
     "urls": [
       "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Ohotnikirybolov.ru@HD",
-    "name": "Ohotnik i rybolov HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/194/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Ohotnik_i_Ryibolov_HD/index.m3u8"
     ]
   },
   {
@@ -2109,31 +1820,6 @@
     ]
   },
   {
-    "id": "OkkoPrajmSport.ru@SD",
-    "name": "Okko Prajm Sport (1080p)",
-    "country": "RU",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/493/index.m3u8"
-    ]
-  },
-  {
-    "id": "Ostrosyuzhetnoye.ru@HD",
-    "name": "Ostrosyuzhetnoye HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/214/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Ostrosyuzhetnoe_HD/index.m3u8"
-    ]
-  },
-  {
     "id": "Patriot.ru@SD",
     "name": "Patriot (720p)",
     "country": "RU",
@@ -2144,20 +1830,6 @@
     "urls": [
       "https://stream.smotrim.ru/hls2/static/playlist_4.m3u8",
       "http://catchup.videoline.ru/asvtv/index.m3u8"
-    ]
-  },
-  {
-    "id": "PeretzInternational.ru@SD",
-    "name": "Peretz International (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/121/index.m3u8",
-      "https://fs.uplink.kz/perec/mono.m3u8?token=onlinetv",
-      "http://str2.iptvhd.ru:8080/Peretz_int/index.m3u8"
     ]
   },
   {
@@ -2182,29 +1854,6 @@
     "visible": true,
     "urls": [
       "https://cdn-dvr.ntv.ru/Pes/index.m3u8"
-    ]
-  },
-  {
-    "id": "Premialnoe.ru@HD",
-    "name": "Premialnoe HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/421/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Kino_premium_HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "Priklyucheniya.ru@HD",
-    "name": "Priklyucheniya HD (1080p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/198/index.m3u8"
     ]
   },
   {
@@ -2430,21 +2079,6 @@
     "visible": true,
     "urls": [
       "http://213.91.179.28:8000/play/a0bw"
-    ]
-  },
-  {
-    "id": "RTGTV.ru@HD",
-    "name": "RTG TV HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/rtgtv/index.m3u8",
-      "http://stream.mcquack.net/164/index.m3u8",
-      "http://46.53.200.153:7777/play/a00u/index.m3u8",
-      "http://str2.iptvhd.ru:8080/RTG_TV/index.m3u8"
     ]
   },
   {
@@ -3028,18 +2662,6 @@
     ]
   },
   {
-    "id": "RussianMusicBox.ru@SD",
-    "name": "Russian MusicBox (576p)",
-    "country": "RU",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/319/index.m3u8"
-    ]
-  },
-  {
     "id": "RusskiyBestseller.ru@SD",
     "name": "Русский Бестселлер (576p)",
     "country": "RU",
@@ -3082,18 +2704,6 @@
       "http://s7.merlive.am/ruskiroman/index.m3u8",
       "http://stream.mcquack.net/266/index.m3u8",
       "http://str2.iptvhd.ru:8080/Russkiy_roman/index.m3u8"
-    ]
-  },
-  {
-    "id": "Rybolov.ru@SD",
-    "name": "Rybolov (576p)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/264/index.m3u8"
     ]
   },
   {
@@ -3178,19 +2788,6 @@
     "visible": true,
     "urls": [
       "https://cdn-dvr.ntv.ru/Shef/index.m3u8"
-    ]
-  },
-  {
-    "id": "Shokiruyushchee.ru@HD",
-    "name": "Shokiruyushchee HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/75/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Kinopokaz_HD1/index.m3u8"
     ]
   },
   {
@@ -3464,19 +3061,6 @@
     ]
   },
   {
-    "id": "STS.ru@HD",
-    "name": "STS HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "family"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/138/index.m3u8",
-      "http://str2.iptvhd.ru:8080/STS_HD/index.m3u8"
-    ]
-  },
-  {
     "id": "STSkids.ru@SD",
     "name": "STS kids (1080p)",
     "country": "RU",
@@ -3505,19 +3089,6 @@
       "http://46.32.176.50/subbota/index.m3u8",
       "http://31.148.48.15/Super/index.m3u8",
       "https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8"
-    ]
-  },
-  {
-    "id": "Subbota.ru@HD",
-    "name": "Subbota! HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/269/index.m3u8",
-      "http://str2.iptvhd.ru:8080/subbota/index.m3u8"
     ]
   },
   {
@@ -3684,19 +3255,6 @@
     ]
   },
   {
-    "id": "TV21International.ru@SD",
-    "name": "TV 21 International (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/152/index.m3u8",
-      "http://46.53.200.153:7777/play/TV-21M/index.m3u8"
-    ]
-  },
-  {
     "id": "TV1000RussianKinoGlobal.ru@SD",
     "name": "TV1000 Russian Kino Global",
     "country": "RU",
@@ -3770,20 +3328,6 @@
     ]
   },
   {
-    "id": "UDAR.ru@SD",
-    "name": "UDAR (1080p)",
-    "country": "RU",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://5.188.159.128:8070/udar/index.m3u8",
-      "http://stream.mcquack.net/279/index.m3u8",
-      "http://str2.iptvhd.ru:8080/UFC_HD/index.m3u8"
-    ]
-  },
-  {
     "id": "Detskiy.ru@SD",
     "name": "Detskiy (576p)",
     "country": "RU",
@@ -3833,16 +3377,6 @@
       "http://s7.merlive.am/vgostyaxuskazki/index.m3u8",
       "http://stream.mcquack.net/93/index.m3u8",
       "http://str2.iptvhd.ru:8080/v_gostyax_u_skaski/index.m3u8"
-    ]
-  },
-  {
-    "id": "Vmirezhivotnykh.ru@SD",
-    "name": "V mire zhivotnykh (1080p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/241/index.m3u8"
     ]
   },
   {
@@ -3958,74 +3492,6 @@
     ]
   },
   {
-    "id": "vijuPlusComedy.ru@HD",
-    "name": "viju+ Comedy HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/201/index.m3u8",
-      "http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8",
-      "http://str2.iptvhd.ru:8080/TV1000_Comedy_HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "vijuPlusMegahit.ru@HD",
-    "name": "viju+ Megahit HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/200/index.m3u8",
-      "http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8",
-      "http://str2.iptvhd.ru:8080/TV1000_Megahit_HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "vijuPlusPlanet.ru@HD",
-    "name": "viju+ Planet HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/240/index.m3u8"
-    ]
-  },
-  {
-    "id": "vijuPlusPremiere.ru@HD",
-    "name": "viju+ Premiere HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/202/index.m3u8",
-      "http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8",
-      "http://str2.iptvhd.ru:8080/TV1000_Premium_HD/index.m3u8"
-    ]
-  },
-  {
-    "id": "vijuPlusSerial.ru@HD",
-    "name": "viju+ Serial HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/311/index.m3u8",
-      "http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8",
-      "http://str2.iptvhd.ru:8080/VIP_Serial_HD/index.m3u8"
-    ]
-  },
-  {
     "id": "vijuPlusSport.ru@SD",
     "name": "viju+ Sport (576p)",
     "country": "RU",
@@ -4078,18 +3544,6 @@
     ]
   },
   {
-    "id": "VoprosyiOtvety.ru@SD",
-    "name": "Voprosy i Otvety (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/76/index.m3u8"
-    ]
-  },
-  {
     "id": "ZagorodnayaZhizn.ru@SD",
     "name": "Zagorodnaya Zhizn (576p)",
     "country": "RU",
@@ -4098,27 +3552,6 @@
     "urls": [
       "http://185.57.68.33/40/index.m3u8",
       "https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Zhivayapriroda.ru@SD",
-    "name": "Zhivaya priroda (1080p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/83/index.m3u8"
-    ]
-  },
-  {
-    "id": "Zhivayapriroda.ru@HD",
-    "name": "Zhivaya priroda HD (1080p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/225/index.m3u8",
-      "http://s1.merlive.am/Jivaiapriroda/index.m3u8"
     ]
   },
   {
@@ -5089,19 +4522,6 @@
     ]
   },
   {
-    "id": "TV3.ru@HD",
-    "name": "TV-3 HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/136/index.m3u8",
-      "http://str2.iptvhd.ru:8080/TV_3/index.m3u8"
-    ]
-  },
-  {
     "id": "TravelPlusAdventure.ru@HD",
     "name": "Travel+Adventure HD (1080p)",
     "country": "RU",
@@ -5840,18 +5260,6 @@
     "visible": true,
     "urls": [
       "http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8"
-    ]
-  },
-  {
-    "id": "TNTInternational.ru@Europe",
-    "name": "TNT International (480p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:"
     ]
   },
   {
@@ -7118,79 +6526,6 @@
     ]
   },
   {
-    "id": "DiscoveryChannel.ru@SD",
-    "name": "Discovery Channel (1080p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/177/index.m3u8"
-    ]
-  },
-  {
-    "id": "InvestigationDiscovery.ru@SD",
-    "name": "Investigation Discovery (1080p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/205/index.m3u8"
-    ]
-  },
-  {
-    "id": "TLC.ru@SD",
-    "name": "TLC (1080p)",
-    "country": "RU",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/168/index.m3u8",
-      "http://s7.merlive.am/tlc/index.m3u8"
-    ]
-  },
-  {
-    "id": "AnimalPlanet.ru@SD",
-    "name": "Animal Planet (1080p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/114/index.m3u8",
-      "http://s7.merlive.am/animalplanet/index.m3u8"
-    ]
-  },
-  {
-    "id": "FoodNetwork.ru@SD",
-    "name": "Food Network (1080p)",
-    "country": "RU",
-    "categories": [
-      "cooking"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/298/index.m3u8",
-      "http://s7.merlive.am/FoodNetwork/index.m3u8"
-    ]
-  },
-  {
-    "id": "TravelChannel.ru@SD",
-    "name": "Travel Channel (1080p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/231/index.m3u8"
-    ]
-  },
-  {
     "id": "VIVARussia.ru@SD",
     "name": "VIVA Russia (1080p)",
     "country": "RU",
@@ -7519,30 +6854,6 @@
     ]
   },
   {
-    "id": "Kineko.ru@HD",
-    "name": "Kineko HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/kineko/index.m3u8"
-    ]
-  },
-  {
-    "id": "Kinomix.ru@HD",
-    "name": "Kinomix HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/Kinomix/index.m3u8"
-    ]
-  },
-  {
     "id": "KlukvaTV.ru@SD",
     "name": "Klukva TV (1080p)",
     "country": "RU",
@@ -7552,103 +6863,6 @@
     "visible": true,
     "urls": [
       "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "KTOKUDA.ru@SD",
-    "name": "KTOKUDA (576p)",
-    "country": "RU",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/ktokuda/index.m3u8"
-    ]
-  },
-  {
-    "id": "NasheLubimoeKino.ru@SD",
-    "name": "Nashe Lubimoe Kino (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/lubimoekino/index.m3u8"
-    ]
-  },
-  {
-    "id": "NTVStilzhizn.ru@SD",
-    "name": "NTV Stil zhizn (576p)",
-    "country": "RU",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/ntvstil/index.m3u8"
-    ]
-  },
-  {
-    "id": "ShotTV.ru@SD",
-    "name": "Shot TV (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/SHOTTV/index.m3u8"
-    ]
-  },
-  {
-    "id": "TaynyGalaktiki.ru@SD",
-    "name": "Tayny Galaktiki (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/tainigalaktiki/index.m3u8"
-    ]
-  },
-  {
-    "id": "Tochkarf.ru@HD",
-    "name": "Tochka.rf (1080p)",
-    "country": "RU",
-    "categories": [
-      "documentary",
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/HDLife/index.m3u8"
-    ]
-  },
-  {
-    "id": "TopSecret.ru@SD",
-    "name": "Top Secret (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/sovershennosekretno/index.m3u8"
-    ]
-  },
-  {
-    "id": "Zvezda.ru@Plus4",
-    "name": "Zvezda +4 (576p)",
-    "country": "RU",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/Zvezda/index.m3u8"
     ]
   },
   {

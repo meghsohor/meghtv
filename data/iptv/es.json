@@ -169,7 +169,12 @@
     ],
     "visible": true,
     "urls": [
-      "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
+      "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "https://directes-tv-cat.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+      "https://directes-tv-cat.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "https://directes-tv-es.3catdirectes.cat/live-content/canal324-hls/master.m3u8",
+      "https://directes-tv-es.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8"
     ]
   },
   {
@@ -838,7 +843,8 @@
       "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
       "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main.m3u8",
       "https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8",
-      "https://ztnr.rtve.es/ztnr/5466990.m3u8"
+      "https://ztnr.rtve.es/ztnr/5466990.m3u8",
+      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620"
     ]
   },
   {
@@ -1050,7 +1056,9 @@
     ],
     "visible": true,
     "urls": [
-      "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8"
+      "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8",
+      "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
+      "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8"
     ]
   },
   {
@@ -1316,18 +1324,6 @@
     ]
   },
   {
-    "id": "KinoKazka.es@SD",
-    "name": "KinoKazka (1080p)",
-    "country": "ES",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/167/index.m3u8"
-    ]
-  },
-  {
     "id": "La1.es@SD",
     "name": "La 1 (1080p) [Geo-blocked]",
     "country": "ES",
@@ -1339,6 +1335,7 @@
     "urls": [
       "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
       "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8",
+      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D",
       "https://cdn.stmify.com/zapitv/stream/LA_1/la1_4k.mpd",
       "https://ztnr.rtve.es/ztnr/1688877.m3u8",
       "https://7nyaler.streamhostingcdn.top/stream/40/index.m3u8"
@@ -1620,7 +1617,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://streaming013.gestec-video.com/hls/negociostv.m3u8"
+      "https://streaming013.gestec-video.com/hls/negociostv.m3u8",
+      "https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8"
     ]
   },
   {
@@ -1724,13 +1722,14 @@
   },
   {
     "id": "Pequeradio.es@SD",
-    "name": "Pequeradio (720p) [Not 24/7]",
+    "name": "Pequeradio (1080p)",
     "country": "ES",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
+      "https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8",
       "https://canadaremar2.todostreaming.es/live/peque-pequetv.m3u8"
     ]
   },
@@ -2046,7 +2045,9 @@
     "visible": true,
     "urls": [
       "https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8",
-      "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8"
+      "https://directes-tv-cat.3catdirectes.cat/live-origin/super3-hls/master.m3u8",
+      "https://directes-tv-es.3catdirectes.cat/live-content/super3-hls/master.m3u8",
+      "https://directes-tv-es.3catdirectes.cat/live-origin/super3-hls/master.m3u8"
     ]
   },
   {
@@ -2253,7 +2254,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8"
+      "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
+      "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8"
     ]
   },
   {
@@ -3855,6 +3857,90 @@
     "visible": true,
     "urls": [
       "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "8TVCadiz.es@SD",
+    "name": "8 TV Cadiz (1080p) [Not 24/7]",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://s.emisoras.tv:8081/sierradecadiz/index.m3u8"
+    ]
+  },
+  {
+    "id": "7TV.es@Bahia",
+    "name": "7TV Bahia",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8"
+    ]
+  },
+  {
+    "id": "7TV.es@CostaNoroeste",
+    "name": "7TV Costa Noroeste",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8"
+    ]
+  },
+  {
+    "id": "7TV.es@Sierra",
+    "name": "7TV Sierra",
+    "country": "ES",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8"
+    ]
+  },
+  {
+    "id": "ElPaisTV.es@SD",
+    "name": "El Pais TV (1080p)",
+    "country": "ES",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8"
+    ]
+  },
+  {
+    "id": "ElConfidencialTV.es@SD",
+    "name": "El Confidencial TV (1080p)",
+    "country": "ES",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8"
+    ]
+  },
+  {
+    "id": "RealMadridTVEnglish.es@HD",
+    "name": "Real Madrid TV English HD (1080p)",
+    "country": "ES",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8"
     ]
   }
 ]

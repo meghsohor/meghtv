@@ -110,6 +110,7 @@
       "http://190.93.224.42/AMERICA-TV/index.m3u8",
       "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8",
       "http://38.250.174.39:8199/play/a017/index.m3u8",
+      "http://200.50.155.180:8010/play/PERU01/index.m3u8",
       "http://187.102.210.46/AMERICA/index.m3u8",
       "http://45.171.108.253:8888/AMERICA/index.m3u8",
       "https://live-bd1.tv360.bitel.com.pe/manifest/america/master_clean_source.m3u8"
@@ -841,8 +842,8 @@
     "visible": true,
     "urls": [
       "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
-      "https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8",
-      "http://186.33.57.100:8000/play/a2lc/index.m3u8"
+      "http://186.33.57.100:8000/play/a2lc/index.m3u8",
+      "https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8"
     ]
   },
   {

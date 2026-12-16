@@ -1,0 +1,14 @@
+[
+  {
+    "id": "SSBCTV.ss@SD",
+    "name": "SSBC TV (1080p)",
+    "country": "SS",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8"
+    ]
+  }
+]

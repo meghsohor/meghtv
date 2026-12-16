@@ -1674,16 +1674,6 @@
     ]
   },
   {
-    "id": "TalkingPicturesTV.uk@SD",
-    "name": "Talking Pictures TV (576p)",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a0la"
-    ]
-  },
-  {
     "id": "talkSPORT.uk@SD",
     "name": "talkSPORT (1080p)",
     "country": "UK",
@@ -1717,28 +1707,6 @@
     ]
   },
   {
-    "id": "Thats70s.uk@SD",
-    "name": "That's 70s (576p)",
-    "country": "UK",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a0lc"
-    ]
-  },
-  {
-    "id": "ThatsTV.uk@SD",
-    "name": "That's TV (576p)",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a0lb"
-    ]
-  },
-  {
     "id": "TinyPop.uk@SD",
     "name": "Tiny Pop (1080p)",
     "country": "UK",
@@ -1756,18 +1724,6 @@
     ]
   },
   {
-    "id": "TinyPop.uk@Plus1",
-    "name": "Tiny Pop +1 (576p)",
-    "country": "UK",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a08p"
-    ]
-  },
-  {
     "id": "TJC.uk@SD",
     "name": "TJC (1080p)",
     "country": "UK",
@@ -1778,16 +1734,6 @@
     "urls": [
       "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
       "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8"
-    ]
-  },
-  {
-    "id": "TogetherTV.uk@SD",
-    "name": "Together TV (576p)",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a0j8"
     ]
   },
   {
@@ -1851,16 +1797,6 @@
     ]
   },
   {
-    "id": "TVOne.uk@SD",
-    "name": "TV One (576p)",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a070"
-    ]
-  },
-  {
     "id": "TVWarehouse.uk@SD",
     "name": "TV Warehouse (720p)",
     "country": "UK",
@@ -1868,28 +1804,6 @@
     "visible": true,
     "urls": [
       "https://tvwarehouse.r.worldssl.net/mystream.m3u8"
-    ]
-  },
-  {
-    "id": "UAlibi.uk@SD",
-    "name": "U&Alibi (576p)",
-    "country": "UK",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a0bi"
-    ]
-  },
-  {
-    "id": "UW.uk@SD",
-    "name": "U&W",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.72:8000/play/a0bj"
     ]
   },
   {
@@ -1948,18 +1862,6 @@
     "visible": true,
     "urls": [
       "http://45.14.84.37/bbc4/index.m3u8"
-    ]
-  },
-  {
-    "id": "SetantaSports.uk@SD",
-    "name": "Setanta Sports (1080p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/313/index.m3u8"
     ]
   },
   {
@@ -3598,6 +3500,103 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8"
+    ]
+  },
+  {
+    "id": "BBCEarth.uk@MiddleEast",
+    "name": "BBC Earth Middle East (720p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "NationalGeographicMiddleEast.uk@SD",
+    "name": "National Geographic Middle East (540p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "NationalGeographicWildMiddleEast.uk@SD",
+    "name": "National Geographic Wild Middle East (720p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "TravelChannelEMEA.uk@SD",
+    "name": "Travel Channel EMEA (720p)",
+    "country": "UK",
+    "categories": [
+      "travel"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "CartoonitoMENA.uk@SD",
+    "name": "Cartoonito MENA (720p)",
+    "country": "UK",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "AnimalPlanetEurope.uk@SD",
+    "name": "Animal Planet Europe (540p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DMAX.uk@UK",
+    "name": "DMAX (576p)",
+    "country": "UK",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
+    ]
+  },
+  {
+    "id": "BabyTV.uk@MENA",
+    "name": "BabyTV MENA (720p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
     ]
   }
 ]

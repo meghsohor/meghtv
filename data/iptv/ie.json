@@ -97,30 +97,6 @@
     ]
   },
   {
-    "id": "SetantaSports1Eurasia.ie@SD",
-    "name": "Setanta Sports 1 Eurasia (1080p)",
-    "country": "IE",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/234/index.m3u8"
-    ]
-  },
-  {
-    "id": "SetantaSports2Eurasia.ie@SD",
-    "name": "Setanta Sports 2 Eurasia (1080p)",
-    "country": "IE",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/235/index.m3u8"
-    ]
-  },
-  {
     "id": "TG4.ie@SD",
     "name": "TG4 (1080p)",
     "country": "IE",

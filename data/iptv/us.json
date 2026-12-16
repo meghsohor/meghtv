@@ -6698,7 +6698,8 @@
     "visible": true,
     "urls": [
       "http://79.127.238.228:14551",
-      "http://170.83.16.50/AeE/index.m3u8"
+      "http://170.83.16.50/AeE/index.m3u8",
+      "https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8"
     ]
   },
   {
@@ -9126,20 +9127,6 @@
     "urls": [
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8",
       "http://72.1.184.5:8089/play/a05i/index.m3u8"
-    ]
-  },
-  {
-    "id": "Gagsnetwork.us@SD",
-    "name": "Gagsnetwork (576p)",
-    "country": "US",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "http://s7.merlive.am/gagsnetwork/index.m3u8",
-      "http://stream.mcquack.net/458/index.m3u8",
-      "http://hls127.freeott.top:8080/Gagsnetwork/video.m3u8"
     ]
   },
   {
@@ -14467,7 +14454,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065"
+      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065",
+      "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8"
     ]
   },
   {
@@ -22817,7 +22805,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/TNTHD/index.m3u8"
+      "http://15.204.246.24:8080/TNTHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8"
     ]
   },
   {
@@ -22829,7 +22818,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8"
+      "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8"
     ]
   },
   {
@@ -22841,7 +22831,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8"
+      "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
     ]
   },
   {
@@ -22857,6 +22848,7 @@
       "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
       "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8",
       "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
       "http://45.162.64.114/CARTOON_NETWORK/index.m3u8"
     ]
   },
@@ -22870,7 +22862,8 @@
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+      "http://200.50.155.180:8010/play/animal/index.m3u8"
     ]
   },
   {
@@ -22990,7 +22983,7 @@
   },
   {
     "id": "HLN.us@SD",
-    "name": "HLN (720p)",
+    "name": "HLN (1080p)",
     "country": "US",
     "categories": [
       "news"
@@ -23257,7 +23250,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://79.127.238.228:14433"
+      "http://79.127.238.228:14433",
+      "https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8"
     ]
   },
   {
@@ -23759,7 +23753,8 @@
     "visible": true,
     "urls": [
       "http://45.173.12.70:8000/play/a0hh",
-      "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8",
+      "http://200.50.155.180:8010/play/cartoonito/index.m3u8"
     ]
   },
   {
@@ -25498,6 +25493,7 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/TOONCAST/index.m3u8",
+      "https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8",
       "http://170.83.16.50:80/TOONCAST/index.m3u8"
     ]
   },
@@ -25624,6 +25620,7 @@
       "http://45.228.234.9:8000/play/a06v/index.m3u8",
       "http://186.33.57.100:8000/play/a20k/index.m3u8",
       "http://38.250.174.39:8199/play/a02y/index.m3u8",
+      "https://streaming.sattvgo.com.br/EWTN/playlist.m3u8",
       "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8"
     ]
   },
@@ -26131,14 +26128,15 @@
   },
   {
     "id": "DisneyXD.us@East",
-    "name": "Disney XD (1080p)",
+    "name": "Disney XD (720p)",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9"
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9"
     ]
   },
   {
@@ -26211,6 +26209,184 @@
     "visible": true,
     "urls": [
       "https://edge.enhdtv.com/unciontv/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryChannelLatinAmerica.us@Brazil",
+    "name": "Discovery Channel Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryScienceLatinAmerica.us@Brazil",
+    "name": "Discovery Science Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "science"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+    "name": "Discovery Turbo Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "auto"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HGTVLatinAmerica.us@Brazil",
+    "name": "HGTV Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CartoonitoLatinAmerica.us@Brazil",
+    "name": "Cartoonito Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TCMLatinAmerica.us@Brazil",
+    "name": "TCM Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "WarnerChannel.us@Brazil",
+    "name": "Warner Channel Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TLCArabia.us@SD",
+    "name": "TLC Arabia (1080p)",
+    "country": "US",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8"
+    ]
+  },
+  {
+    "id": "FoodNetworkEMEA.us@SD",
+    "name": "Food Network EMEA (720p)",
+    "country": "US",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "HGTVArabia.us@SD",
+    "name": "HGTV Arabia (1080p)",
+    "country": "US",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "TNTNovelas.us@Brazil",
+    "name": "TNT Novelas Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TNTSeriesLatinAmerica.us@Brazil",
+    "name": "TNT Series Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "InvestigationDiscoveryEurope.us@SD",
+    "name": "Investigation Discovery Europe (720p)",
+    "country": "US",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
+    ]
+  },
+  {
+    "id": "TheFilipinoChannelMiddleEast.us@SD",
+    "name": "The Filipino Channel Middle East (720p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
+    ]
+  },
+  {
+    "id": "TCMMiddleEast.us@SD",
+    "name": "TCM Middle East (1080p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8"
     ]
   }
 ]

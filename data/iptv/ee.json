@@ -121,18 +121,6 @@
     ]
   },
   {
-    "id": "Go3Sport1.ee@SD",
-    "name": "Go3 Sport 1 (1080p)",
-    "country": "EE",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/416/index.m3u8"
-    ]
-  },
-  {
     "id": "KidZoneMax.ee@SD",
     "name": "KidZone Max (1080p) [Geo-blocked]",
     "country": "EE",

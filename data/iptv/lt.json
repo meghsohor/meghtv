@@ -1,25 +1,5 @@
 [
   {
-    "id": "BalticumTV.lt@SD",
-    "name": "Balticum TV (576p)",
-    "country": "LT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/376/index.m3u8"
-    ]
-  },
-  {
-    "id": "BTV.lt@SD",
-    "name": "BTV (576p)",
-    "country": "LT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/35/index.m3u8"
-    ]
-  },
-  {
     "id": "DelfiTV.lt@SD",
     "name": "Delfi TV (1080p)",
     "country": "LT",
@@ -41,18 +21,6 @@
     "visible": true,
     "urls": [
       "https://live.lietuvosryto.tv/live/hls/eteris.m3u8"
-    ]
-  },
-  {
-    "id": "LNK.lt@SD",
-    "name": "LNK (1080p)",
-    "country": "LT",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/30/index.m3u8"
     ]
   },
   {
@@ -152,36 +120,6 @@
     "visible": true,
     "urls": [
       "https://cdnlb.tvplayhome.lt/live/eds/PWR_LTU_Live/GO3_LIVE_HLS/PWR_LTU_Live.m3u8"
-    ]
-  },
-  {
-    "id": "TV3.lt@SD",
-    "name": "TV3 (1080p)",
-    "country": "LT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/29/index.m3u8"
-    ]
-  },
-  {
-    "id": "TV6.lt@SD",
-    "name": "TV6 (576p)",
-    "country": "LT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/375/index.m3u8"
-    ]
-  },
-  {
-    "id": "TV8.lt@SD",
-    "name": "TV8 (576p)",
-    "country": "LT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/374/index.m3u8"
     ]
   },
   {

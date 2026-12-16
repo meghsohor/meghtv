@@ -70,19 +70,8 @@
     "visible": true,
     "urls": [
       "http://185.9.2.18/chid_347/index.m3u8",
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TV4.dz@SD",
-    "name": "TV4 (720p)",
-    "country": "DZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0"
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8"
     ]
   },
   {
@@ -167,6 +156,18 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8"
+    ]
+  },
+  {
+    "id": "ElHayatTV.dz@SD",
+    "name": "El Hayat TV (1080p)",
+    "country": "DZ",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8"
     ]
   }
 ]

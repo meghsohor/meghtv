@@ -70,18 +70,6 @@
     ]
   },
   {
-    "id": "AustralTV.ec@SD",
-    "name": "Austral TV (1080p)",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stmv3.voxtvhd.com.br/australtv/australtv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "BacanTeVeo.ec@SD",
     "name": "Bacán Te Veo (360p)",
     "country": "EC",
@@ -321,18 +309,6 @@
     ]
   },
   {
-    "id": "ImperioTVCanal6.ec@SD",
-    "name": "Imperio TV Canal 6 (720p)",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live21.bozztv.com/akamaissh101/ssh101/imperiotvcanal6/playlist.m3u8"
-    ]
-  },
-  {
     "id": "InfinitaTV.ec@SD",
     "name": "Infinita TV (1080p)",
     "country": "EC",
@@ -354,18 +330,6 @@
     "visible": true,
     "urls": [
       "https://5e2f36bc1c433.streamlock.net/inti/inti-network.stream/.m3u8"
-    ]
-  },
-  {
-    "id": "KCHTV.ec@SD",
-    "name": "KCHTV (1080p)",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://iptv.kchtv.video.makrodigital.com:8081/kchtv/iptv/playlist.m3u8"
     ]
   },
   {
@@ -803,18 +767,6 @@
     ]
   },
   {
-    "id": "Telecosta.ec@SD",
-    "name": "Telecosta",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://telecosta.botlife.app/memfs/6ba9dc9a-aff4-4e4e-9466-a9f0c714b60b.m3u8"
-    ]
-  },
-  {
     "id": "Telemar.ec@SD",
     "name": "Telemar (720p)",
     "country": "EC",
@@ -848,18 +800,6 @@
     "visible": true,
     "urls": [
       "https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8"
-    ]
-  },
-  {
-    "id": "TVCisne.ec@SD",
-    "name": "TV Cisne (1080p)",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video2.lhdserver.es/tvcisne/live.m3u8"
     ]
   },
   {
@@ -957,16 +897,6 @@
     "visible": true,
     "urls": [
       "http://provedores.unsion.tv:8081/srt/1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "VitoTVO.ec@SD",
-    "name": "VitoTVO (1080p)",
-    "country": "EC",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8"
     ]
   },
   {

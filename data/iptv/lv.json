@@ -100,19 +100,6 @@
     ]
   },
   {
-    "id": "TV3Life.lv@SD",
-    "name": "TV3 Life (1080p)",
-    "country": "LV",
-    "categories": [
-      "lifestyle",
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/373/index.m3u8"
-    ]
-  },
-  {
     "id": "TVJurmala.lv@SD",
     "name": "TV Jūrmala (1080p)",
     "country": "LV",

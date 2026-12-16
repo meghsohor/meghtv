@@ -216,5 +216,29 @@
     "urls": [
       "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8"
     ]
+  },
+  {
+    "id": "DMC.eg@SD",
+    "name": "DMC (720p)",
+    "country": "EG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8"
+    ]
+  },
+  {
+    "id": "DMCDrama.eg@SD",
+    "name": "DMC Drama (720p)",
+    "country": "EG",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8"
+    ]
   }
 ]

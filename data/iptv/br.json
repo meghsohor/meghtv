@@ -154,7 +154,8 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/AXN/index.m3u8",
-      "http://170.83.49.66:8083/AXNHD/index.m3u8"
+      "http://170.83.49.66:8083/AXNHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8"
     ]
   },
   {
@@ -167,7 +168,8 @@
     "visible": true,
     "urls": [
       "http://170.84.165.204/BAND_HD/index.m3u8",
-      "https://media.cdntvms.com.br/band_sat/index.m3u8"
+      "https://media.cdntvms.com.br/band_sat/index.m3u8",
+      "https://streaming.sattvgo.com.br/BAND_HD/playlist.m3u8"
     ]
   },
   {
@@ -182,6 +184,7 @@
       "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "http://170.83.16.50/BAND_SPORTS/index.m3u8",
       "http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8",
       "http://45.162.64.114/BAND_SPORTS/index.m3u8"
     ]
   },
@@ -198,6 +201,7 @@
       "http://45.177.114.115/BAND_NEWS/index.m3u8",
       "http://170.83.16.50/BAND_NEWS/index.m3u8",
       "http://170.83.49.66:8083/BANDNEWSHD/index.m3u8",
+      "https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8",
       "http://45.162.64.114/BAND_NEWS/index.m3u8",
       "http://168.197.104.22/BAND_NEWS/index.m3u8"
     ]
@@ -611,7 +615,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
+      "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
+      "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8"
     ]
   },
   {
@@ -777,6 +782,7 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/FISH_TV/index.m3u8",
+      "https://streaming.sattvgo.com.br/FISH_TV_HD/playlist.m3u8",
       "http://190.128.214.97:64333/play/a006/index.m3u8",
       "http://45.162.64.114/FISH_TV/index.m3u8",
       "http://168.197.104.22/FISH_TV/index.m3u8"
@@ -926,7 +932,8 @@
     "visible": true,
     "urls": [
       "http://45.177.114.114/HISTORY/index.m3u8",
-      "http://170.83.16.50/HISTORY/index.m3u8"
+      "http://170.83.16.50/HISTORY/index.m3u8",
+      "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
     ]
   },
   {
@@ -1259,7 +1266,8 @@
     "urls": [
       "http://170.84.165.204/Record_HD/index.m3u8",
       "https://media.cdntvms.com.br/record_nacional_sat/index.m3u8",
-      "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8"
+      "https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8",
+      "https://streaming.sattvgo.com.br/RECORD/playlist.m3u8"
     ]
   },
   {
@@ -1575,7 +1583,8 @@
       "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
       "https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8",
       "https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8",
-      "https://media.cdntvms.com.br/sbt_sat/index.m3u8"
+      "https://media.cdntvms.com.br/sbt_sat/index.m3u8",
+      "https://streaming.sattvgo.com.br/SBT_HD/playlist.m3u8"
     ]
   },
   {
@@ -1665,7 +1674,8 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
-      "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8"
+      "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
+      "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8"
     ]
   },
   {
@@ -2074,6 +2084,7 @@
       "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
       "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
+      "https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8",
       "https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8",
       "http://45.162.64.114/TV_CULTURA/index.m3u8",
       "http://168.197.104.22/TV_CULTURA/index.m3u8"
@@ -2264,7 +2275,8 @@
     "visible": true,
     "urls": [
       "http://170.84.165.204/Globo_HD/index.m3u8",
-      "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8"
+      "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
+      "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8"
     ]
   },
   {
@@ -2529,6 +2541,7 @@
       "http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8",
       "http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8",
       "http://186.219.52.187/ratimbum/index.m3u8",
+      "https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8",
       "http://168.197.104.22/RA_TIM_BUM/index.m3u8",
       "http://45.162.64.114/RA_TIM_BUM/index.m3u8"
     ]
@@ -3300,6 +3313,218 @@
     "visible": true,
     "urls": [
       "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RedeTV.br@HD",
+    "name": "Rede TV! (720p)",
+    "country": "BR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Cinemax.br@SD",
+    "name": "Cinemax (720p)",
+    "country": "BR",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryTheater.br@SD",
+    "name": "Discovery Theater (720p)",
+    "country": "BR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "InvestigationDiscovery.br@SD",
+    "name": "Investigation Discovery (720p)",
+    "country": "BR",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ESPN.br@HD",
+    "name": "ESPN HD (720p)",
+    "country": "BR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ESPN3.br@HD",
+    "name": "ESPN 3 HD (720p)",
+    "country": "BR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ESPN4.br@HD",
+    "name": "ESPN 4 HD (720p)",
+    "country": "BR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBO.br@HD",
+    "name": "HBO HD (720p)",
+    "country": "BR",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBO2.br@SD",
+    "name": "HBO 2 (720p)",
+    "country": "BR",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBOPlus.br@SD",
+    "name": "HBO+ (720p)",
+    "country": "BR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBOSignature.br@SD",
+    "name": "HBO Signature (720p)",
+    "country": "BR",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBOFamily.br@SD",
+    "name": "HBO Family (720p)",
+    "country": "BR",
+    "categories": [
+      "family"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBOMundi.br@SD",
+    "name": "HBO Mundi (720p)",
+    "country": "BR",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HBOPop.br@SD",
+    "name": "HBO Pop (720p)",
+    "country": "BR",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "AnimalPlanet.br@HD",
+    "name": "Animal Planet HD (720p)",
+    "country": "BR",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "UrbanKids.br@SD",
+    "name": "Urban Kids (720p)",
+    "country": "BR",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "UrbanDocs.br@SD",
+    "name": "Urban Docs (720p)",
+    "country": "BR",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TVEscola.br@SD",
+    "name": "TV Escola (720p)",
+    "country": "BR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
     ]
   }
 ]

@@ -7208,18 +7208,6 @@
     ]
   },
   {
-    "id": "Travelxp.in@Russia",
-    "name": "Travelxp Russia (1080p)",
-    "country": "IN",
-    "categories": [
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/451/index.m3u8"
-    ]
-  },
-  {
     "id": "SandeshNews.in@SD",
     "name": "Sandesh News (1080p)",
     "country": "IN",

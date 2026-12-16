@@ -253,7 +253,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://116.90.120.151:8000/play/a0ax/index.m3u8"
+      "http://116.90.120.151:8000/play/a0ax/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8"
     ]
   },
   {
@@ -600,6 +601,158 @@
     "visible": true,
     "urls": [
       "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8"
+    ]
+  },
+  {
+    "id": "StarMoviesMiddleEast.ae@SD",
+    "name": "Star Movies Middle East (720p)",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlYawm.ae@SD",
+    "name": "Al Yawm (720p)",
+    "country": "AE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8"
+    ]
+  },
+  {
+    "id": "Cinema1.ae@SD",
+    "name": "Cinema 1 (540p)",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+    ]
+  },
+  {
+    "id": "Cinema2.ae@SD",
+    "name": "Cinema 2 (540p)",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8"
+    ]
+  },
+  {
+    "id": "Fann.ae@SD",
+    "name": "Fann (1080p)",
+    "country": "AE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNShowcase.ae@SD",
+    "name": "OSN Showcase (720p)",
+    "country": "AE",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNMoviesHollywood.ae@SD",
+    "name": "OSN Movies Hollywood (1080p)",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNMezze.ae@SD",
+    "name": "OSN Mezze (1080p)",
+    "country": "AE",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNFamily.ae@SD",
+    "name": "OSN Family (1080p)",
+    "country": "AE",
+    "categories": [
+      "family"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNYahala.ae@SD",
+    "name": "OSN Yahala (1080p)",
+    "country": "AE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNYahalaBilArabi.ae@SD",
+    "name": "OSN Yahala Bil Arabi (1080p)",
+    "country": "AE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNSeriesPrime.ae@SD",
+    "name": "OSN Series Prime (1080p)",
+    "country": "AE",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNMoviesPremiere.ae@SD",
+    "name": "OSN Movies Premiere (720p)",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8"
     ]
   }
 ]

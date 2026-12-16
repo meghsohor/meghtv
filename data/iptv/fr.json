@@ -122,6 +122,7 @@
       "https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8",
       "https://iptv.bitred.cl/euronews/index.m3u8",
       "https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8",
+      "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8",
       "https://jmp2.uk/plu-619d59b7cbef25000728221c.m3u8",
       "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8"
     ]
@@ -138,18 +139,6 @@
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8",
       "http://149.62.177.107:9999/6ter/index.m3u8",
       "http://145.239.5.177/314/index.m3u8"
-    ]
-  },
-  {
-    "id": "20MinutesTV.fr@SD",
-    "name": "20 Minutes TV (1080p)",
-    "country": "FR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live-20minutestv.digiteka.com/1961167769/index.m3u8"
     ]
   },
   {
@@ -3209,6 +3198,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778",
       "https://allinonereborn2.online/xc/index.php?id=356133"
     ]
   },

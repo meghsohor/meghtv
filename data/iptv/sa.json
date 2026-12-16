@@ -414,7 +414,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8"
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8"
     ]
   },
   {

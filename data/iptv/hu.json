@@ -416,18 +416,6 @@
     ]
   },
   {
-    "id": "HtMusicChannel.hu@SD",
-    "name": "H!T Music Channel (480p)",
-    "country": "HU",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://hitmusic.hu/hitmusic.m3u8"
-    ]
-  },
-  {
     "id": "HangulatTV.hu@SD",
     "name": "Hangulat TV (720p)",
     "country": "HU",
@@ -2018,6 +2006,18 @@
     "visible": true,
     "urls": [
       "http://213.163.13.122:1559/udp/239.1.10.10:2000"
+    ]
+  },
+  {
+    "id": "HetiTV.hu@SD",
+    "name": "Heti TV",
+    "country": "HU",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://213.163.13.122:1559/udp/239.1.10.54:2000"
     ]
   }
 ]

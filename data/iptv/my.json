@@ -109,5 +109,17 @@
     "urls": [
       "http://antm.dynu.net:14285/rtp/232.84.1.44:8244"
     ]
+  },
+  {
+    "id": "UpinIpinChannel.my@HD",
+    "name": "Upin & Ipin Channel (360p)",
+    "country": "MY",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8"
+    ]
   }
 ]

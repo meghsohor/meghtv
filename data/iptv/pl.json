@@ -9,6 +9,7 @@
       "https://jmp2.uk/plu-6888ee858f4a4aa11feb9430.m3u8",
       "https://jmp2.uk/plu-6793ac47f5c74bff95d18a99.m3u8",
       "https://jmp2.uk/plu-67a52c8397782f00081879aa.m3u8",
+      "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8",
       "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
       "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8"
     ]
@@ -1600,46 +1601,6 @@
     ]
   },
   {
-    "id": "VOD205.pl@SD",
-    "name": "VOD 205 (576p)",
-    "country": "PL",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://91.228.35.249:8001/1:0:1:3F:1964:13E:820000:0:0:0"
-    ]
-  },
-  {
-    "id": "VOD206.pl@SD",
-    "name": "VOD 206 (576p)",
-    "country": "PL",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://91.228.35.249:8001/1:0:1:40:1964:13E:820000:0:0:0"
-    ]
-  },
-  {
-    "id": "VOD207.pl@SD",
-    "name": "VOD 207 (576p)",
-    "country": "PL",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://91.228.35.249:8001/1:0:1:41:1964:13E:820000:0:0:0"
-    ]
-  },
-  {
-    "id": "VOD208.pl@SD",
-    "name": "VOD 208 (576p)",
-    "country": "PL",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://91.228.35.249:8001/1:0:1:42:1964:13E:820000:0:0:0"
-    ]
-  },
-  {
     "id": "History.pl@SD",
     "name": "History (576i)",
     "country": "PL",
@@ -2212,18 +2173,6 @@
     ]
   },
   {
-    "id": "ATMRozrywkaREWORK.pl",
-    "name": "ATM Rozrywka REWORK (1080p)",
-    "country": "PL",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Nickelodeon.pl@SD",
     "name": "Nickelodeon (1080p)",
     "country": "PL",
@@ -2379,6 +2328,30 @@
     "visible": true,
     "urls": [
       "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ITVNEurope.pl@SD",
+    "name": "ITVN Europe",
+    "country": "PL",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724362"
+    ]
+  },
+  {
+    "id": "ITVNExtra.pl@SD",
+    "name": "ITVN Extra",
+    "country": "PL",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363"
     ]
   }
 ]

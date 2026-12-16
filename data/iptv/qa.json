@@ -97,18 +97,6 @@
     ]
   },
   {
-    "id": "AlJazeera.qa@EnglishHD",
-    "name": "Al Jazeera English HD (576p)",
-    "country": "QA",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://stream.mcquack.net/131/index.m3u8"
-    ]
-  },
-  {
     "id": "AlJazeeraMubasher.qa@SD",
     "name": "Al Jazeera Mubasher (1080p)",
     "country": "QA",
@@ -284,13 +272,14 @@
   },
   {
     "id": "beINSportsEnglish2.qa@SD",
-    "name": "beIN Sports English 2 (576p)",
+    "name": "beIN Sports English 2",
     "country": "QA",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
       "http://27.124.71.27/beIN_Sports_2/index.m3u8"
     ]
   },
@@ -579,6 +568,162 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8"
+    ]
+  },
+  {
+    "id": "beINSports2.qa@France",
+    "name": "beIN Sports 2 France",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422"
+    ]
+  },
+  {
+    "id": "AlkassOne.qa@SD",
+    "name": "Alkass One (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassTwo.qa@SD",
+    "name": "Alkass Two (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassThree.qa@SD",
+    "name": "Alkass Three (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassFour.qa@SD",
+    "name": "Alkass Four (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassFive.qa@SD",
+    "name": "Alkass Five (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassSix.qa@SD",
+    "name": "Alkass Six (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassSeven.qa@SD",
+    "name": "Alkass Seven (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassEight.qa@SD",
+    "name": "Alkass Eight (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassNine.qa@SD",
+    "name": "Alkass Nine (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassTen.qa@SD",
+    "name": "Alkass Ten (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassSHOOF.qa@SD",
+    "name": "Alkass SHOOF (1080p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlkassSHOOF2.qa@SD",
+    "name": "Alkass SHOOF 2 (720p)",
+    "country": "QA",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
     ]
   }
 ]

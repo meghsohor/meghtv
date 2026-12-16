@@ -1183,5 +1183,17 @@
     "urls": [
       "https://edge.enhdtv.com/conectatel/index.m3u8"
     ]
+  },
+  {
+    "id": "Bolivision.bo@SantaCruz",
+    "name": "Bolivision Santa Cruz (1080p)",
+    "country": "BO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://200.50.155.180:8010/play/BOLIVISIONHD/index.m3u8"
+    ]
   }
 ]
