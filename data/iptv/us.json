@@ -7647,7 +7647,9 @@
     "id": "BigTenNetwork.us@SD",
     "name": "Big Ten Network (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "sports"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_BTN/index.m3u8"
@@ -11947,7 +11949,9 @@
     "id": "ScientologyNetwork.us@SD",
     "name": "Scientology Network (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://stream6.scientology.org/master.m3u8"
@@ -11957,7 +11961,9 @@
     "id": "ScientologyNetwork.us@KSCNTV",
     "name": "Scientology Network KSCN-TV (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://stream-losangeles.scientology.org/master.m3u8"
@@ -11967,7 +11973,9 @@
     "id": "ScientologyNetwork.us@WFTTTV",
     "name": "Scientology Network WFTT-TV (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://stream-tampa.scientology.org/master.m3u8"
@@ -14076,7 +14084,9 @@
     "id": "StarzEncoreSpanish.us@East",
     "name": "Starz Encore Spanish (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "http://168.228.44.241:9998/play/a0e1/index.m3u8"
@@ -22790,7 +22800,9 @@
     "id": "HBOLatinAmerica.us@SD",
     "name": "HBO Latin America (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://streaming.onnethn.com/HBO/playlist.m3u8",
@@ -23049,7 +23061,9 @@
     "id": "Starz.us@West",
     "name": "Starz West (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8"
@@ -23464,7 +23478,9 @@
     "id": "HBOPlusLatinAmerica.us@SD",
     "name": "HBO+ Latin America (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
@@ -23809,7 +23825,9 @@
     "id": "HBOSignatureLatinAmerica.us@SD",
     "name": "HBO Signature Latin America",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8",
@@ -25733,7 +25751,9 @@
     "id": "HBOLatinAmerica.us@HD",
     "name": "HBO Latin America (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8"

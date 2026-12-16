@@ -2424,7 +2424,9 @@
     "id": "HBO3.ro@SD",
     "name": "HBO 3 (576i)",
     "country": "RO",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/h3/usergendx3kdg4rnd.m3u8"

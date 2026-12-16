@@ -1865,7 +1865,9 @@
     "id": "HBO3.pl@SD",
     "name": "HBO 3 (1080p)",
     "country": "PL",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "http://185.227.34.179:8080/hbo-3-hd/index.m3u8",
