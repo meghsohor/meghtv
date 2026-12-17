@@ -371,18 +371,6 @@
     ]
   },
   {
-    "id": "CinePlusFrisson.fr@SD",
-    "name": "Cine+ Frisson (1080p)",
-    "country": "FR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://99.27.51.147:8080/CineFrisson/index.m3u8"
-    ]
-  },
-  {
     "id": "CNews.fr@SD",
     "name": "CNews (1080p)",
     "country": "FR",
@@ -1086,18 +1074,6 @@
     "visible": true,
     "urls": [
       "https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8"
-    ]
-  },
-  {
-    "id": "TraceSportStars.fr@Russia",
-    "name": "Trace Sport Stars Russia (720p)",
-    "country": "FR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8"
     ]
   },
   {
@@ -2658,18 +2634,6 @@
     ]
   },
   {
-    "id": "DiscoveryChannel.fr@SD",
-    "name": "Discovery Channel",
-    "country": "FR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://192.99.186.30/stream/68/index.m3u8"
-    ]
-  },
-  {
     "id": "InvestigationDiscovery.fr@SD",
     "name": "Investigation Discovery",
     "country": "FR",
@@ -3128,19 +3092,6 @@
     "visible": true,
     "urls": [
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5"
-    ]
-  },
-  {
-    "id": "CanalPlus.fr@SD",
-    "name": "Canal+ (1080p)",
-    "country": "FR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de"
     ]
   },
   {

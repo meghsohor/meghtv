@@ -2452,5 +2452,17 @@
     "urls": [
       "https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8"
     ]
+  },
+  {
+    "id": "FunBox.cl@SD",
+    "name": "FunBox (1080p)",
+    "country": "CL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.148.196.100:8000/play/a00d"
+    ]
   }
 ]

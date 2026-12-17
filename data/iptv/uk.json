@@ -3305,30 +3305,6 @@
     ]
   },
   {
-    "id": "AMCEurope.uk@Romania",
-    "name": "AMC Europe Romania (576i)",
-    "country": "UK",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8"
-    ]
-  },
-  {
-    "id": "BBCEarth.uk@Romania",
-    "name": "BBC Earth Romania (576i)",
-    "country": "UK",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8"
-    ]
-  },
-  {
     "id": "BBCFirst.uk@Romania",
     "name": "BBC First Romania (576i)",
     "country": "UK",
@@ -3338,19 +3314,6 @@
     "visible": true,
     "urls": [
       "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8"
-    ]
-  },
-  {
-    "id": "CartoonNetworkCEE.uk@Romania",
-    "name": "Cartoon Network CEE Romania (576i)",
-    "country": "UK",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/cartun/usergenrx2xfzol0q.m3u8"
     ]
   },
   {
@@ -3597,6 +3560,176 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
+    ]
+  },
+  {
+    "id": "LuaLuaTV.uk@SD",
+    "name": "LuaLua TV (1080p)",
+    "country": "UK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
+    ]
+  },
+  {
+    "id": "ITV1.uk@London",
+    "name": "ITV1 (1080p)",
+    "country": "UK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryChannel.uk@UK",
+    "name": "Discovery Channel (720p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8"
+    ]
+  },
+  {
+    "id": "ITV2.uk@SD",
+    "name": "ITV2 (1080p)",
+    "country": "UK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8"
+    ]
+  },
+  {
+    "id": "ITV3.uk@SD",
+    "name": "ITV3 (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8"
+    ]
+  },
+  {
+    "id": "ITV4.uk@SD",
+    "name": "ITV4 (720p)",
+    "country": "UK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8"
+    ]
+  },
+  {
+    "id": "CartoonNetwork.uk@SD",
+    "name": "Cartoon Network (1080p)",
+    "country": "UK",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+    ]
+  },
+  {
+    "id": "Nickelodeon.uk@SD",
+    "name": "Nickelodeon (1080p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"
+    ]
+  },
+  {
+    "id": "ComedyCentral.uk@SD",
+    "name": "Comedy Central (720p)",
+    "country": "UK",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyKids.uk@SD",
+    "name": "Sky Kids (720p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "Cartoonito.uk@SD",
+    "name": "Cartoonito (576p)",
+    "country": "UK",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "Boomerang.uk@SD",
+    "name": "Boomerang (1080p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8"
+    ]
+  },
+  {
+    "id": "MTV.uk@SD",
+    "name": "MTV (720p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8"
+    ]
+  },
+  {
+    "id": "AnimalPlanet.uk@SD",
+    "name": "Animal Planet (720p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
     ]
   }
 ]

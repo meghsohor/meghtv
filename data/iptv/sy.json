@@ -8,7 +8,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8"
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8"
     ]
   },
   {
@@ -122,6 +123,18 @@
     "visible": true,
     "urls": [
       "https://cdn.bestream.io/prime/prime.m3u8"
+    ]
+  },
+  {
+    "id": "SyrianNewsChannel.sy@SD",
+    "name": "Syrian News Channel (1080p)",
+    "country": "SY",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8"
     ]
   }
 ]

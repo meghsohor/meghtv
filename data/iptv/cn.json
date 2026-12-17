@@ -545,15 +545,15 @@
   },
   {
     "id": "HebeiTV.cn@SD",
-    "name": "Hebei TV (2160p)",
+    "name": "Hebei TV (540p)",
     "country": "CN",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://event.pull.hebtv.com/live/live101.m3u8",
-      "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8"
+      "https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8",
+      "https://event.pull.hebtv.com/live/live101.m3u8"
     ]
   },
   {

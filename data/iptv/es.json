@@ -649,19 +649,6 @@
     ]
   },
   {
-    "id": "CanalLuzTelevision.es@SD",
-    "name": "Canal Luz Television (720p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5f71743aa95e4.streamlock.net:1936/CanalLuz/enDirecto/playlist.m3u8",
-      "https://5d8d85cf2c308.streamlock.net:1936/CanalLuz/enDirecto/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CanalMalagaRTV.es@SD",
     "name": "Canal Málaga RTV (720p) [Not 24/7]",
     "country": "ES",
@@ -859,19 +846,6 @@
     "urls": [
       "http://168.228.44.241:9999/play/a04j/index.m3u8",
       "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8"
-    ]
-  },
-  {
-    "id": "CMMTV.es@HD",
-    "name": "CMM TV HD (1080p)",
-    "country": "ES",
-    "categories": [
-      "general",
-      "public"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8"
     ]
   },
   {
@@ -1635,19 +1609,6 @@
     ]
   },
   {
-    "id": "Onda15TV.es@SD",
-    "name": "Onda 15 TV (224p)",
-    "country": "ES",
-    "categories": [
-      "music",
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cloudvideo.servers10.com:8081/8034/index.m3u8"
-    ]
-  },
-  {
     "id": "OndaAlgeciras.es@SD",
     "name": "Onda Algeciras TV (576p)",
     "country": "ES",
@@ -1990,16 +1951,6 @@
     ]
   },
   {
-    "id": "SevillaFCTV.es@SD",
-    "name": "Sevilla FC TV (360p) [Not 24/7]",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://open.http.mp.streamamg.com/p/3001314/sp/300131400/playManifest/entryId/0_ye0b8tc0/format/applehttp/protocol/https/uiConfId/30026292/a.m3u8"
-    ]
-  },
-  {
     "id": "SolMusica.es@SD",
     "name": "Sol Música (720p)",
     "country": "ES",
@@ -2009,16 +1960,6 @@
     "visible": true,
     "urls": [
       "https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8"
-    ]
-  },
-  {
-    "id": "SolidariaTV.es@SD",
-    "name": "Solidaria TV (720p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://canadaremar2.todostreaming.es/live/solidariatv-webhd.m3u8"
     ]
   },
   {
@@ -2306,16 +2247,6 @@
     "visible": true,
     "urls": [
       "https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVGirona.es@SD",
-    "name": "TV Girona (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://ventdelnord.tv:8080/girona/directe.m3u8"
     ]
   },
   {
@@ -2643,18 +2574,6 @@
     ]
   },
   {
-    "id": "SundanceTV.es@SD",
-    "name": "Sundance TV",
-    "country": "ES",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd"
-    ]
-  },
-  {
     "id": "CrimenHistoria.es@SD",
     "name": "Crimen & Historia (720p)",
     "country": "ES",
@@ -2949,54 +2868,6 @@
     ]
   },
   {
-    "id": "Nova.es@SD",
-    "name": "Nova (1080p)",
-    "country": "ES",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd"
-    ]
-  },
-  {
-    "id": "Mega.es@SD",
-    "name": "Mega (1080p)",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd"
-    ]
-  },
-  {
-    "id": "Nova.es@HD",
-    "name": "Nova HD (1080p)",
-    "country": "ES",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
-    ]
-  },
-  {
-    "id": "Mega.es@HD",
-    "name": "Mega HD (1080p)",
-    "country": "ES",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ignac16.github.io/voxel-tv-streams/mega.mpd"
-    ]
-  },
-  {
     "id": "Squirrel.es@SD",
     "name": "Squirrel (576p)",
     "country": "ES",
@@ -3267,18 +3138,6 @@
     ]
   },
   {
-    "id": "HuelvaConectaTV.es@HD",
-    "name": "Huelva Conecta TV",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8"
-    ]
-  },
-  {
     "id": "SalTelevision.es@SD",
     "name": "Sal Television",
     "country": "ES",
@@ -3428,16 +3287,6 @@
     "visible": true,
     "urls": [
       "https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8"
-    ]
-  },
-  {
-    "id": "TVHellin.es@SD",
-    "name": "TV Hellin (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://5940924978228.streamlock.net/directohellin/directohellin/playlist.m3u8"
     ]
   },
   {
@@ -3941,6 +3790,19 @@
     "visible": true,
     "urls": [
       "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8"
+    ]
+  },
+  {
+    "id": "AtreseriesInternacional.es@SD",
+    "name": "Atreseries Internacional (576i)",
+    "country": "ES",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://200.115.120.1:8000/play/ca0101/index.m3u8",
+      "http://45.5.117.57:8999/play/a0gk/index.m3u8"
     ]
   }
 ]

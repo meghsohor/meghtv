@@ -44,5 +44,29 @@
     "urls": [
       "https://video.yementdy.tv/hls/yementoday.m3u8"
     ]
+  },
+  {
+    "id": "YemenShababChannel.ye@SD",
+    "name": "Yemen Shabab Channel (576p)",
+    "country": "YE",
+    "categories": [
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8"
+    ]
+  },
+  {
+    "id": "AdenTV.ye@SD",
+    "name": "Aden TV (1080p)",
+    "country": "YE",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8"
+    ]
   }
 ]

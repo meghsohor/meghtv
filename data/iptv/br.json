@@ -933,7 +933,8 @@
     "urls": [
       "http://45.177.114.114/HISTORY/index.m3u8",
       "http://170.83.16.50/HISTORY/index.m3u8",
-      "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
+      "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8",
+      "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8"
     ]
   },
   {
@@ -1286,6 +1287,7 @@
       "http://186.219.52.187/record_news/index.m3u8",
       "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
       "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
+      "https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8",
       "https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8",
       "http://45.162.64.114/RECORD_NEWS/index.m3u8",
       "http://168.197.104.22/RECORD_NEWS/index.m3u8"
@@ -1957,6 +1959,7 @@
       "http://170.84.165.204/TVBRASIL/index.m3u8",
       "http://186.219.52.187/tv_brasil/index.m3u8",
       "https://tvbrasil-stream.ebc.com.br/index.m3u8",
+      "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
       "http://45.162.64.114/TV_BRASIL/index.m3u8",
       "http://168.197.104.22/TV_BRASIL/index.m3u8"
     ]
@@ -2034,6 +2037,7 @@
     "urls": [
       "http://170.83.16.50/CANCAO_NOVA/index.m3u8",
       "http://186.219.52.187/cancao_nova/index.m3u8",
+      "https://streaming.sattvgo.com.br/CANCAO_NOVA_HD/playlist.m3u8",
       "http://45.162.64.114/CANCAO_NOVA/index.m3u8",
       "http://168.197.104.22/CANCAO_NOVA/index.m3u8",
       "https://5c65286fc6ace.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8",
@@ -2276,7 +2280,8 @@
     "urls": [
       "http://170.84.165.204/Globo_HD/index.m3u8",
       "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
-      "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8"
+      "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
+      "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8"
     ]
   },
   {
@@ -3139,7 +3144,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8"
+      "https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8",
+      "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
     ]
   },
   {
@@ -3305,13 +3311,14 @@
   },
   {
     "id": "TooncastBrasil.br@SD",
-    "name": "Tooncast Brasil (480p)",
+    "name": "Tooncast Brasil",
     "country": "BR",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8",
       "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8"
     ]
   },
@@ -3525,6 +3532,42 @@
     "visible": true,
     "urls": [
       "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RecordTVSaoPaulo.br@SD",
+    "name": "RecordTV Sao Paulo (720p)",
+    "country": "BR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
+    ]
+  },
+  {
+    "id": "FashionTV.br@SD",
+    "name": "FashionTV (720p)",
+    "country": "BR",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "BandRS.br@SD",
+    "name": "Band RS (720p)",
+    "country": "BR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
     ]
   }
 ]

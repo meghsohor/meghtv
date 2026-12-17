@@ -583,19 +583,6 @@
     ]
   },
   {
-    "id": "Dikij.ru@SD",
-    "name": "Dikij (576p)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
-      "http://hls127.freeott.top:8080/Dikiy/video.m3u8"
-    ]
-  },
-  {
     "id": "Doctor.ru@SD",
     "name": "Doctor (576p)",
     "country": "RU",
@@ -673,19 +660,6 @@
     "urls": [
       "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv",
       "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Drive.ru@SD",
-    "name": "Drive (576i)",
-    "country": "RU",
-    "categories": [
-      "auto"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1421/tracks-v1a1/mono.m3u8",
-      "http://str2.iptvhd.ru:8080/Drayv/index.m3u8"
     ]
   },
   {
@@ -791,20 +765,6 @@
     ]
   },
   {
-    "id": "GlazamiTurista.ru@SD",
-    "name": "Glazami Turista (576i)",
-    "country": "RU",
-    "categories": [
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1423/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/glazamituristahd/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Glazami_turista_HD/index.m3u8"
-    ]
-  },
-  {
     "id": "Groznyj.ru@SD",
     "name": "Groznyj (720p)",
     "country": "RU",
@@ -862,17 +822,6 @@
     ]
   },
   {
-    "id": "InsaytTV.ru@4K",
-    "name": "Insayt TV (2160p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/361/index.m3u8"
-    ]
-  },
-  {
     "id": "Istoki.ru@SD",
     "name": "Istoki (1080p)",
     "country": "RU",
@@ -898,19 +847,6 @@
       "http://s7.merlive.am/History2/index.m3u8",
       "http://hls127.freeott.top:8080/Istoriya/video.m3u8",
       "http://str2.iptvhd.ru:8080/Istoriya/index.m3u8"
-    ]
-  },
-  {
-    "id": "KapitanFantastika.ru@SD",
-    "name": "Kapitan Fantastika (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/144/index.m3u8"
     ]
   },
   {
@@ -1048,19 +984,6 @@
     ]
   },
   {
-    "id": "Kinopremyera.ru@SD",
-    "name": "Kinopremyera (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8",
-      "http://5.188.159.128:8070/KINOPREMIERA/index.m3u8"
-    ]
-  },
-  {
     "id": "Kinosemja.ru@SD",
     "name": "Kinosemja (576p)",
     "country": "RU",
@@ -1148,20 +1071,6 @@
     "urls": [
       "https://live-3.otcnet.ru/congresstv/index.m3u8",
       "https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8"
-    ]
-  },
-  {
-    "id": "Kuhnya.ru@SD",
-    "name": "Kuhnya (576p)",
-    "country": "RU",
-    "categories": [
-      "cooking"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/179/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Kuhnya_TV/index.m3u8"
     ]
   },
   {
@@ -1618,31 +1527,6 @@
     ]
   },
   {
-    "id": "NickJr.ru@SD",
-    "name": "Nick Jr. (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1501/playlist.m3u8",
-      "http://stream.mcquack.net/220/index.m3u8"
-    ]
-  },
-  {
-    "id": "NicktoonsCIS.ru@SD",
-    "name": "Nicktoons CIS (1080p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1502/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Nostalgia.ru@SD",
     "name": "Nostalgia (576p)",
     "country": "RU",
@@ -1777,18 +1661,6 @@
     "visible": true,
     "urls": [
       "https://cdn.ntv.ru/vitrina/index.m3u8"
-    ]
-  },
-  {
-    "id": "Ohotnikirybolov.ru@SD",
-    "name": "Ohotnik i rybolov (576i)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8"
     ]
   },
   {
@@ -3328,19 +3200,6 @@
     ]
   },
   {
-    "id": "Detskiy.ru@SD",
-    "name": "Detskiy (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8",
-      "http://45.145.32.13:20440/unikum/index.m3u8?token=test"
-    ]
-  },
-  {
     "id": "UniverTV.ru@SD",
     "name": "Univer TV (1080p)",
     "country": "RU",
@@ -3349,18 +3208,6 @@
     "urls": [
       "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8",
       "https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Usadba.ru@SD",
-    "name": "Usadba (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/211/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Usadba/index.m3u8"
     ]
   },
   {
@@ -4551,30 +4398,6 @@
     ]
   },
   {
-    "id": "1HDMusicTelevision.ru@SD",
-    "name": "1HD Music Television (1080p)",
-    "country": "RU",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Arsenal.ru@SD",
-    "name": "Arsenal (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
     "id": "Tochkaotryva.ru@SD",
     "name": "Tochka otryva (576p)",
     "country": "RU",
@@ -4611,16 +4434,6 @@
     "urls": [
       "https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv",
       "https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Priklyucheniya.ru@SD",
-    "name": "Priklyucheniya (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1420/tracks-v1a1/mono.m3u8"
     ]
   },
   {
@@ -4985,16 +4798,6 @@
     "visible": true,
     "urls": [
       "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVCentrInternational.ru@SD",
-    "name": "TV Centr International (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8"
     ]
   },
   {
@@ -5529,18 +5332,6 @@
     "urls": [
       "https://autopilot.catcast.tv/content/37909/index.m3u8",
       "https://tv.a21network.ru/stream/37909/index.m3u8"
-    ]
-  },
-  {
-    "id": "Detskoekino.ru@International",
-    "name": "Детское кино International [Not 24/7]",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://autopilot.catcast.tv/content/38720/index.m3u8"
     ]
   },
   {

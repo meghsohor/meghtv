@@ -2939,7 +2939,7 @@
   },
   {
     "id": "GamberoRossoChannel.it@SD",
-    "name": "Gambero Rosso (720p)",
+    "name": "Gambero Rosso (1080p)",
     "country": "IT",
     "categories": [
       "cooking",
@@ -2947,6 +2947,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://amg14891-amg14891c3-amgplt0033.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg14891-amg14891c3-amgplt0033/playlist.m3u8",
       "https://jmp2.uk/plu-6971fc07c945e6e4e5bc46bf.m3u8"
     ]
   },
@@ -3596,6 +3597,88 @@
     "visible": true,
     "urls": [
       "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622"
+    ]
+  },
+  {
+    "id": "CanaleItalia.it@SD",
+    "name": "Canale Italia (720p)",
+    "country": "IT",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://liveac915ha.streamcloud.it/channel11/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "EQUtv.it@SD",
+    "name": "EQUtv (576p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://livestream-epiqa.akamaized.net/hls/live/2039453/EQUTV/master.m3u8"
+    ]
+  },
+  {
+    "id": "La5.it@SD",
+    "name": "La 5 (1080p) [Geo-blocked]",
+    "country": "IT",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live02-seg.msf.cdn.mediaset.net/live/ch-ka/ka-clr.isml/index.m3u8"
+    ]
+  },
+  {
+    "id": "RadioItaliaTV.it@SD",
+    "name": "Radio Italia TV (576p)",
+    "country": "IT",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8"
+    ]
+  },
+  {
+    "id": "RadioRadioTV.it@SD",
+    "name": "Radio Radio TV (720p)",
+    "country": "IT",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b0903711eeb7c62796fbf7de76/index.m3u8"
+    ]
+  },
+  {
+    "id": "ReiTV.it@SD",
+    "name": "Rei TV (1080p)",
+    "country": "IT",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://64b16f23efbee.streamlock.net/reitv/reitv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "VideoMediterraneo.it@SD",
+    "name": "Video Mediterraneo (1080p)",
+    "country": "IT",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8"
     ]
   }
 ]

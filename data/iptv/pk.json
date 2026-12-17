@@ -757,7 +757,7 @@
   },
   {
     "id": "PaighanTV.pk@SD",
-    "name": "Paighan TV (1080p)",
+    "name": "Paighan TV",
     "country": "PK",
     "categories": [
       "religious",
@@ -765,8 +765,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://116.90.120.151:8000/play/a00h/index.m3u8",
-      "https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8"
+      "https://cdn4.mjunoon.tv:8087/streamtest/107M/chunks.m3u8",
+      "http://116.90.120.151:8000/play/a00h/index.m3u8"
     ]
   },
   {

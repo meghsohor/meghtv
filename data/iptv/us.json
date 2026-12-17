@@ -6661,19 +6661,6 @@
     ]
   },
   {
-    "id": "AE.us@East",
-    "name": "A&E (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8",
-      "http://23.239.31.26:8989/aande/index.m3u8"
-    ]
-  },
-  {
     "id": "AELatinAmerica.us@Panregional",
     "name": "A&E Latin America (1080p)",
     "country": "US",
@@ -9469,7 +9456,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://45.177.114.114/HISTORY_2/index.m3u8"
+      "http://45.177.114.114/HISTORY_2/index.m3u8",
+      "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8"
     ]
   },
   {
@@ -26407,6 +26395,18 @@
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DreamWorksChannelLatinAmerica.us@Brazil",
+    "name": "DreamWorks Channel Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
     ]
   }
 ]
