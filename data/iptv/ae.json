@@ -542,7 +542,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8"
+      "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+      "http://185.9.2.18/chid_376/index.m3u8"
     ]
   },
   {
@@ -753,6 +754,31 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8"
+    ]
+  },
+  {
+    "id": "OSNShowcaseClassics.ae@SD",
+    "name": "OSN Showcase Classics (1080p)",
+    "country": "AE",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlSafwa.ae@SD",
+    "name": "Al Safwa (540p)",
+    "country": "AE",
+    "categories": [
+      "news",
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8"
     ]
   }
 ]

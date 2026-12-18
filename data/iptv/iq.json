@@ -321,19 +321,6 @@
     ]
   },
   {
-    "id": "ImamHusseinTV1.iq@SD",
-    "name": "Imam Hussein TV 1 (1080p)",
-    "country": "IQ",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "http://fa.imamhossaintv.com/live/ih1.m3u8",
-      "https://live.imamhossaintv.com/live/ih1.m3u8"
-    ]
-  },
-  {
     "id": "ImamHusseinTV2.iq@SD",
     "name": "Imam Hussein TV 2 (1080p)",
     "country": "IQ",

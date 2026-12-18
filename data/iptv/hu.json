@@ -2019,5 +2019,15 @@
     "urls": [
       "http://213.163.13.122:1559/udp/239.1.10.54:2000"
     ]
+  },
+  {
+    "id": "MusicPlusTV.hu@SD",
+    "name": "MusicPlus TV",
+    "country": "HU",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://88.212.7.14/live/music_plus/index.m3u8"
+    ]
   }
 ]

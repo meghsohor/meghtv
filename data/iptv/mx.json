@@ -1292,7 +1292,9 @@
     "id": "TUDN.mx@SD",
     "name": "TUDN (1080p)",
     "country": "MX",
-    "categories": [],
+    "categories": [
+      "sports"
+    ],
     "visible": true,
     "urls": [
       "https://streaming.alwaysdata.net/tudn.php",
@@ -2234,7 +2236,9 @@
     "id": "SonyChannel.mx@SD",
     "name": "Sony Channel (720p)",
     "country": "MX",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://streaming.onnethn.com/SONY_HD/index.m3u8"

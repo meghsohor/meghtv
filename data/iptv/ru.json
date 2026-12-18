@@ -2008,6 +2008,7 @@
     "urls": [
       "http://31.148.5.241/kanal_2/index.m3u8",
       "http://109.207.243.18/2/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8",
       "https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8",
       "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8",
       "http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8",
@@ -7046,6 +7047,18 @@
     "visible": true,
     "urls": [
       "https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8"
+    ]
+  },
+  {
+    "id": "vijuTV1000action.ru@HD",
+    "name": "viju TV1000 action HD (1080p)",
+    "country": "RU",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8"
     ]
   }
 ]

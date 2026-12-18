@@ -2259,9 +2259,9 @@
       "https://jmp2.uk/plu-62bdad934d73d50007a82472.m3u8",
       "https://jmp2.uk/plu-5ce4475cd43850831ca91ce7.m3u8",
       "https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/34cd3ae2-bb20-4594-af20-01f241a525ba/playlist.m3u8",
       "https://bbc-classicdrwho-1-us.vizio.wurl.tv/playlist.m3u8",
-      "https://bbc-classicdrwho-1-us.xumo.wurl.tv/playlist.m3u8"
+      "https://bbc-classicdrwho-1-us.xumo.wurl.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/34cd3ae2-bb20-4594-af20-01f241a525ba/playlist.m3u8"
     ]
   },
   {
@@ -2279,8 +2279,8 @@
       "https://jmp2.uk/plu-657886bfb9adc40008025554.m3u8",
       "https://jmp2.uk/plu-5bee1a7359ee03633e780238.m3u8",
       "https://pb-f3c3g3zxfdxte.akamaized.net/DogTheBountyHunter_US.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8",
-      "https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg00276-amg00276c10-vizio-us-4062.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8"
     ]
   },
   {
@@ -2503,9 +2503,9 @@
       "https://jmp2.uk/plu-5cbf6a868a1bce4a3d52a5e9.m3u8",
       "https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8",
       "https://pb-10d2295rjh7ki.akamaized.net/playlist.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/d76934f9-bea8-4cc2-a812-c2e8a9c5d40a/playlist.m3u8",
       "https://all3media-midsomer-1-us.vizio.wurl.tv/playlist.m3u8",
-      "https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8"
+      "https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/d76934f9-bea8-4cc2-a812-c2e8a9c5d40a/playlist.m3u8"
     ]
   },
   {
@@ -3234,8 +3234,8 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-66e2a94d167a8b000813485d.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8",
-      "https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg00353-amg00353c36-xumo-us-3803.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8"
     ]
   },
   {
@@ -3991,7 +3991,9 @@
     "id": "YuGiOhenespanol.us@SD",
     "name": "Yu-Gi-Oh! en espanol (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "animation"
+    ],
     "visible": true,
     "urls": [
       "https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8"
@@ -4683,8 +4685,8 @@
       "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-distrotv/playlist.m3u8",
       "https://amg00567-amg00567c1-firetv-us-4124.playouts.now.amagi.tv/playlist.m3u8",
       "https://d3jx4o3w9313un.cloudfront.net/Estrella_Games.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/f28725de-4a81-4382-a86d-fac1d93b0d60/playlist.m3u8",
-      "https://estrellaa-estrella-games-vizio-yxcgo.amagi.tv/playlist/estrellaA-estrella-games-vizio/playlist.m3u8"
+      "https://estrellaa-estrella-games-vizio-yxcgo.amagi.tv/playlist/estrellaA-estrella-games-vizio/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/f28725de-4a81-4382-a86d-fac1d93b0d60/playlist.m3u8"
     ]
   },
   {
@@ -4724,9 +4726,9 @@
       "https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8",
       "https://estrellatv-roku.amagi.tv/playlist.m3u8",
       "https://d1accqs1infy2u.cloudfront.net/EstrellaTV.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/20bf77c0-dc60-46ae-8e87-c01cc7a836fc/playlist.m3u8",
       "https://estrellatv-vizio.amagi.tv/playlist.m3u8",
-      "https://estrellatv-xumo.amagi.tv/playlist.m3u8"
+      "https://estrellatv-xumo.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/20bf77c0-dc60-46ae-8e87-c01cc7a836fc/playlist.m3u8"
     ]
   },
   {
@@ -7380,7 +7382,8 @@
     "urls": [
       "http://138.121.15.230:9002/AXN/index.m3u8",
       "https://streaming.onnethn.com/AXN_HD/playlist.m3u8",
-      "http://45.167.1.138:8000/play/a04s"
+      "http://45.167.1.138:8000/play/a04s",
+      "http://200.115.96.61:9090/play/a045/index.m3u8"
     ]
   },
   {
@@ -7829,7 +7832,10 @@
     "id": "Bravo.us@East",
     "name": "Bravo (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "entertainment",
+      "lifestyle"
+    ],
     "visible": true,
     "urls": [
       "http://41.205.93.154/BRAVO/index.m3u8"
@@ -9973,7 +9979,9 @@
     "id": "RealAmericasVoice.us@KPVMLD",
     "name": "Real America's Voice KPVM-LD (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "news"
+    ],
     "visible": true,
     "urls": [
       "https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8"
@@ -12148,7 +12156,9 @@
     "id": "SonyChannelAndes.us@SD",
     "name": "Sony Channel Andes (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/SonyHD/index.m3u8",
@@ -12179,6 +12189,7 @@
       "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
       "https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8",
       "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
+      "https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8",
       "http://38.252.238.18:8000/play/a01e/index.m3u8"
     ]
   },
@@ -12289,11 +12300,11 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8",
       "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8",
       "http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8",
       "https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8",
-      "http://38.250.174.39:8199/play/a010/index.m3u8"
+      "http://38.250.174.39:8199/play/a010/index.m3u8",
+      "http://15.204.246.24:8080/StudioUniversalHD/index.m3u8"
     ]
   },
   {
@@ -12675,7 +12686,9 @@
     "id": "TUDN.us@SD",
     "name": "TUDN (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "sports"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8",
@@ -13185,10 +13198,10 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/UniversalHD/index.m3u8",
       "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8",
       "https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8",
       "http://38.250.174.39:8199/play/a01f/index.m3u8",
+      "http://15.204.246.24:8080/UniversalHD/index.m3u8",
       "http://181.119.66.28:8081/Universal-HD/index.m3u8"
     ]
   },
@@ -14201,7 +14214,9 @@
     "id": "SECNetwork.us@SD",
     "name": "SEC Network (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "sports"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8"
@@ -14323,13 +14338,14 @@
   },
   {
     "id": "LaRosadeGuadalupe.us@SD",
-    "name": "La Rosa de Guadalupe (360p)",
+    "name": "La Rosa de Guadalupe (576p) [Not 24/7]",
     "country": "US",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://192.168.1.36:8080/canal.m3u8",
       "https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8"
     ]
   },
@@ -15583,8 +15599,8 @@
     "urls": [
       "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
       "https://d53csymoczzde.cloudfront.net/ACC_Digital_Network.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8",
-      "https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8"
+      "https://amg01258-raycom-amg01258c6-vizio-us-2847.playouts.now.amagi.tv/playlist/amg01258-raycomsportsfast-accdigitalnetworkroku-vizious/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/a1e671ae-d1c2-4e39-99c7-889e83056fd2/playlist.m3u8"
     ]
   },
   {
@@ -15720,9 +15736,9 @@
     "urls": [
       "https://waypoint-waypointtv-firetv.amagi.tv/playlist.m3u8",
       "https://djb4ma5fajjay.cloudfront.net/Waypoint_TV.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/5f3c2b46-3b02-48e8-8e7b-3ce1d89395ce/playlist.m3u8",
       "https://amg00381-waypointcommuni-waypointtv-vizious-v9qqa.amagi.tv/playlist/amg00381-waypointcommuni-waypointtv-vizious/playlist.m3u8",
-      "https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8"
+      "https://amg00381-waypointcommuni-waypointtv-xumo-syiru.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/5f3c2b46-3b02-48e8-8e7b-3ce1d89395ce/playlist.m3u8"
     ]
   },
   {
@@ -18373,9 +18389,9 @@
     "urls": [
       "https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8",
       "https://pb-zwcfuzg8t5abc.akamaized.net/Americas_Test_Kitchen.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8",
       "https://amg01420-americastestkitchen-amg01420c1-vizio-us-887.playouts.now.amagi.tv/playlist/amg01420-americastestkitchen-americastestkitchen-vizious/playlist.m3u8",
-      "https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg01420-americastestkitchen-amg01420c1-xumo-us-878.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/0094c1fc-7c41-45d0-af7a-6bbb62d6cd6e/playlist.m3u8"
     ]
   },
   {
@@ -18648,8 +18664,8 @@
     "urls": [
       "https://jmp2.uk/plu-60f5d389985a0c0007357304.m3u8",
       "https://pb-ippotemhtglhp.akamaized.net/playlist.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8",
-      "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8"
+      "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/c95700f8-e51c-4a36-ad46-56f70fc9f1d9/playlist.m3u8"
     ]
   },
   {
@@ -19567,9 +19583,9 @@
     "urls": [
       "https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8",
       "https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8",
       "https://amg00353-amg00353c17-vizio-us-2569.playouts.now.amagi.tv/playlist/amg00353-lionsgatetvfast-outersphere-vizious/playlist.m3u8",
-      "https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8"
+      "https://amg00353-amg00353c17-xumo-us-2554.playouts.now.amagi.tv/lionsgate-otspr-xumo/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/27de4f2e-7f9c-418a-9b0d-e4b35b0843a0/playlist.m3u8"
     ]
   },
   {
@@ -20634,8 +20650,8 @@
     "urls": [
       "https://jmp2.uk/plu-686d8dd294a028da3ac59566.m3u8",
       "https://d39accvx65hq9o.cloudfront.net/Womens_Sports_Network.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playlist.m3u8",
-      "https://womensnetwork-vizio.amagi.tv/playlist.m3u8"
+      "https://womensnetwork-vizio.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/e974981b-bbcd-42a3-a6c1-6c25e14f10bd/playlist.m3u8"
     ]
   },
   {
@@ -20698,8 +20714,8 @@
     "urls": [
       "https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8",
       "https://maverick-maverick-black-cinema-1-us.samsung.wurl.tv/playlist.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/55607a73-d5bd-4a09-979e-5933354469ee/playlist.m3u8",
-      "https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8"
+      "https://wurlmaverickentertainment.global.transmit.live/hls/699df6f877454f2624d7653d/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/55607a73-d5bd-4a09-979e-5933354469ee/playlist.m3u8"
     ]
   },
   {
@@ -20875,8 +20891,8 @@
     "visible": true,
     "urls": [
       "https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8",
-      "https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg00276-amg00276c3-vizio-us-4063.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8"
     ]
   },
   {
@@ -20928,9 +20944,9 @@
     "visible": true,
     "urls": [
       "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8",
-      "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
       "https://amg00353-lionsgatestudios-amg00353c12-vizio-us-1086.playouts.now.amagi.tv/playlist.m3u8",
-      "https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8"
+      "https://amg00353-lionsgatestudios-amg00353c11-xumo-us-2108.playouts.now.amagi.tv/EbonyTV-pl/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8"
     ]
   },
   {
@@ -21164,7 +21180,9 @@
     "id": "Portlandia.us@SD",
     "name": "Portlandia (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "comedy"
+    ],
     "visible": true,
     "urls": [
       "https://d1uvnirn6lhs2f.cloudfront.net/playlist.m3u8",
@@ -21186,7 +21204,9 @@
     "id": "RealAmericasVoice.us@SD",
     "name": "Real America's Voice (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "news"
+    ],
     "visible": true,
     "urls": [
       "https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8",
@@ -21462,15 +21482,15 @@
   },
   {
     "id": "ABC.us@KGUNTV",
-    "name": "ABC 9 Tucson AZ (KGUN) (720p)",
+    "name": "ABC 9 Tucson AZ (KGUN) (1080p)",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playlist.m3u8",
-      "https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/a53514a7-f2aa-4d34-802e-c2b5594fc0d7/playlist.m3u8"
     ]
   },
   {
@@ -21502,30 +21522,30 @@
   },
   {
     "id": "ABC.us@KEROTV",
-    "name": "ABC 23 Bakersfield CA (KERO) (720p)",
+    "name": "23 ABC Bakersfield CA (KERO) (720p)",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8",
       "https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8",
-      "https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/69c4e4f9-84fa-43eb-b38e-6d1f9464ca73/playlist.m3u8"
     ]
   },
   {
     "id": "ABC.us@WTXLTV",
-    "name": "ABC 27 Tallahassee FL (WTXL) (720p)",
+    "name": "ABC Tallahassee (720p) [Not 24/7]",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8",
       "https://content.uplynk.com/channel/c66d1d2d9e2c46cea1cf22a33f6ca488.m3u8",
-      "https://amg01438-amg01438c38-vizio-us-10917.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg01438-amg01438c38-vizio-us-10917.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playlist.m3u8"
     ]
   },
   {
@@ -21544,15 +21564,15 @@
   },
   {
     "id": "CBS.us@WTVRTV",
-    "name": "CBS 6 Richmond VA (WTVR) (720p)",
+    "name": "CBS 6 Richmond VA (WTVR) (1080p)",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8",
-      "https://amg01438-amg01438c39-vizio-us-10910.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg01438-amg01438c39-vizio-us-10910.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8"
     ]
   },
   {
@@ -21605,15 +21625,15 @@
   },
   {
     "id": "NBC.us@WTMJTV",
-    "name": "NBC 4 Milwaukee WI (WTMJ) (720p)",
+    "name": "NBC 4 Milwaukee WI (WTMJ) (1080p)",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8",
-      "https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8",
+      "https://aegis-cloudfront-1.tubi.video/d4d923f2-17de-4371-b86d-43490499bcdb/playlist.m3u8"
     ]
   },
   {
@@ -22571,7 +22591,9 @@
     "id": "TribecaChannel.us@SD",
     "name": "Tribeca Channel (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://amg02042-amg02042c43-vizio-us-11531.playouts.now.amagi.tv/playlist.m3u8",
@@ -22609,7 +22631,9 @@
     "id": "truTV.us@East",
     "name": "truTV (720p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
@@ -22666,7 +22690,9 @@
     "id": "TNTLatinAmerica.us@Center",
     "name": "TNT Latin America (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://45.171.64.30:6060/play/a03i/index.m3u8"
@@ -22743,7 +22769,9 @@
     "id": "TNTLatinAmerica.us@Colombia",
     "name": "TNT Latin America Colombia (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://181.78.211.244:8005/play/a09g/index.m3u8"
@@ -22802,7 +22830,9 @@
     "id": "TNTLatinAmerica.us@Brazil",
     "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/TNTHD/index.m3u8",
@@ -22832,7 +22862,8 @@
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
-      "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8"
+      "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
+      "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8"
     ]
   },
   {
@@ -22849,6 +22880,7 @@
       "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8",
       "http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8",
       "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
+      "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
       "http://45.162.64.114/CARTOON_NETWORK/index.m3u8"
     ]
   },
@@ -23321,8 +23353,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
       "http://38.250.174.39:8199/play/a01a/index.m3u8",
+      "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
       "https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn6-mux/playlist.m3u8"
     ]
@@ -23404,7 +23436,9 @@
     "id": "truTV.us@West",
     "name": "truTV West (720p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8"
@@ -23487,19 +23521,6 @@
     "urls": [
       "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8",
       "https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NFLNetwork.us@SD",
-    "name": "NFL Network (576p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tvsen6.aynaott.com/nfl/index.m3u8",
-      "http://198.58.104.90:8989/nfl/index.m3u8"
     ]
   },
   {
@@ -23842,7 +23863,9 @@
     "id": "TNTLatinAmerica.us@South",
     "name": "TNT Latin America South",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8"
@@ -24077,7 +24100,9 @@
     "id": "TNTLatinAmerica.us@Argentina",
     "name": "TNT Latin America Argentina (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://45.134.141.161:2200/ARG/TNT/index.m3u8"
@@ -25267,7 +25292,9 @@
     "id": "IONMystery.us@SD",
     "name": "ION Mystery (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "entertainment"
+    ],
     "visible": true,
     "urls": [
       "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8"
@@ -25500,6 +25527,7 @@
     "urls": [
       "http://170.83.16.50/TOONCAST/index.m3u8",
       "https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8",
+      "https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8",
       "http://170.83.16.50:80/TOONCAST/index.m3u8"
     ]
   },
@@ -25716,7 +25744,9 @@
     "id": "TNTLatinAmerica.us@Pacific",
     "name": "TNT Latin America Pacific (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
@@ -25763,7 +25793,9 @@
     "id": "SonyChannelAndes.us@HD",
     "name": "Sony Channel Andes HD (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/sony/index.m3u8"
@@ -26062,7 +26094,7 @@
   },
   {
     "id": "VH010.us@HD",
-    "name": "VH010 (1080p)",
+    "name": "VH010 Robot Music Television (1080p)",
     "country": "US",
     "categories": [
       "music"
@@ -26277,7 +26309,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8"
+      "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
+      "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8"
     ]
   },
   {
@@ -26407,6 +26440,30 @@
     "visible": true,
     "urls": [
       "https://cdn-6.nxplay.com.br/DREAMWORKS/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryFamilyMiddleEast.us@SD",
+    "name": "Discovery Family Middle East (720p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8"
+    ]
+  },
+  {
+    "id": "FoodNetworkLatinAmerica.us@Brazil",
+    "name": "Food Network Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
     ]
   }
 ]

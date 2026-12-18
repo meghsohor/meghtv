@@ -21,7 +21,8 @@
     "visible": true,
     "urls": [
       "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
-      "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8"
+      "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8"
     ]
   },
   {
@@ -34,7 +35,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8"
+      "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8"
     ]
   },
   {
@@ -133,6 +135,40 @@
     "visible": true,
     "urls": [
       "https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "AlBawadiTV.kw@SD",
+    "name": "Al-Bawadi TV (720p)",
+    "country": "KW",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlraiTV.kw@SD",
+    "name": "Alrai TV (1080p)",
+    "country": "KW",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlshahedTV.kw@SD",
+    "name": "Alshahed TV (1080p)",
+    "country": "KW",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8"
     ]
   }
 ]

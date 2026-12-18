@@ -2346,6 +2346,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
       "http://57.129.0.61:1990/stream/117/index.m3u8"
     ]
@@ -2545,6 +2546,30 @@
     "visible": true,
     "urls": [
       "https://parsa-tv.ya267961.workers.dev/Euro-Star"
+    ]
+  },
+  {
+    "id": "beINSports2Turk.tr@SD",
+    "name": "beIN Sports 2 Turk (1080p)",
+    "country": "TR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
+    ]
+  },
+  {
+    "id": "beINSports3Turk.tr@SD",
+    "name": "beIN Sports 3 Turk (1080p)",
+    "country": "TR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
     ]
   }
 ]

@@ -1672,12 +1672,15 @@
     "id": "SonyChannel.br@SD",
     "name": "Sony Channel (720p)",
     "country": "BR",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
       "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
-      "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8"
+      "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8",
+      "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8"
     ]
   },
   {
@@ -3434,7 +3437,9 @@
     "id": "HBOPlus.br@SD",
     "name": "HBO+ (720p)",
     "country": "BR",
-    "categories": [],
+    "categories": [
+      "movies"
+    ],
     "visible": true,
     "urls": [
       "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"

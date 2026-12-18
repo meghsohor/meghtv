@@ -182,20 +182,6 @@
     ]
   },
   {
-    "id": "LaUne.be@SD",
-    "name": "La Une (1080p)",
-    "country": "BE",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://41.205.93.154/LA-UNE/index.m3u8",
-      "http://193.111.198.85:8589/stream/mstv/rtbflaunelive26/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg",
-      "http://145.239.5.177/329/index.m3u8"
-    ]
-  },
-  {
     "id": "Matele.be@SD",
     "name": "MaTele (1080p) [Not 24/7]",
     "country": "BE",
@@ -232,16 +218,6 @@
     "visible": true,
     "urls": [
       "https://streaming01.divercom.be/notele_live/direct.stream/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "PlayCrime.be@SD",
-    "name": "Play Crime (1080p) [Geo-blocked]",
-    "country": "BE",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://playmedia-playcrime-goplay-dash.amagi.tv/master.mpd"
     ]
   },
   {
@@ -308,16 +284,6 @@
     "visible": true,
     "urls": [
       "https://contact-live-hls.akamaized.net/hls/live/2038650/CONTACT-Live-HLS/master.m3u8"
-    ]
-  },
-  {
-    "id": "RTLTVI.be@SD",
-    "name": "RTL-TVI (1080p) [Not 24/7]",
-    "country": "BE",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8"
     ]
   },
   {
@@ -424,16 +390,6 @@
     "visible": true,
     "urls": [
       "https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8"
-    ]
-  },
-  {
-    "id": "WTV.be@SD",
-    "name": "WTV (1080p)",
-    "country": "BE",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://wtvlive.b-cdn.net/playlist.m3u8"
     ]
   },
   {

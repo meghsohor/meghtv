@@ -3164,5 +3164,17 @@
     "urls": [
       "https://tvs.kasumay.international/hls/radioalsaceintl.m3u8"
     ]
+  },
+  {
+    "id": "TCMCinema.fr@SD",
+    "name": "TCM Cinema (720p)",
+    "country": "FR",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8"
+    ]
   }
 ]

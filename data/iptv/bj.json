@@ -142,6 +142,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
       "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8"
     ]
   },

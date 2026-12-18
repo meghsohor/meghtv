@@ -123,26 +123,28 @@
   },
   {
     "id": "Antena7.do@SD",
-    "name": "Antena 7 (480p)",
+    "name": "Antena 7 (576p)",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8",
       "https://alba-do-antena7-antena7.stream.mediatiquestream.com/index.m3u8",
       "https://hls.tvabierta.net/hls/007.m3u8"
     ]
   },
   {
     "id": "Antena21.do@SD",
-    "name": "Antena 21 (480p)",
+    "name": "Antena 21 (720p)",
     "country": "DO",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8",
       "https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8",
       "https://hls.tvabierta.net/hls/021.m3u8"
     ]
@@ -442,13 +444,14 @@
   },
   {
     "id": "ChinolaTV.do@SD",
-    "name": "Chinola TV (480p)",
+    "name": "Chinola TV (1080p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "https://streamtv.wnetwork.app/chinolatv.m3u8",
       "https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8"
     ]
   },
@@ -693,7 +696,8 @@
     "visible": true,
     "urls": [
       "https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8",
-      "https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8"
+      "https://live4.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8",
+      "https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8"
     ]
   },
   {
@@ -710,13 +714,14 @@
   },
   {
     "id": "EcosCanal57.do@HD",
-    "name": "Ecos Canal 57 (1080p) [Not 24/7]",
+    "name": "Ecos Canal 57 (1080p)",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live.obitv.com.do/canal57.m3u8",
       "https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8"
     ]
   },
@@ -1009,6 +1014,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream1.28tv.online/HilandoFinoTvcanal77/index.m3u8",
       "https://hilandofinotv.essastream.com:3606/live/canalhilandofinotvlive.m3u8"
     ]
   },
@@ -1294,13 +1300,14 @@
   },
   {
     "id": "LuzDivinaTV.do@HD",
-    "name": "Luz Divina TV [Not 24/7]",
+    "name": "Luz Divina TV (1080p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
       "https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8"
     ]
   },
@@ -1787,6 +1794,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://live.obitv.com.do/canal27.m3u8",
       "https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8"
     ]
   },
@@ -2077,7 +2085,8 @@
     "visible": true,
     "urls": [
       "https://live2.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8",
-      "https://live4.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8"
+      "https://live4.telemicro.com.do/live/telecentrocast_1080p/playlist.m3u8",
+      "https://live2.telemicro.com.do/abr/live/ref-a-live-telecentrocast-1080p/playlist_dvr.m3u8"
     ]
   },
   {
@@ -2167,13 +2176,14 @@
   },
   {
     "id": "Telemicro.do@SD",
-    "name": "Telemicro (480p)",
+    "name": "Telemicro (1080p)",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live2.telemicro.com.do/abr/live/ref-a-live-telemicrocast-1080p/playlist_dvr.m3u8",
       "https://live2.telemicro.com.do/live/55/playlist.m3u8"
     ]
   },
@@ -2376,13 +2386,14 @@
   },
   {
     "id": "ToraCanal69.do@HD",
-    "name": "Tora Canal 69",
+    "name": "Tora Canal 69 (1080p)",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://streamtv.wnetwork.app/latoratv.m3u8",
       "https://tv.wracanal10.com:3012/live/latoratvlive.m3u8"
     ]
   },
@@ -2818,13 +2829,14 @@
   },
   {
     "id": "CDNDeportes.do@SD",
-    "name": "CDN Deportes (720p) [Not 24/7]",
+    "name": "CDN Deportes (720p)",
     "country": "DO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "https://canalesdominicanos.live/s.php?c=036&f=stream.m3u8",
       "https://hls.tvabierta.net/hls/036.m3u8"
     ]
   },
@@ -2913,25 +2925,27 @@
   },
   {
     "id": "Antena7.do@HD",
-    "name": "Antena 7 HD (1080p) [Not 24/7]",
+    "name": "Antena 7 HD (1080p)",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://ddycmnicl95kp.cloudfront.net/live/1odfmwd056bc/master.m3u8",
       "https://hls.tvabierta.net/hls/007.m3u8"
     ]
   },
   {
     "id": "Antena21.do@HD",
-    "name": "Antena 21 HD (720p) [Not 24/7]",
+    "name": "Antena 21 HD (1080p)",
     "country": "DO",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
       "https://hls.tvabierta.net/hls/021.m3u8"
     ]
   },

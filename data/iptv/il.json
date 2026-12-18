@@ -720,5 +720,211 @@
     "urls": [
       "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8"
     ]
+  },
+  {
+    "id": "FreeTVMoviesFamily.il@SD",
+    "name": "FreeTV Movies Family",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesRomantic.il@SD",
+    "name": "FreeTV Movies Romantic",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVSeriesGlobal.il@SD",
+    "name": "FreeTV Series Global",
+    "country": "IL",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ArutzHaTeva.il@SD",
+    "name": "Arutz HaTeva",
+    "country": "IL",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ArutzHaKochavim.il@SD",
+    "name": "Arutz HaKochavim",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesDrama.il@SD",
+    "name": "FreeTV Movies Drama",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesHorror.il@SD",
+    "name": "FreeTV Movies Horror",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesAction.il@SD",
+    "name": "FreeTV Movies Action",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesComedy.il@SD",
+    "name": "FreeTV Movies Comedy",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesIsraeli.il@SD",
+    "name": "FreeTV Movies Israeli",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMoviesThriller.il@SD",
+    "name": "FreeTV Movies Thriller",
+    "country": "IL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVComedy.il@SD",
+    "name": "FreeTV Comedy",
+    "country": "IL",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVComedy2.il@SD",
+    "name": "FreeTV Comedy 2",
+    "country": "IL",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVLifestyle.il@SD",
+    "name": "FreeTV Lifestyle",
+    "country": "IL",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVDrama.il@SD",
+    "name": "FreeTV Drama",
+    "country": "IL",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVDoco.il@SD",
+    "name": "FreeTV Doco",
+    "country": "IL",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVFood.il@SD",
+    "name": "FreeTV Food",
+    "country": "IL",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FreeTVMusic.il@SD",
+    "name": "FreeTV Music",
+    "country": "IL",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8"
+    ]
   }
 ]

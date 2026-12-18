@@ -214,19 +214,6 @@
     ]
   },
   {
-    "id": "12tv.es@SD",
-    "name": "12tv (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8",
-      "https://cloud.fastchannel.es/mic/manifiest/hls/12tv/12tv.m3u8"
-    ]
-  },
-  {
     "id": "24HorasCanarias.es@SD",
     "name": "24 Horas Canarias (1080p)",
     "country": "ES",
@@ -239,18 +226,6 @@
       "http://185.47.212.25:8080/24h_HD/index.m3u8",
       "https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_dvr.m3u8",
       "https://ztnr.rtve.es/ztnr/5473142.m3u8"
-    ]
-  },
-  {
-    "id": "28kanala.es@SD",
-    "name": "28 kanala",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.28kanala.eus/hls/z.m3u8"
     ]
   },
   {
@@ -392,18 +367,6 @@
     ]
   },
   {
-    "id": "ArabiTV.es@SD",
-    "name": "Arabí TV (1080p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8"
-    ]
-  },
-  {
     "id": "AXNCEE.es@Hungary",
     "name": "AXN CEE",
     "country": "ES",
@@ -468,18 +431,6 @@
     ]
   },
   {
-    "id": "BDN.es@SD",
-    "name": "BDNCOM (1080p)",
-    "country": "ES",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "BonDiaTV.es@SD",
     "name": "Bon Dia TV (1080p)",
     "country": "ES",
@@ -491,18 +442,6 @@
     "urls": [
       "https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8",
       "https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8"
-    ]
-  },
-  {
-    "id": "CadenaElite.es@SD",
-    "name": "Cadena Elite (720p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cloudvideo.servers10.com:8081/8004/index.m3u8"
     ]
   },
   {
@@ -571,16 +510,6 @@
     ]
   },
   {
-    "id": "Canal25TV.es@SD",
-    "name": "Canal 25 TV (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8"
-    ]
-  },
-  {
     "id": "Canal33Madrid.es@SD",
     "name": "Canal 33 Madrid (720p)",
     "country": "ES",
@@ -590,26 +519,6 @@
     "visible": true,
     "urls": [
       "https://media2.streambrothers.com:1936/8140/8140/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Canal45.es@SD",
-    "name": "Canal 45 (576p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8"
-    ]
-  },
-  {
-    "id": "Canal56.es@SD",
-    "name": "Canal 56 (576p) [Not 24/7]",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://videos.canal56.com/directe/stream/index.m3u8"
     ]
   },
   {
@@ -773,17 +682,6 @@
     ]
   },
   {
-    "id": "CanalCosta.es@SD",
-    "name": "CanalCosta (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8",
-      "https://5d8d85cf2c308.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CancioneroTV.es@SD",
     "name": "Cancionero TV (360p)",
     "country": "ES",
@@ -931,18 +829,6 @@
     "visible": false,
     "urls": [
       "https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8"
-    ]
-  },
-  {
-    "id": "CostaNoroesteTV.es@SD",
-    "name": "Costa Noroeste TV (1080p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8"
     ]
   },
   {
@@ -1112,18 +998,6 @@
     ]
   },
   {
-    "id": "EsTuTele.es@SD",
-    "name": "EsTuTele (720p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8"
-    ]
-  },
-  {
     "id": "ETB1.es@SD",
     "name": "ETB 1 (1080p) [Geo-blocked]",
     "country": "ES",
@@ -1262,18 +1136,6 @@
     ]
   },
   {
-    "id": "ImasTV.es@SD",
-    "name": "Imás TV (1080p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://secure3.todostreaming.es/live/imastv-livestream.m3u8"
-    ]
-  },
-  {
     "id": "InteralmeriaTV.es@SD",
     "name": "Interalmeria TV (1080p)",
     "country": "ES",
@@ -1283,18 +1145,6 @@
     "visible": true,
     "urls": [
       "https://interalmeria.tv/directo/live.m3u8"
-    ]
-  },
-  {
-    "id": "IntercomarcalTV.es@SD",
-    "name": "Intercomarcal TV (576p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streamingtvi.gestec-video.com/hls/tvixa.m3u8"
     ]
   },
   {
@@ -1396,18 +1246,6 @@
     "visible": true,
     "urls": [
       "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8"
-    ]
-  },
-  {
-    "id": "LancelotTV.es@SD",
-    "name": "Lancelot TV (404p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8"
     ]
   },
   {
@@ -1879,18 +1717,6 @@
     ]
   },
   {
-    "id": "TVR.es@SD",
-    "name": "Rioja Televisión (360p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8"
-    ]
-  },
-  {
     "id": "RNEparatodos.es@SD",
     "name": "RNE para todos (720p)",
     "country": "ES",
@@ -2016,18 +1842,6 @@
     ]
   },
   {
-    "id": "Tele7.es@SD",
-    "name": "Tele 7 (720p)",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TeleElx.es@SD",
     "name": "Tele Elx (1080p)",
     "country": "ES",
@@ -2136,16 +1950,6 @@
     "visible": true,
     "urls": [
       "https://cloud.fastchannel.es/mic/manifiest/hls/televigo/televigo.m3u8"
-    ]
-  },
-  {
-    "id": "TelevisionAranda.es@SD",
-    "name": "Televisión Aranda (720p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8"
     ]
   },
   {
@@ -2513,16 +2317,6 @@
     "visible": true,
     "urls": [
       "https://streaming.proceso.info:8888/vision6-web/stream.m3u8"
-    ]
-  },
-  {
-    "id": "VOTV.es@SD",
-    "name": "VOTV (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8"
     ]
   },
   {
@@ -3053,16 +2847,6 @@
     ]
   },
   {
-    "id": "TEF.es@SD",
-    "name": "TEF",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tef.servertv.online:3268/live/teflive.m3u8"
-    ]
-  },
-  {
     "id": "VinxTV.es@SD",
     "name": "Vinx TV (1080p)",
     "country": "ES",
@@ -3097,7 +2881,8 @@
     "urls": [
       "http://181.78.16.156:18000/play/a0db",
       "http://138.59.177.78:9999/play/a08q/index.m3u8",
-      "http://200.115.96.61:9090/play/a0ie/index.m3u8"
+      "http://200.115.96.61:9090/play/a0ie/index.m3u8",
+      "http://200.115.120.1:8000/play/ca018/index.m3u8"
     ]
   },
   {
@@ -3138,26 +2923,6 @@
     ]
   },
   {
-    "id": "SalTelevision.es@SD",
-    "name": "Sal Television",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Torrevision.es@SD",
-    "name": "Torrevision",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TuyaLaJandaTelevision.es@SD",
     "name": "Tuya La Janda Television (720p)",
     "country": "ES",
@@ -3179,18 +2944,6 @@
     "visible": true,
     "urls": [
       "https://cloudvideo.servers10.com:8081/8108/index.m3u8"
-    ]
-  },
-  {
-    "id": "AhoraTV.es@SD",
-    "name": "Ahora TV",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8"
     ]
   },
   {
@@ -3287,16 +3040,6 @@
     "visible": true,
     "urls": [
       "https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8"
-    ]
-  },
-  {
-    "id": "Tac12.es@SD",
-    "name": "Tac12 (1080p)",
-    "country": "ES",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8"
     ]
   },
   {
@@ -3802,7 +3545,46 @@
     "visible": true,
     "urls": [
       "http://200.115.120.1:8000/play/ca0101/index.m3u8",
-      "http://45.5.117.57:8999/play/a0gk/index.m3u8"
+      "http://45.5.117.57:8999/play/a0gk/index.m3u8",
+      "http://200.115.96.61:9090/play/a0jw/index.m3u8",
+      "http://168.228.44.241:9997/play/a071/index.m3u8"
+    ]
+  },
+  {
+    "id": "MIXIATV.es@HD",
+    "name": "MIXIA TV (720p)",
+    "country": "ES",
+    "categories": [
+      "entertainment",
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8"
+    ]
+  },
+  {
+    "id": "BetisTV.es@SD",
+    "name": "Betis TV (1080p)",
+    "country": "ES",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Atrescine.es@SD",
+    "name": "Atrescine (1080i)",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://138.59.177.78:9999/play/a0fv/index.m3u8"
     ]
   }
 ]
