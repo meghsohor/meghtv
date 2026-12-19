@@ -78,20 +78,6 @@
     ]
   },
   {
-    "id": "NatureTime.ca@SD",
-    "name": "NatureTime (720p)",
-    "country": "CA",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
-      "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8",
-      "https://amg00090-blueantmedia-naturetime-samsungse-axgcn.amagi.tv/playlist/amg00090-blueantmedia-naturetime-samsungse/playlist.m3u8"
-    ]
-  },
-  {
     "id": "5AABTV.ca@SD",
     "name": "5AAB TV (720p) [Not 24/7]",
     "country": "CA",
@@ -190,7 +176,9 @@
     "id": "Savoirmedia.ca@CFTUDT",
     "name": "Canal Savoir (360p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "education"
+    ],
     "visible": true,
     "urls": [
       "https://hls.savoir.media/live/stream.m3u8"
@@ -200,7 +188,9 @@
     "id": "CBCTelevision.ca@CBRTDT",
     "name": "CBC Calgary (CBRT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8"
@@ -210,7 +200,9 @@
     "id": "CBCTelevision.ca@CBXTDT",
     "name": "CBC Edmonton (CBXT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8"
@@ -220,7 +212,9 @@
     "id": "CBCTelevision.ca@CBWTDT",
     "name": "CBC Manitoba (CBWT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8"
@@ -230,7 +224,9 @@
     "id": "CBCTelevision.ca@CBMTDT",
     "name": "CBC Montréal (CBMT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8"
@@ -240,7 +236,9 @@
     "id": "CBCTelevision.ca@CBATDT",
     "name": "CBC New Brunswick (CBAT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8"
@@ -250,7 +248,9 @@
     "id": "CBCTelevision.ca@CBNTDT",
     "name": "CBC Newfoundland and Labrador (CBNT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8"
@@ -276,7 +276,9 @@
     "id": "CBCTelevision.ca@CFYKDT",
     "name": "CBC North (CFYK-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8"
@@ -286,7 +288,9 @@
     "id": "CBCTelevision.ca@CBHTDT",
     "name": "CBC Nova Scotia (CBHT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8"
@@ -296,7 +300,9 @@
     "id": "CBCTelevision.ca@CBOTDT",
     "name": "CBC Ottawa (CBOT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8"
@@ -306,7 +312,9 @@
     "id": "CBCTelevision.ca@CBCTDT",
     "name": "CBC Prince Edward Island (CBCT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8"
@@ -316,7 +324,9 @@
     "id": "CBCTelevision.ca@CBKTDT",
     "name": "CBC Saskatchewan (CBKT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8"
@@ -326,7 +336,9 @@
     "id": "CBCTelevision.ca@CBLTDT",
     "name": "CBC Toronto (CBLT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8"
@@ -336,7 +348,9 @@
     "id": "CBCTelevision.ca@CBUTDT",
     "name": "CBC Vancouver (CBUT-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8"
@@ -346,7 +360,9 @@
     "id": "CBCTelevision.ca@CBETDT",
     "name": "CBC Windsor (CBET-DT) (720p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8"
@@ -356,7 +372,9 @@
     "id": "CTV.ca@CFTODT",
     "name": "CFTO-DT (720p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://stream.cammonitorplus.net/1712/index.m3u8"
@@ -650,7 +668,9 @@
     "id": "IciRadioCanadaTele.ca@CFHDDT",
     "name": "ICI Montreal (720p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
@@ -660,7 +680,9 @@
     "id": "IciRadioCanadaTele.ca@CBFTDT",
     "name": "Ici Radio-Canada Télé (1080p) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8"
@@ -670,7 +692,9 @@
     "id": "IciRadioCanadaTele.ca@CBXFTDT",
     "name": "Ici Radio-Canada Télé Alberta (CBXFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8"
@@ -680,7 +704,9 @@
     "id": "IciRadioCanadaTele.ca@CBUFTDT",
     "name": "Ici Radio-Canada Télé Colombie-Britannique/Yukon (CBUFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8"
@@ -690,7 +716,9 @@
     "id": "IciRadioCanadaTele.ca@CJBRDT",
     "name": "Ici Radio-Canada Télé Est du Québec (CJBR-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8"
@@ -700,7 +728,9 @@
     "id": "IciRadioCanadaTele.ca@CKSHDT",
     "name": "Ici Radio-Canada Télé Estrie (CKSH-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8"
@@ -710,7 +740,9 @@
     "id": "IciRadioCanadaTele.ca@CBWFTDT",
     "name": "Ici Radio-Canada Télé Manitoba (CBWFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8"
@@ -720,7 +752,9 @@
     "id": "IciRadioCanadaTele.ca@CKTMDT",
     "name": "Ici Radio-Canada Télé Mauricie/Centre-du-Québec (CKTM-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8"
@@ -730,7 +764,9 @@
     "id": "IciRadioCanadaTele.ca@CBLFTDT",
     "name": "Ici Radio-Canada Télé Ontario (CBLFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8"
@@ -740,7 +776,9 @@
     "id": "IciRadioCanadaTele.ca@CBOFTDT",
     "name": "Ici Radio-Canada Télé Ottawa/Gatineau (CBOFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8"
@@ -750,7 +788,9 @@
     "id": "IciRadioCanadaTele.ca@CBVTDT",
     "name": "Ici Radio-Canada Télé Québec (CBVT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8"
@@ -760,7 +800,9 @@
     "id": "IciRadioCanadaTele.ca@CKTVDT",
     "name": "Ici Radio-Canada Télé Saguenay/Lac-St-Jean (CKTV-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8"
@@ -770,7 +812,9 @@
     "id": "IciRadioCanadaTele.ca@CBKFTDT",
     "name": "Ici Radio-Canada Télé Saskatchewan (CBKFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8"
@@ -780,7 +824,9 @@
     "id": "IciRadioCanadaTele.ca@CBAFTDT",
     "name": "Ici Radio-Canada Télé Terre-Neuve-et-Labrador (CBAFT-DT) [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8"
@@ -963,7 +1009,9 @@
     "id": "PrimeAsiaTV.ca@SD",
     "name": "Prime Asia TV (1080p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://primeasia.selfip.net/Samsung/index.m3u8",
@@ -1168,7 +1216,10 @@
     "id": "TV5QuebecCanada.ca@SD",
     "name": "TV5 Quebec Canada (1080p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "culture",
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://23.133.220.149/TV5/index.m3u8",
@@ -1179,7 +1230,9 @@
     "id": "TV5Unis.ca@HD",
     "name": "TV5 Unis",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://23.133.220.149/Unis_TV/index.m3u8"
@@ -1199,7 +1252,9 @@
     "id": "TVA.ca@CFTMDT",
     "name": "TVA [Geo-blocked]",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8"
@@ -1222,7 +1277,9 @@
     "id": "UvagutTV.ca@SD",
     "name": "Uvagut TV (1080p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://hls.uvagut.tv/hls/uvagut/playlist.m3u8"
@@ -1233,7 +1290,7 @@
     "name": "Love Nature HD (1080p)",
     "country": "CA",
     "categories": [
-      "outdoor"
+      "documentary"
     ],
     "visible": true,
     "urls": [
@@ -1685,7 +1742,9 @@
     "id": "TheCowboyChannelCanada.ca@SD",
     "name": "Cowboy Channel (1080p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "sports"
+    ],
     "visible": true,
     "urls": [
       "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8"
@@ -1895,7 +1954,7 @@
     "name": "Love Nature (720p) [Geo-blocked]",
     "country": "CA",
     "categories": [
-      "outdoor"
+      "documentary"
     ],
     "visible": true,
     "urls": [
@@ -1910,7 +1969,9 @@
     "id": "TLN.ca@KQSL",
     "name": "KQSL Channel 8 (720p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://uni01rtmp.tulix.tv/kqsltv/kqsltv/playlist.m3u8"
@@ -1933,7 +1994,7 @@
     "name": "Love Nature 4K (2160p) [Geo-blocked]",
     "country": "CA",
     "categories": [
-      "outdoor"
+      "documentary"
     ],
     "visible": true,
     "urls": [
@@ -1944,7 +2005,9 @@
     "id": "WildTV.ca@SD",
     "name": "Wild TV (1080p)",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "outdoor"
+    ],
     "visible": true,
     "urls": [
       "https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8"
@@ -2004,7 +2067,7 @@
     "name": "Love Nature Czechia",
     "country": "CA",
     "categories": [
-      "outdoor"
+      "documentary"
     ],
     "visible": true,
     "urls": [
@@ -2016,7 +2079,7 @@
     "name": "Love Nature 4K Czechia",
     "country": "CA",
     "categories": [
-      "outdoor"
+      "documentary"
     ],
     "visible": true,
     "urls": [
@@ -2039,7 +2102,9 @@
     "id": "PlanetePlusCanada.ca@SD",
     "name": "Planete+ Canada",
     "country": "CA",
-    "categories": [],
+    "categories": [
+      "documentary"
+    ],
     "visible": true,
     "urls": [
       "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110"

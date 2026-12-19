@@ -268,18 +268,6 @@
     ]
   },
   {
-    "id": "AnimaxAsia.sg@Taiwan",
-    "name": "Animax Asia Taiwan",
-    "country": "SG",
-    "categories": [
-      "animation"
-    ],
-    "visible": true,
-    "urls": [
-      "http://125.227.210.55:3056/VideoInput/play.ts"
-    ]
-  },
-  {
     "id": "AXNAsia.sg@Indonesia",
     "name": "AXN Asia Indonesia (720p)",
     "country": "SG",

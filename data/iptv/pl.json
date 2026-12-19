@@ -1858,7 +1858,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://92.114.85.87:8012/play/a006/index.m3u8"
+      "http://92.114.85.87:8012/play/a006/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8"
     ]
   },
   {
@@ -2340,6 +2341,29 @@
     "visible": true,
     "urls": [
       "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1724363"
+    ]
+  },
+  {
+    "id": "MusicTVPL.pl@SD",
+    "name": "Music TV PL (576p)",
+    "country": "PL",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8"
+    ]
+  },
+  {
+    "id": "ParamountNetwork.pl@SD",
+    "name": "Paramount Network (1080p)",
+    "country": "PL",
+    "categories": [
+      "series",
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8"
     ]
   }
 ]

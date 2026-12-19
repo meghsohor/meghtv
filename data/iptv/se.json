@@ -3214,13 +3214,14 @@
   },
   {
     "id": "VSportGolf.se@SD",
-    "name": "V Sport Golf",
+    "name": "V Sport Golf (540p)",
     "country": "SE",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8",
       "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295"
     ]
   },
@@ -3246,6 +3247,74 @@
     "visible": true,
     "urls": [
       "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771"
+    ]
+  },
+  {
+    "id": "SVT1.se@SD",
+    "name": "SVT1 (720p)",
+    "country": "SE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8"
+    ]
+  },
+  {
+    "id": "SVT2.se@SD",
+    "name": "SVT2 (720p)",
+    "country": "SE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8"
+    ]
+  },
+  {
+    "id": "VSportVinter.se@SD",
+    "name": "V Sport Vinter (1080p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8"
+    ]
+  },
+  {
+    "id": "VSportMotor.se@SD",
+    "name": "V Sport Motor (1080p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8"
+    ]
+  },
+  {
+    "id": "Kanal5.se@SD",
+    "name": "Kanal 5 (720p)",
+    "country": "SE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8"
+    ]
+  },
+  {
+    "id": "Kanal9.se@SD",
+    "name": "Kanal 9 (1080p)",
+    "country": "SE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8"
     ]
   }
 ]

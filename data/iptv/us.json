@@ -2005,22 +2005,6 @@
     ]
   },
   {
-    "id": "Andromeda.us@Spain",
-    "name": "Andromeda",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8",
-      "https://jmp2.uk/plu-663a163f8ea5560008a3f234.m3u8",
-      "https://jmp2.uk/plu-6177fb39b68ef1000725e59e.m3u8",
-      "https://jmp2.uk/plu-6178156e54712100072d6b2b.m3u8",
-      "https://jmp2.uk/plu-617807a1a3a6160007f615e4.m3u8"
-    ]
-  },
-  {
     "id": "AnthonyBourdainPartsUnknown.us@UK",
     "name": "Anthony Bourdain: Parts Unknown",
     "country": "US",
@@ -5816,18 +5800,6 @@
     ]
   },
   {
-    "id": "Sintetasnohayparaiso.us@Spain",
-    "name": "Sin Tetas No Hay Paraíso",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8"
-    ]
-  },
-  {
     "id": "SmithsonianChannelPlutoTV.us@LatAm",
     "name": "Smithsonian Channel Pluto TV",
     "country": "US",
@@ -6286,7 +6258,9 @@
     "id": "BeyondBeliefFactorFiction.us@UK",
     "name": "Beyond Belief: Fact or Fiction",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "series"
+    ],
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-611f85396abc84000738417b.m3u8"
@@ -8236,9 +8210,9 @@
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
-      "http://190.61.47.54:8000/play/a02z/index.m3u8",
       "https://barinaslive1.boldmss.com/CINECANAL/CINECANAL.isml/CINECANAL.m3u8",
       "https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8",
+      "http://190.61.47.54:8000/play/a02z/index.m3u8",
       "http://181.119.66.28:8081/CINECANAL-HD/index.m3u8"
     ]
   },
@@ -9872,7 +9846,9 @@
     "id": "Univision.us@KMEXDT",
     "name": "KMEX-DT1 (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8"
@@ -12157,7 +12133,7 @@
     "name": "Sony Channel Andes (1080p)",
     "country": "US",
     "categories": [
-      "movies"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -12642,10 +12618,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://158.172.155.130:8000/play/a0at/index.m3u8",
       "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tntnovelas.stream/chunks.m3u8",
-      "http://38.250.174.39:8199/play/a01k/index.m3u8"
+      "http://38.250.174.39:8199/play/a01k/index.m3u8",
+      "http://158.172.155.130:8000/play/a0at/index.m3u8"
     ]
   },
   {
@@ -13209,7 +13185,9 @@
     "id": "Univision.us@East",
     "name": "Univision (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8",
@@ -13282,7 +13260,9 @@
     "id": "VICETV.us@SD",
     "name": "VICE TV (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "documentary"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
@@ -13537,7 +13517,9 @@
     "id": "Univision.us@WGBODT",
     "name": "WGBO-DT 66.1 (2160p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://unidfp-nlds154.global.ssl.fastly.net/nlds/univisionnow/univision_chi2/as/live/univision_chi2_hd_pc.m3u8?t1=null"
@@ -13732,7 +13714,9 @@
     "id": "Univision.us@WLTVDT",
     "name": "WLTV-DT1 (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u8",
@@ -14500,7 +14484,9 @@
     "id": "Univision.us@West",
     "name": "Univision West (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8"
@@ -22611,12 +22597,15 @@
     "urls": [
       "http://212.5.144.156/tnt/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_4_1064000.m3u8",
       "http://193.254.245.162/TNT-HD/index.m3u8"
     ]
   },
   {
     "id": "TBS.us@East",
-    "name": "TBS (720p) [Geo-blocked]",
+    "name": "TBS East (720p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "general"
@@ -22624,12 +22613,15 @@
     "visible": true,
     "urls": [
       "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_2_1964000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_3_1464000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_4_1064000.m3u8",
       "http://193.254.245.162/TBS/index.m3u8"
     ]
   },
   {
     "id": "truTV.us@East",
-    "name": "truTV (720p) [Geo-blocked]",
+    "name": "truTV East (720p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "general"
@@ -22637,6 +22629,9 @@
     "visible": true,
     "urls": [
       "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_2_1964000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_3_1464000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_4_1064000.m3u8",
       "http://23.237.104.106:8080/USA_TRUTV/index.m3u8"
     ]
   },
@@ -22691,7 +22686,7 @@
     "name": "TNT Latin America (1080p)",
     "country": "US",
     "categories": [
-      "general"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -22770,7 +22765,7 @@
     "name": "TNT Latin America Colombia (1080p)",
     "country": "US",
     "categories": [
-      "general"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -22831,7 +22826,7 @@
     "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
     "country": "US",
     "categories": [
-      "general"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -23101,6 +23096,7 @@
       "https://tvsen6.aynaott.com/cnn/index.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8",
       "https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8"
     ]
   },
@@ -23417,7 +23413,10 @@
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_2_1964000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_3_1464000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_4_1064000.m3u8"
     ]
   },
   {
@@ -23429,7 +23428,10 @@
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_2_1964000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_3_1464000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_4_1064000.m3u8"
     ]
   },
   {
@@ -23441,12 +23443,15 @@
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_2_1964000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_3_1464000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_4_1064000.m3u8"
     ]
   },
   {
     "id": "TCM.us@East",
-    "name": "TCM (720p) [Geo-blocked]",
+    "name": "TCM East (720p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "classic",
@@ -23454,7 +23459,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8"
     ]
   },
   {
@@ -23467,7 +23473,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_3_1928000.m3u8"
     ]
   },
   {
@@ -23498,16 +23505,16 @@
   },
   {
     "id": "HBOPlusLatinAmerica.us@SD",
-    "name": "HBO+ Latin America (1080p)",
+    "name": "HBO+ Latin America (720p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8",
       "http://15.204.246.24:8080/HBOPlusHD/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/hbomas/index.m3u8",
+      "http://45.134.141.161:2200/ARG/HBO_HD/index.m3u8"
     ]
   },
   {
@@ -23600,7 +23607,7 @@
   },
   {
     "id": "CartoonNetwork.us@East",
-    "name": "Cartoon Network [Not 24/7;Geo-blocked]",
+    "name": "Cartoon Network East (720p) [Not 24/7;Geo-blocked]",
     "country": "US",
     "categories": [
       "animation",
@@ -23608,6 +23615,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
       "https://tvnow.hostless.app/cartoon-network.m3u8",
       "http://212.5.144.156:8080/cartoon/index.m3u8",
@@ -23732,14 +23740,15 @@
   },
   {
     "id": "AdultSwim.us@West",
-    "name": "Adult Swim West [Not 24/7;Geo-blocked]",
+    "name": "Adult Swim West (720p) [Not 24/7;Geo-blocked]",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_3_1928000.m3u8"
     ]
   },
   {
@@ -23864,7 +23873,7 @@
     "name": "TNT Latin America South",
     "country": "US",
     "categories": [
-      "general"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -25745,7 +25754,7 @@
     "name": "TNT Latin America Pacific (1080p)",
     "country": "US",
     "categories": [
-      "general"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -25794,7 +25803,7 @@
     "name": "Sony Channel Andes HD (1080p)",
     "country": "US",
     "categories": [
-      "movies"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -25839,14 +25848,15 @@
   },
   {
     "id": "AdultSwim.us@East",
-    "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+    "name": "Adult Swim East (720p) [Not 24/7;Geo-blocked]",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_3_1928000.m3u8"
     ]
   },
   {
@@ -25959,7 +25969,7 @@
   },
   {
     "id": "AdultSwimPrimal.us@SD",
-    "name": "Adult Swim Primal (1080p) [Not 24/7]",
+    "name": "Adult Swim Primal (1080p) [Not 24/7;Geo-blocked]",
     "country": "US",
     "categories": [
       "animation"
@@ -26464,6 +26474,54 @@
     "visible": true,
     "urls": [
       "https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8"
+    ]
+  },
+  {
+    "id": "PBS.us@KCET",
+    "name": "PBS KCET",
+    "country": "US",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8"
+    ]
+  },
+  {
+    "id": "WorldChannel.us@KOCETV",
+    "name": "World Channel KOCE-TV",
+    "country": "US",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "https://world.lls.pbs.org/index_720p.m3u8"
+    ]
+  },
+  {
+    "id": "CNNInternational.us@MENA",
+    "name": "CNN International MENA (576p)",
+    "country": "US",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8"
+    ]
+  },
+  {
+    "id": "NationalGeographicWild.us@East",
+    "name": "National Geographic Wild (1080p)",
+    "country": "US",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
     ]
   }
 ]

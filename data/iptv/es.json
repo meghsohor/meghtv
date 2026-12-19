@@ -3056,18 +3056,6 @@
     ]
   },
   {
-    "id": "PirineusTV.es@SD",
-    "name": "Pirineus TV",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8"
-    ]
-  },
-  {
     "id": "OcioNewsTV.es@HD",
     "name": "OcioNews TV (1080p)",
     "country": "ES",
@@ -3585,6 +3573,54 @@
     "visible": true,
     "urls": [
       "http://138.59.177.78:9999/play/a0fv/index.m3u8"
+    ]
+  },
+  {
+    "id": "Nickelodeon.es@HD",
+    "name": "Nickelodeon HD (720p)",
+    "country": "ES",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8"
+    ]
+  },
+  {
+    "id": "TCM.es@SD",
+    "name": "TCM (1080p)",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8"
+    ]
+  },
+  {
+    "id": "AXN.es@SD",
+    "name": "AXN (720p)",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalHollywood.es@SD",
+    "name": "Canal Hollywood (1080p)",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
     ]
   }
 ]

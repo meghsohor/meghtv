@@ -47,9 +47,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://170.83.49.66:8083/AGROCANALHD/index.m3u8",
       "http://186.219.52.187/agro_canal/index.m3u8",
       "https://aovivo.equipea.com.br:5443/aovivort/streams/pshRLrnv6isXq7RG4747567774043229.m3u8",
+      "http://170.83.49.66:8083/AGROCANALHD/index.m3u8",
       "http://45.162.64.114/AGRO_CANAL/index.m3u8",
       "http://168.197.104.22/AGRO_CANAL/index.m3u8"
     ]
@@ -154,8 +154,8 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/AXN/index.m3u8",
-      "http://170.83.49.66:8083/AXNHD/index.m3u8",
-      "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8"
+      "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8",
+      "http://170.83.49.66:8083/AXNHD/index.m3u8"
     ]
   },
   {
@@ -183,8 +183,8 @@
     "urls": [
       "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
       "http://170.83.16.50/BAND_SPORTS/index.m3u8",
-      "http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8",
       "https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8",
+      "http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8",
       "http://45.162.64.114/BAND_SPORTS/index.m3u8"
     ]
   },
@@ -200,8 +200,8 @@
       "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
       "http://45.177.114.115/BAND_NEWS/index.m3u8",
       "http://170.83.16.50/BAND_NEWS/index.m3u8",
-      "http://170.83.49.66:8083/BANDNEWSHD/index.m3u8",
       "https://streaming.sattvgo.com.br/BAND_NEWS_HD/playlist.m3u8",
+      "http://170.83.49.66:8083/BANDNEWSHD/index.m3u8",
       "http://45.162.64.114/BAND_NEWS/index.m3u8",
       "http://168.197.104.22/BAND_NEWS/index.m3u8"
     ]
@@ -295,8 +295,8 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/CANAL_DO_BOI/index.m3u8",
-      "http://170.83.49.66:8083/CANALDOBOIHD/index.m3u8",
       "http://186.219.52.187/canal_do_boi/index.m3u8",
+      "http://170.83.49.66:8083/CANALDOBOIHD/index.m3u8",
       "http://45.162.64.114/CANAL_DO_BOI/index.m3u8",
       "http://168.197.104.22/CANAL_DO_BOI/index.m3u8"
     ]
@@ -426,8 +426,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://170.83.49.66:8083/CANALRURALHD/index.m3u8",
       "http://186.219.52.187/canal_rural/index.m3u8",
+      "http://170.83.49.66:8083/CANALRURALHD/index.m3u8",
       "https://607d2a1a47b1f.streamlock.net/crur/smil:canalrural.smil/playlist.m3u8",
       "https://cdn2.easy.tv.br/canalrural/index.m3u8"
     ]
@@ -982,9 +982,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8",
       "http://186.219.52.187/jp_news/index.m3u8",
       "https://jmp2.uk/plu-6317ba014d4d040007227f72.m3u8",
+      "http://170.83.49.66:8083/JOVEMPANNEWSHD/index.m3u8",
       "https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index.m3u8"
     ]
   },
@@ -1282,12 +1282,12 @@
     "urls": [
       "http://45.177.114.115/RECORD_NEWS/index.m3u8",
       "http://170.83.16.50/RECORD_NEWS/index.m3u8",
-      "http://170.83.49.66:8083/RECORDNEWSHD/index.m3u8",
       "http://170.84.165.204/Record_news/index.m3u8",
       "http://186.219.52.187/record_news/index.m3u8",
       "https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8",
       "https://stream.ads.ottera.tv/playlist.m3u8?network_id=2116",
       "https://streaming.sattvgo.com.br/RECORD_NEWS_HD/playlist.m3u8",
+      "http://170.83.49.66:8083/RECORDNEWSHD/index.m3u8",
       "https://playplusnews-lh.akamaihd.net/i/pp_nws@377849/master.m3u8",
       "http://45.162.64.114/RECORD_NEWS/index.m3u8",
       "http://168.197.104.22/RECORD_NEWS/index.m3u8"
@@ -1326,9 +1326,9 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://170.83.49.66:8083/REDECNTHD/index.m3u8",
       "http://170.84.165.204/CNT_HD/index.m3u8",
       "http://186.219.52.187/cnt/index.m3u8",
+      "http://170.83.49.66:8083/REDECNTHD/index.m3u8",
       "http://45.162.64.114/CNT/index.m3u8",
       "http://168.197.104.22/CNT/index.m3u8"
     ]
@@ -1463,9 +1463,9 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/REDE_TV/index.m3u8",
-      "http://170.83.49.66:8083/REDETVHD/index.m3u8",
       "http://186.219.52.187/rede_tv/index.m3u8",
       "https://hls.brasilstream.com.br/live/redetv/redetv/playlist.m3u8",
+      "http://170.83.49.66:8083/REDETVHD/index.m3u8",
       "http://45.162.64.114/REDE_TV/index.m3u8",
       "http://168.197.104.22/REDE_TV/index.m3u8"
     ]
@@ -1521,9 +1521,9 @@
     "urls": [
       "https://acesso.ecast.site:3648/live/ritlive.m3u8",
       "http://45.177.114.115/RIT_TV/index.m3u8",
-      "http://170.83.49.66:8083/RITHD/index.m3u8",
       "http://170.84.165.204/RIT_TV/index.m3u8",
-      "https://cdn-5.nxplay.com.br/RIT_TV/index.m3u8"
+      "https://cdn-5.nxplay.com.br/RIT_TV/index.m3u8",
+      "http://170.83.49.66:8083/RITHD/index.m3u8"
     ]
   },
   {
@@ -1641,8 +1641,8 @@
     "visible": true,
     "urls": [
       "https://slbps-ml-sambatech.akamaized.net/samba-live/2472/7424/8a00fe7cc36ac263b2c3e9324497d5ff/video/93a9920d-1b24-4c5e-a7d2-63d5489f59b5_index.m3u8",
-      "http://170.83.49.66:8083/SESCTVHD/index.m3u8",
       "http://186.219.52.187/sesc_tv/index.m3u8",
+      "http://170.83.49.66:8083/SESCTVHD/index.m3u8",
       "http://45.162.64.114/SESC_TV/index.m3u8"
     ]
   },
@@ -1673,7 +1673,7 @@
     "name": "Sony Channel (720p)",
     "country": "BR",
     "categories": [
-      "movies"
+      "entertainment"
     ],
     "visible": true,
     "urls": [
@@ -1759,8 +1759,8 @@
     "urls": [
       "http://45.177.114.115/TERRAVIVA/index.m3u8",
       "http://170.83.16.50/TERRA_VIVA/index.m3u8",
-      "http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8",
       "https://9ada494d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfVXBseW5rLU5ld2NvX0hMUw/playlist.m3u8",
+      "http://170.83.49.66:8083/TERRAVIVAHD/index.m3u8",
       "http://45.162.64.114/TERRAVIVA/index.m3u8",
       "http://168.197.104.22/TERRAVIVA/index.m3u8"
     ]
@@ -1884,8 +1884,8 @@
     "urls": [
       "http://45.177.114.115/TV_APARECIDA_HD/index.m3u8",
       "http://170.83.16.50/TV_APARECIDA/index.m3u8",
-      "http://170.83.49.66:8083/TVAPARECIDAHD/index.m3u8",
       "https://cdn.jmvstream.com/w/LVW-9716/LVW9716_HbtQtezcaw/playlist.m3u8",
+      "http://170.83.49.66:8083/TVAPARECIDAHD/index.m3u8",
       "http://45.162.64.114/TV_APARECIDA/index.m3u8",
       "http://168.197.104.22/TV_APARECIDA/index.m3u8"
     ]
@@ -1958,11 +1958,11 @@
     "visible": true,
     "urls": [
       "http://45.177.114.115/TV_BRASIL/index.m3u8",
-      "http://170.83.49.66:8083/TVBRASILHD/index.m3u8",
       "http://170.84.165.204/TVBRASIL/index.m3u8",
       "http://186.219.52.187/tv_brasil/index.m3u8",
       "https://tvbrasil-stream.ebc.com.br/index.m3u8",
       "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+      "http://170.83.49.66:8083/TVBRASILHD/index.m3u8",
       "http://45.162.64.114/TV_BRASIL/index.m3u8",
       "http://168.197.104.22/TV_BRASIL/index.m3u8"
     ]
@@ -2000,9 +2000,9 @@
     ],
     "visible": false,
     "urls": [
-      "http://170.83.49.66:8083/TVCAMARAHD/index.m3u8",
       "http://186.219.52.187/tv_camara/index.m3u8",
       "https://stream3.camara.gov.br/tv1/manifest.m3u8",
+      "http://170.83.49.66:8083/TVCAMARAHD/index.m3u8",
       "http://45.162.64.114/TV_CAMARA/index.m3u8",
       "http://168.197.104.22/TV_CAMARA/index.m3u8"
     ]
@@ -2217,9 +2217,9 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/TV_EVANGELIZAR/index.m3u8",
-      "http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8",
       "http://186.219.52.187/tv_evangelizar/index.m3u8",
       "https://5f593df7851db.streamlock.net/evangelizar/tv/playlist.m3u8",
+      "http://170.83.49.66:8083/EVANGELIZARHD/index.m3u8",
       "https://cdn-tiva-tvevangelizar-brasilstream-com-br.smartbit.co/hls/tvevangelizar/index.m3u8",
       "http://45.162.64.114/EVANGELIZAR/index.m3u8",
       "http://168.197.104.22/EVANGELIZAR/index.m3u8"
@@ -2339,8 +2339,8 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/TV_JUSTICA/index.m3u8",
-      "http://170.83.49.66:8083/TVJUSTICAHD/index.m3u8",
       "http://186.219.52.187/tv_justica/index.m3u8",
+      "http://170.83.49.66:8083/TVJUSTICAHD/index.m3u8",
       "http://45.162.64.114/TV_JUSTICA/index.m3u8",
       "http://168.197.104.22/TV_JUSTICA/index.m3u8"
     ]
@@ -2547,9 +2547,9 @@
     "visible": true,
     "urls": [
       "http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8",
-      "http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8",
       "http://186.219.52.187/ratimbum/index.m3u8",
       "https://streaming.sattvgo.com.br/RATIMBUM/playlist.m3u8",
+      "http://170.83.49.66:8083/TVRATIMBUMHD/index.m3u8",
       "http://168.197.104.22/RA_TIM_BUM/index.m3u8",
       "http://45.162.64.114/RA_TIM_BUM/index.m3u8"
     ]
@@ -2574,8 +2574,8 @@
     "visible": true,
     "urls": [
       "http://170.83.16.50/TV_SENADO/index.m3u8",
-      "http://170.83.49.66:8083/TVSENADOHD/index.m3u8",
       "http://186.219.52.187/tv_senado/index.m3u8",
+      "http://170.83.49.66:8083/TVSENADOHD/index.m3u8",
       "http://45.162.64.114/TV_SENADO/index.m3u8",
       "http://168.197.104.22/TV_SENADO/index.m3u8"
     ]
@@ -3273,19 +3273,6 @@
     "visible": true,
     "urls": [
       "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
-    ]
-  },
-  {
-    "id": "TVCAJUIWEB.br@HD",
-    "name": "TV CAJUI WEB (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.live.br1.jmvstream.com/webtv/tvcajui/playlist/playlist.m3u8",
-      "https://stmv2.srvif.com/tvcajui/tvcajui/playlist.m3u8"
     ]
   },
   {

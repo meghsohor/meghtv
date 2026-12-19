@@ -332,7 +332,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8"
+      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8"
     ]
   },
   {
@@ -716,7 +717,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8"
+      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8"
     ]
   },
   {
@@ -729,7 +731,8 @@
     "visible": true,
     "urls": [
       "https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8",
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8"
+      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8"
     ]
   },
   {
@@ -1468,6 +1471,7 @@
       "http://team-tv.co:81/rai1/index.m3u8",
       "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803",
       "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8",
       "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8"
     ]
   },
@@ -1479,6 +1483,7 @@
     "visible": true,
     "urls": [
       "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
       "http://team-tv.co:81/rai2/index.m3u8"
     ]
   },
@@ -1493,6 +1498,7 @@
       "https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8",
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8",
       "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8",
       "https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8"
     ]
   },
@@ -1568,7 +1574,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8"
+      "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8"
     ]
   },
   {
@@ -3207,7 +3214,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://team-tv.co:81/rai5/index.m3u8"
+      "http://team-tv.co:81/rai5/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8"
     ]
   },
   {
@@ -3218,6 +3226,7 @@
     "visible": true,
     "urls": [
       "http://95.141.36.9:8080/stream/170/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8",
       "http://team-tv.co:81/raipremium/index.m3u8"
     ]
   },
@@ -3522,7 +3531,8 @@
     "visible": true,
     "urls": [
       "http://95.141.36.9:8080/stream/156/index.m3u8",
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8"
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8"
     ]
   },
   {
@@ -3683,6 +3693,228 @@
     "visible": true,
     "urls": [
       "https://vdnwndmsc1-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RaiSport.it@SD",
+    "name": "Rai Sport (1080p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8"
+    ]
+  },
+  {
+    "id": "RaiMovie.it@SD",
+    "name": "Rai Movie (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8"
+    ]
+  },
+  {
+    "id": "K2.it@SD",
+    "name": "K2 (1080p)",
+    "country": "IT",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySerie.it@SD",
+    "name": "Sky Serie (1080p) [Not 24/7]",
+    "country": "IT",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyCrime.it@HD",
+    "name": "Sky Crime (1080p)",
+    "country": "IT",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyArte.it@HD",
+    "name": "Sky Arte (1080p)",
+    "country": "IT",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyCinemaComedy.it@SD",
+    "name": "Sky Cinema Comedy (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyCinemaDrama.it@SD",
+    "name": "Sky Cinema Drama (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyDocumentaries.it@SD",
+    "name": "Sky Documentaries (1080p)",
+    "country": "IT",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyInvestigation.it@SD",
+    "name": "Sky Investigation (1080p) [Not 24/7]",
+    "country": "IT",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila1.it@SD",
+    "name": "Sky Primafila 1 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila2.it@SD",
+    "name": "Sky Primafila 2 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8"
+    ]
+  },
+  {
+    "id": "R101TV.it@SD",
+    "name": "R101 TV (1080p)",
+    "country": "IT",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila4.it@SD",
+    "name": "Sky Primafila 4 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila5.it@SD",
+    "name": "Sky Primafila 5 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila10.it@SD",
+    "name": "Sky Primafila 10 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila16.it@SD",
+    "name": "Sky Primafila 16 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportMax.it@SD",
+    "name": "Sky Sport Max (1080p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportMotoGP.it@SD",
+    "name": "Sky Sport Moto GP (1080p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8"
     ]
   }
 ]

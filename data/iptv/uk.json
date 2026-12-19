@@ -844,15 +844,15 @@
   },
   {
     "id": "BBCNews.uk@UKHD",
-    "name": "BBC News UK HD (1080p)",
+    "name": "BBC News UK HD (720p)",
     "country": "UK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://45.153.96.44:8001",
-      "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8"
+      "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8",
+      "http://45.153.96.44:8001"
     ]
   },
   {
@@ -1191,8 +1191,8 @@
     "visible": true,
     "urls": [
       "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
-      "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8",
-      "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"
+      "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8",
+      "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8"
     ]
   },
   {
@@ -3242,15 +3242,15 @@
   },
   {
     "id": "DAZNF1.uk@Spain",
-    "name": "DAZN F1 (1080p)",
+    "name": "DAZN F1",
     "country": "UK",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8",
-      "https://tvorb.net/ZTV/6918-live.m3u8"
+      "https://tvorb.net/ZTV/6918-live.m3u8",
+      "http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8"
     ]
   },
   {
@@ -3730,6 +3730,76 @@
     "visible": true,
     "urls": [
       "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "RevelationTV.uk@SD",
+    "name": "Revelation TV (720p)",
+    "country": "UK",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TogetherTV.uk@SD",
+    "name": "Together TV [Geo-blocked]",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8"
+    ]
+  },
+  {
+    "id": "AMCEurope.uk@Spain",
+    "name": "AMC Europe Spain (720p)",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "AMCEurope.uk@Poland",
+    "name": "AMC Europe Poland (720p)",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "NewMediaTV.uk@SD",
+    "name": "New Media TV (720p)",
+    "country": "UK",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "PBC.uk@SD",
+    "name": "PBC (720p)",
+    "country": "UK",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://144.21.55.147/live/pbc/index.m3u8"
     ]
   }
 ]

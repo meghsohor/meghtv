@@ -517,7 +517,7 @@
   },
   {
     "id": "ClaroVisionTV.do@SD",
-    "name": "Claro Visión TV (720p)",
+    "name": "Claro Vision TV (720p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "entertainment"
@@ -1288,13 +1288,14 @@
   },
   {
     "id": "LunaTVCanal53.do@SD",
-    "name": "Luna TV Canal 53 (720p)",
+    "name": "Luna TV Canal 53 (1080p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://stream.lunatv.do/hls/prueba.m3u8",
       "https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8"
     ]
   },
@@ -1471,13 +1472,14 @@
   },
   {
     "id": "MontonesTV.do@HD",
-    "name": "Montones TV (720p) [Not 24/7]",
+    "name": "Montones TV (720p)",
     "country": "DO",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
+      "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8",
       "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8",
       "https://lbgo.bozztv.com/ssh101/ssh101/montonestv1/playlist.m3u8"
     ]
@@ -1727,7 +1729,7 @@
   },
   {
     "id": "RTelevision.do@HD",
-    "name": "R Television [Not 24/7]",
+    "name": "R Television (720p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "general"
@@ -1800,13 +1802,14 @@
   },
   {
     "id": "RNN.do@DOS",
-    "name": "RNN DOS (720p) [Not 24/7]",
+    "name": "RNN DOS (1080p)",
     "country": "DO",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.obitv.com.do/canal67.m3u8",
       "https://2-fss-2.streamhoster.com/pl_138/206532-6829912-1/playlist.m3u8"
     ]
   },
@@ -2134,6 +2137,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://canalesdominicanos.live/s.php?c=023&f=stream.m3u8",
       "https://hls.tvabierta.net/hls/023.m3u8",
       "http://190.122.104.210:5080/LiveApp/streams/tfuturo.m3u8"
     ]
@@ -2891,13 +2895,14 @@
   },
   {
     "id": "Teleuniverso.do@SD",
-    "name": "Teleuniverso (720p) [Not 24/7]",
+    "name": "Teleuniverso (480p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://canalesdominicanos.live/s.php?c=029&f=stream.m3u8",
       "https://hls.tvabierta.net/hls/029.m3u8"
     ]
   },

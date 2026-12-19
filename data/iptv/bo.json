@@ -851,15 +851,15 @@
   },
   {
     "id": "PAT.bo@SantaCruz",
-    "name": "PAT (1080p)",
+    "name": "PAT (576p)",
     "country": "BO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://158.172.155.130:8000/play/a0e6/index.m3u8",
-      "http://186.33.57.100:8000/play/a1vm/index.m3u8"
+      "http://186.33.57.100:8000/play/a1vm/index.m3u8",
+      "http://158.172.155.130:8000/play/a0e6/index.m3u8"
     ]
   },
   {
