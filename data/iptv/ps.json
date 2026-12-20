@@ -245,8 +245,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://e.siar.us/live/ozfest.m3u8",
       "https://balance.footballii.ir/hls2/ozfest.m3u8",
+      "https://e.siar.us/live/ozfest.m3u8",
       "https://edge22.358598.ir.cdn.ir/hls2/lapormaswapres.m3u8",
       "https://video11.logicahost.com.br/ozfest/ozfest/playlist.m3u8"
     ]

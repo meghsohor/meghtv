@@ -1887,30 +1887,6 @@
     ]
   },
   {
-    "id": "FilmMania.hu@SD",
-    "name": "Film Mania",
-    "country": "HU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://205.237.104.26:8080/stream/340/index.m3u8"
-    ]
-  },
-  {
-    "id": "ViasatExplore.hu@SD",
-    "name": "Viasat Explore",
-    "country": "HU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://205.237.104.26:8080/stream/345/index.m3u8"
-    ]
-  },
-  {
     "id": "HirTV.hu@SD",
     "name": "Hir TV",
     "country": "HU",
@@ -2028,6 +2004,18 @@
     "visible": true,
     "urls": [
       "http://88.212.7.14/live/music_plus/index.m3u8"
+    ]
+  },
+  {
+    "id": "DunaWorld.hu@HD",
+    "name": "Duna World HD (1080p)",
+    "country": "HU",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
     ]
   }
 ]

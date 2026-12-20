@@ -255,7 +255,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8"
+      "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8"
     ]
   },
   {
@@ -753,13 +754,14 @@
   },
   {
     "id": "NamayeshTV.ir@SD",
-    "name": "Namayesh (1080p)",
+    "name": "Namayesh TV (576p)",
     "country": "IR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
       "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8"
     ]
   },
@@ -800,13 +802,14 @@
   },
   {
     "id": "IRIBOmid.ir@SD",
-    "name": "Omid (1080p)",
+    "name": "IRIB Omid (1082p)",
     "country": "IR",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "https://ncdn.telewebion.ir/omid/live/playlist.m3u8"
     ]
   },
@@ -975,13 +978,14 @@
   },
   {
     "id": "Tamasha.ir@SD",
-    "name": "Tamasha (1080p)",
+    "name": "Tamasha (1082p)",
     "country": "IR",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8"
     ]
   },

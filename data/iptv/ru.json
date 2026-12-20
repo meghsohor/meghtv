@@ -1917,14 +1917,14 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/RTHD/index.m3u8",
       "http://168.196.127.137:6001/play/a0a9/index.m3u8",
       "https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8",
       "https://streaming.thestream.cyou/live/46.m3u8",
       "https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8",
       "https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8",
       "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8",
-      "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8"
+      "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8",
+      "http://15.204.246.24:8080/RTHD/index.m3u8"
     ]
   },
   {
@@ -7027,16 +7027,6 @@
     "visible": true,
     "urls": [
       "https://live.antenna-tv.com/vesterny/index.m3u8"
-    ]
-  },
-  {
-    "id": "TimelessDiziChannel.ru@SD",
-    "name": "Timeless Dizi Channel",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://allinonereborn2.online/xc/index.php?id=293310"
     ]
   },
   {

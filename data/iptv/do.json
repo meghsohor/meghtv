@@ -1295,6 +1295,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
       "https://stream.lunatv.do/hls/prueba.m3u8",
       "https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8"
     ]
@@ -1308,6 +1309,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://video.udwn.net:19360/luzdivinatv/luzdivinatv.m3u8",
       "https://streamtv.wnetwork.app/luzdivinatv.m3u8",
       "https://tv.wracanal10.com:3776/live/luzdivinatvlive.m3u8"
     ]
@@ -1639,6 +1641,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://5790d294af2dc.streamlock.net/oxitv/live/playlist.m3u8",
       "https://streamunoapp.com:3520/live/oxitvcanal36live.m3u8"
     ]
   },
@@ -2797,13 +2800,14 @@
   },
   {
     "id": "TelemediosCanal8.do@SD",
-    "name": "Telemedios Canal 8 (1080p) [Not 24/7]",
+    "name": "Telemedios Canal 8 (720p) [Not 24/7]",
     "country": "DO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://canalesdominicanos.live/s.php?c=008&f=stream.m3u8",
       "https://hls.tvabierta.net/hls/008.m3u8"
     ]
   },
@@ -3058,6 +3062,30 @@
     "visible": true,
     "urls": [
       "https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CutupuTV.do@HD",
+    "name": "Cutupu TV (720p) [Not 24/7]",
+    "country": "DO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.hiesoft.net/memfs/8607424b-0de3-487c-852a-61bcf8136701.m3u8"
+    ]
+  },
+  {
+    "id": "Telesantodomingo.do@SD",
+    "name": "Telesantodomingo (720p) [Not 24/7]",
+    "country": "DO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://vdopanel.jlahozconsulting.com:3769/live/santodomingolive.m3u8"
     ]
   }
 ]

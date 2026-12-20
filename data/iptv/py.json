@@ -770,18 +770,6 @@
     ]
   },
   {
-    "id": "Educanal.py@SD",
-    "name": "Educanal (1080p)",
-    "country": "PY",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "http://190.128.214.97:64333/play/a011/index.m3u8"
-    ]
-  },
-  {
     "id": "5DiasTV.py@SD",
     "name": "5Dias TV",
     "country": "PY",

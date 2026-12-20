@@ -3239,13 +3239,14 @@
   },
   {
     "id": "VSeries.se@SD",
-    "name": "V Series",
+    "name": "V Series (1080p)",
     "country": "SE",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8",
       "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771"
     ]
   },
@@ -3315,6 +3316,156 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8"
+    ]
+  },
+  {
+    "id": "NationalGeographic.se@SD",
+    "name": "National Geographic (1080p)",
+    "country": "SE",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4.se@SD",
+    "name": "TV4 (720p)",
+    "country": "SE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Film.se@SD",
+    "name": "TV4 Film (720p)",
+    "country": "SE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Guld.se@SD",
+    "name": "TV4 Guld (720p)",
+    "country": "SE",
+    "categories": [
+      "classic"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Hockey.se@SD",
+    "name": "TV4 Hockey (720p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_hockey/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Motor.se@SD",
+    "name": "TV4 Motor (720p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_motor/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Sportkanalen.se@SD",
+    "name": "TV4 Sportkanalen",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Tennis.se@SD",
+    "name": "TV4 Tennis (1080p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
+  },
+  {
+    "id": "Sjuan.se@SD",
+    "name": "Sjuan (720p)",
+    "country": "SE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/sjuan/index.m3u8"
+    ]
+  },
+  {
+    "id": "SFkanalen.se@SD",
+    "name": "SF-kanalen (1080p)",
+    "country": "SE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/sf_kanalen/index.m3u8"
+    ]
+  },
+  {
+    "id": "VFilmHits.se@SD",
+    "name": "V Film Hits (1080p)",
+    "country": "SE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8"
+    ]
+  },
+  {
+    "id": "VFilmPremiere.se@SD",
+    "name": "V Film Premiere (540p)",
+    "country": "SE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_premiere/index.m3u8"
+    ]
+  },
+  {
+    "id": "TV4Fakta.se@SD",
+    "name": "TV4 Fakta (1080p)",
+    "country": "SE",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8"
     ]
   }
 ]

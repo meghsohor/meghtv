@@ -48,5 +48,65 @@
     "urls": [
       "https://tv.elyssatv.com/live/master.m3u8"
     ]
+  },
+  {
+    "id": "HannibalTV.tn@SD",
+    "name": "Hannibal TV (720p)",
+    "country": "TN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8"
+    ]
+  },
+  {
+    "id": "TunisnaTV.tn@SD",
+    "name": "Tunisna TV (576p)",
+    "country": "TN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8"
+    ]
+  },
+  {
+    "id": "ElhiwarEttounsiTV.tn@SD",
+    "name": "Elhiwar Ettounsi TV (720p)",
+    "country": "TN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8"
+    ]
+  },
+  {
+    "id": "TelvzaTV.tn@SD",
+    "name": "Telvza TV (720p)",
+    "country": "TN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8"
+    ]
+  },
+  {
+    "id": "AttessiaTV.tn@SD",
+    "name": "Attessia TV (576p)",
+    "country": "TN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8"
+    ]
   }
 ]

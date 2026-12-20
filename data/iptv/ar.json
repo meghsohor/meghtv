@@ -1091,10 +1091,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/FilmArtsHD/index.m3u8",
       "http://200.115.120.1:8000/play/ca131/index.m3u8",
       "http://45.228.234.9:8000/play/a06g/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8",
+      "http://15.204.246.24:8080/FilmArtsHD/index.m3u8"
     ]
   },
   {
@@ -2075,18 +2075,6 @@
     ]
   },
   {
-    "id": "RockPop.ar@SD",
-    "name": "Rock & Pop (1080p)",
-    "country": "AR",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://190.128.214.97:64333/play/a032/index.m3u8"
-    ]
-  },
-  {
     "id": "LAMIL35TV.ar@SD",
     "name": "LAMIL35 TV (720p)",
     "country": "AR",
@@ -2098,19 +2086,6 @@
     "visible": true,
     "urls": [
       "https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Aunar.ar@SD",
-    "name": "Aunar (1080p)",
-    "country": "AR",
-    "categories": [
-      "culture",
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "http://190.128.214.97:64333/play/a057/index.m3u8"
     ]
   },
   {
@@ -2147,6 +2122,7 @@
     "visible": true,
     "urls": [
       "http://45.171.64.30:6060/play/a04n/index.m3u8",
+      "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8",
       "https://cdnbarinas.tvzamora.com/space/index.m3u8"
     ]
   },
@@ -2161,18 +2137,6 @@
     "urls": [
       "http://138.59.227.20:8000/play/a085/index.m3u8",
       "http://158.172.155.130:8000/play/a09x/index.m3u8"
-    ]
-  },
-  {
-    "id": "TelevisionPublica.ar@SD",
-    "name": "Television Publica (1080p)",
-    "country": "AR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://190.128.214.97:64333/play/a008/index.m3u8"
     ]
   },
   {
@@ -2511,6 +2475,16 @@
     "visible": true,
     "urls": [
       "http://200.50.155.180:8010/play/a0h12/index.m3u8"
+    ]
+  },
+  {
+    "id": "Space.ar@Alternate",
+    "name": "Space Alternate (1080p)",
+    "country": "AR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://cdnbarinas.tvzamora.com/space/index.m3u8"
     ]
   }
 ]

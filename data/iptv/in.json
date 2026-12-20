@@ -2274,18 +2274,6 @@
     ]
   },
   {
-    "id": "KalikaTV.in@SD",
-    "name": "Kalika TV (576p)",
-    "country": "IN",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://server.applelive.in/kalikatv/kalikatv.m3u8"
-    ]
-  },
-  {
     "id": "KalingaTV.in@SD",
     "name": "Kalinga TV (720p)",
     "country": "IN",
@@ -2811,7 +2799,8 @@
       "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "https://samitaorigin.tangotv.in/NDTVINDIA/SAMITAORIGIN/index.m3u8",
       "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8",
-      "http://58.147.140.106:8000/play/a0fn/index.m3u8"
+      "http://58.147.140.106:8000/play/a0fn/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8"
     ]
   },
   {
@@ -3192,12 +3181,12 @@
     "urls": [
       "https://stream.ottlive.co.in/news24/index.m3u8",
       "https://vidcdn.vidgyor.com/news24-origin/liveabr/playlist.m3u8",
-      "http://tvsen5.aynascope.net/News24/index.m3u8",
       "https://cdn.pishow.tv/ott/live/253/master.m3u8",
       "https://fta.ektv.in/live/95/95_0.m3u8",
       "https://mumt01.tangotv.in/O5aw8Zn3NEWS24/index.m3u8",
       "https://streams.tangotv.in/NEWS24/ORIGIN/index.m3u8",
-      "https://tvsen5.aynaott.com/News24/index.m3u8"
+      "https://tvsen5.aynaott.com/News24/index.m3u8",
+      "http://tvsen5.aynascope.net/News24/index.m3u8"
     ]
   },
   {
@@ -5105,19 +5094,6 @@
     ]
   },
   {
-    "id": "WOWKidz.in@Hindi",
-    "name": "WOW Kidz (720p)",
-    "country": "IN",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    ]
-  },
-  {
     "id": "YRFMusic.in@SD",
     "name": "YRF Music (1080p)",
     "country": "IN",
@@ -6735,44 +6711,6 @@
     ]
   },
   {
-    "id": "WOWKidz.in@Telugu",
-    "name": "WOW Kidz (720p)",
-    "country": "IN",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    ]
-  },
-  {
-    "id": "WOWKidz.in@Tamil",
-    "name": "WOW Kidz Tamil (720p)",
-    "country": "IN",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
-    ]
-  },
-  {
-    "id": "WinTV.in@SD",
-    "name": "Win TV (576p)",
-    "country": "IN",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://mumt06.tangotv.in/qYyB8fXVWINTV/index.m3u8",
-      "https://mumbai-edge.smartplaytv.in/WINTV/index.m3u8",
-      "http://51.75.127.199:3141/wintv/index.m3u8"
-    ]
-  },
-  {
     "id": "SamacharPlus24x7.in@SD",
     "name": "Samachar Plus 24x7 (576p)",
     "country": "IN",
@@ -7157,24 +7095,6 @@
     "visible": true,
     "urls": [
       "https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8"
-    ]
-  },
-  {
-    "id": "Nickelodeon.in@SD",
-    "name": "Nickelodeon",
-    "country": "IN",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://103.148.210.190:8000/play/a0zu",
-      "http://103.135.253.32:8080/NICK/index.m3u8",
-      "http://103.185.24.134:3001/NICK/index.m3u8",
-      "http://202.70.146.135:8000/play/a04c/index.m3u8",
-      "http://dksmedia.tv/play/live.php?extension=ts&mac=00:1A:79:B6:60:3D&play_token=8FNt7g9GJ5&stream=1752848",
-      "http://dksmedia.tv/play/live.php?mac=00:1A:79:B6:60:3D&stream=1752848&extension=ts&play_token=8FNt7g9GJ5",
-      "http://51.75.127.199:3141/nickbangla/index.m3u8"
     ]
   },
   {
@@ -10134,19 +10054,6 @@
     ]
   },
   {
-    "id": "JalshaMovies.in@SD",
-    "name": "Jalsha Movies (1080p)",
-    "country": "IN",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8",
-      "https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8"
-    ]
-  },
-  {
     "id": "TV7National.in@SD",
     "name": "TV7 National (1080p)",
     "country": "IN",
@@ -11372,6 +11279,18 @@
     "visible": true,
     "urls": [
       "http://58.147.140.106:8000/play/a0bi/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryScience.in@SD",
+    "name": "Discovery Science (576p)",
+    "country": "IN",
+    "categories": [
+      "science"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
     ]
   }
 ]

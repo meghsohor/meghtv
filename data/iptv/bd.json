@@ -21,8 +21,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://tvsen5.aynascope.net/atnbangla/index.m3u8",
-      "https://tvsen5.aynaott.com/atnbangla/index.m3u8"
+      "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
+      "http://tvsen5.aynascope.net/atnbangla/index.m3u8"
     ]
   },
   {
@@ -144,8 +144,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://tvsen5.aynascope.net/maasrangatv/index.m3u8",
-      "https://tvsen5.aynaott.com/maasrangatv/index.m3u8"
+      "https://tvsen5.aynaott.com/maasrangatv/index.m3u8",
+      "http://tvsen5.aynascope.net/maasrangatv/index.m3u8"
     ]
   },
   {
@@ -229,10 +229,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://tvsen5.aynascope.net/RtvHD/index.m3u8",
       "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
       "https://tvsen5.aynaott.com/RtvHD/index.m3u8",
-      "http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8"
+      "http://tvn3.chowdhury-shaheb.com/rtv/index.m3u8",
+      "http://tvsen5.aynascope.net/RtvHD/index.m3u8"
     ]
   },
   {

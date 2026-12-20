@@ -3027,6 +3027,7 @@
     "visible": true,
     "urls": [
       "http://185.227.34.104/stream/117/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F30393892159798f5cebb7c",
       "https://hostemea1236.s.gy/italia/nikc/23/32/93/locos.m3u8",
       "https://zg9mhld.s.gy/HD-NICK-IT.ts"
@@ -3146,7 +3147,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8"
+      "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8"
     ]
   },
   {
@@ -3915,6 +3917,55 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyPrimafila18.it@SD",
+    "name": "Sky Primafila 18 (1080p)",
+    "country": "IT",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportTennis.it@SD",
+    "name": "Sky Sport Tennis (1080p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportUno.it@SD",
+    "name": "Sky Sport Uno (1080p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZonaDAZN.it@SD",
+    "name": "Zona DAZN (1080p)",
+    "country": "IT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8"
     ]
   }
 ]

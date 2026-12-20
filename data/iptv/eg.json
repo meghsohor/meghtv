@@ -313,5 +313,29 @@
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8"
     ]
+  },
+  {
+    "id": "MixBelAraby.eg@SD",
+    "name": "Mix Bel Araby (720p)",
+    "country": "EG",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8"
+    ]
+  },
+  {
+    "id": "MixOne.eg@SD",
+    "name": "Mix One (576p)",
+    "country": "EG",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8"
+    ]
   }
 ]

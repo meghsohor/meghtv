@@ -698,7 +698,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://video.ejeserver.com/live/mcitelevision.m3u8"
+      "https://video.ejeserver.com/live/mcitelevision.m3u8",
+      "https://co.ejeserver.com/live/mcitelevision.m3u8"
     ]
   },
   {

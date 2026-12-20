@@ -201,18 +201,6 @@
     ]
   },
   {
-    "id": "NationalGeographic.dk@SD",
-    "name": "National Geographic",
-    "country": "DK",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150"
-    ]
-  },
-  {
     "id": "Canal9.dk@SD",
     "name": "Canal 9",
     "country": "DK",

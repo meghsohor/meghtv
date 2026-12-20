@@ -43,7 +43,8 @@
       "https://nrk-live-no.akamaized.net/nrk1_dk2/muxed.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1_dk7/muxed.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1_dk9/muxed.m3u8",
-      "https://nrk-live-no.akamaized.net/nrk1_dk6/muxed.m3u8"
+      "https://nrk-live-no.akamaized.net/nrk1_dk6/muxed.m3u8",
+      "http://edge01.cdn.omxx.net/live/no/no/unit/nrk_1_hd/index.m3u8"
     ]
   },
   {
@@ -55,7 +56,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8"
+      "https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8",
+      "http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8"
     ]
   },
   {
@@ -128,6 +130,40 @@
     "visible": true,
     "urls": [
       "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485"
+    ]
+  },
+  {
+    "id": "DiscoveryChannel.no@SD",
+    "name": "Discovery Channel (1080p)",
+    "country": "NO",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/no/no/discovery/discovery_channel_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "FEM.no@SD",
+    "name": "FEM (1080p)",
+    "country": "NO",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/no/no/unit/fem/index.m3u8"
+    ]
+  },
+  {
+    "id": "TVNorge.no@SD",
+    "name": "TVNorge (1080p)",
+    "country": "NO",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8"
     ]
   }
 ]

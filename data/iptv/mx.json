@@ -184,7 +184,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8"
+      "https://cablered.iptvperu.tv:1936/cablered/bitme_new/playlist.m3u8",
+      "https://streaming.onnethn.com/BITME/playlist.m3u8"
     ]
   },
   {
@@ -589,6 +590,7 @@
       "http://45.5.57.58:8000/play/a07n/index.m3u8",
       "http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8",
       "https://cdnbarinas.tvzamora.com/distritocomedia/index.m3u8",
+      "https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8",
       "http://190.61.47.54:8000/play/a028/index.m3u8",
       "http://181.119.66.28:8081/DISTRITO-COMEDIA/index.m3u8"
     ]
@@ -1708,7 +1710,8 @@
       "http://168.196.127.137:6001/play/a08o/index.m3u8",
       "http://200.115.120.1:8000/play/ca129/index.m3u8",
       "http://206.135.11.174:8010/play/a0lq/index.m3u8",
-      "http://200.115.96.61:9090/play/a0i5/index.m3u8"
+      "http://200.115.96.61:9090/play/a0i5/index.m3u8",
+      "https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8"
     ]
   },
   {
@@ -2246,6 +2249,18 @@
     "visible": true,
     "urls": [
       "https://streaming.onnethn.com/SONY_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "History.mx@SD",
+    "name": "History (720p)",
+    "country": "MX",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
     ]
   }
 ]

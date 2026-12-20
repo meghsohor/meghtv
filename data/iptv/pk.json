@@ -627,8 +627,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://tvsen7.aynascope.net/MadaniTV/index.m3u8",
-      "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8"
+      "https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8",
+      "http://tvsen7.aynascope.net/MadaniTV/index.m3u8"
     ]
   },
   {

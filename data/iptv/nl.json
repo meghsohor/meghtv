@@ -1867,15 +1867,15 @@
   },
   {
     "id": "FightBox.nl@Poland",
-    "name": "FightBox Poland (576i)",
+    "name": "FightBox Poland (576p)",
     "country": "NL",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://92.114.85.87:8003/play/a00b/index.m3u8",
-      "http://205.237.104.26:8080/stream/356/index.m3u8"
+      "http://205.237.104.26:8080/stream/356/index.m3u8",
+      "http://92.114.85.87:8003/play/a00b/index.m3u8"
     ]
   },
   {
@@ -1901,18 +1901,6 @@
     "visible": true,
     "urls": [
       "http://185.77.12.179:9981/stream/channelid/788918401?profile=pass"
-    ]
-  },
-  {
-    "id": "CanalPlusActionEurope.nl@Magyar",
-    "name": "Canal+ Action Europe Magyar",
-    "country": "NL",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://193.33.39.108:9016/play/a02n"
     ]
   },
   {

@@ -495,42 +495,6 @@
     ]
   },
   {
-    "id": "Nickelodeon.il@SD",
-    "name": "Nickelodeon",
-    "country": "IL",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://allinonereborn2.online/xc/index.php?id=260737"
-    ]
-  },
-  {
-    "id": "NickJr.il@SD",
-    "name": "Nick Jr.",
-    "country": "IL",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://allinonereborn2.online/xc/index.php?id=260738"
-    ]
-  },
-  {
-    "id": "TeenNick.il@SD",
-    "name": "TeenNick",
-    "country": "IL",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://allinonereborn2.online/xc/index.php?id=812449"
-    ]
-  },
-  {
     "id": "APlusKids.il@SD",
     "name": "A+ Kids",
     "country": "IL",

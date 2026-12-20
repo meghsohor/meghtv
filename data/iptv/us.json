@@ -7127,9 +7127,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://15.204.246.24:8080/AMCHD/index.m3u8",
       "http://138.121.15.230:9002/AMC/index.m3u8",
-      "https://cdnbarinas.tvzamora.com/amc/index.m3u8"
+      "https://cdnbarinas.tvzamora.com/amc/index.m3u8",
+      "http://15.204.246.24:8080/AMCHD/index.m3u8"
     ]
   },
   {
@@ -7754,7 +7754,9 @@
     "id": "Bounce.us@SD",
     "name": "Bounce (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "entertainment"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_BOUNCE/index.m3u8"
@@ -8650,18 +8652,18 @@
   },
   {
     "id": "DisneyJunior.us@East",
-    "name": "Disney Junior (480p)",
+    "name": "Disney Junior (720p) [Not 24/7]",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
+      "http://212.5.144.156/disneyjr/index.m3u8",
       "http://tvsen5.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disneyjr/index.m3u8",
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
-      "http://212.5.144.156/disneyjr/index.m3u8",
       "https://directv-iptv-player.vercel.app/api/stream?url=http://212.5.144.156:8080/disneyjr/tracks-v1a1/mono.m3u8",
       "https://tvnow.hostless.app/disney-junior.m3u8",
       "https://directv-iptv-player.vercel.app/api/stream?url=http%3A%2F%2F212.5.144.156%3A8080%2Fdisneyjr%2Ftracks-v1a1%2Fmono.m3u8"
@@ -9823,7 +9825,9 @@
     "id": "UniMas.us@KFTRDT",
     "name": "KFTR-DT1 (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8"
@@ -10056,7 +10060,9 @@
     "id": "UniMas.us@KUVNDT",
     "name": "KUVN-DT1 (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8"
@@ -10107,8 +10113,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://tvsen7.aynascope.net/laff/index.m3u8",
-      "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8"
+      "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8",
+      "http://tvsen7.aynascope.net/laff/index.m3u8"
     ]
   },
   {
@@ -11388,6 +11394,7 @@
       "http://45.224.97.181:9999/Pasiones/index.m3u8",
       "http://190.93.224.42/PASIONES/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/pasiones/chunks.m3u8",
+      "https://streaming.onnethn.com/PASIONES/playlist.m3u8",
       "http://45.173.231.22:8000/play/a06n/index.m3u8",
       "http://190.60.55.141:9083/play/a0ni/index.m3u8"
     ]
@@ -11724,7 +11731,9 @@
     "id": "Revolt.us@SD",
     "name": "Revolt (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "music"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_REVOLT/index.m3u8"
@@ -11762,7 +11771,9 @@
     "id": "RFDTV.us@SD",
     "name": "RFD-TV",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "lifestyle"
+    ],
     "visible": true,
     "urls": [
       "https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8"
@@ -11808,7 +11819,9 @@
     "id": "RVTV.us@HD",
     "name": "RVTV (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "shop"
+    ],
     "visible": true,
     "urls": [
       "https://rvtv-on-freecast.b-cdn.net/RVTV-on-Freecast/index.m3u8",
@@ -12385,7 +12398,9 @@
     "id": "TCT.us@SD",
     "name": "TCT (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8",
@@ -13133,7 +13148,9 @@
     "id": "UniMas.us@Mountain",
     "name": "UniMas Mountain (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://168.228.44.241:9997/play/a09e/index.m3u8"
@@ -13495,7 +13512,9 @@
     "id": "UniMas.us@WFUTDT",
     "name": "WFUT-DT1 (720p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8"
@@ -13617,10 +13636,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://tvsen5.aynascope.net/willowhd/index.m3u8",
-      "http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8",
       "https://tvsen5.aynaott.com/willowhd/index.m3u8",
-      "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8"
+      "https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8",
+      "http://tvsen5.aynascope.net/willowhd/index.m3u8",
+      "http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8"
     ]
   },
   {
@@ -13927,7 +13946,9 @@
     "id": "UniMas.us@WXTVDT",
     "name": "WXTV-DT1 (1080p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8"
@@ -13967,7 +13988,9 @@
     "id": "YesNetwork.us@SD",
     "name": "Yes Network (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "sports"
+    ],
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8"
@@ -15593,7 +15616,10 @@
     "id": "BYUTV.us@SD",
     "name": "BYU TV (1080p) [Geo-blocked]",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "family",
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8",
@@ -15923,7 +15949,9 @@
     "id": "PursuitChannel.us@SD",
     "name": "Pursuit Channel (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "outdoor"
+    ],
     "visible": true,
     "urls": [
       "https://a-cdn.klowdtv.com/live3/pursuit_720p/playlist.m3u8"
@@ -17850,7 +17878,9 @@
     "id": "WorldHarvestTV.us@SD",
     "name": "World Harvest TV (360p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "religious"
+    ],
     "visible": true,
     "urls": [
       "https://597865f6e4114.streamlock.net/live/leseaorigin.stream/playlist.m3u8"
@@ -22890,7 +22920,8 @@
     "urls": [
       "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8",
       "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
-      "http://200.50.155.180:8010/play/animal/index.m3u8"
+      "http://200.50.155.180:8010/play/animal/index.m3u8",
+      "https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8"
     ]
   },
   {
@@ -23123,18 +23154,6 @@
     "urls": [
       "http://168.196.127.137:6001/play/a09v/index.m3u8",
       "https://cdnbarinas.tvzamora.com/food_network/index.m3u8"
-    ]
-  },
-  {
-    "id": "AnimalPlanetLatinAmerica.us@SD",
-    "name": "Animal Planet Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://190.128.214.97:64333/play/a01n/index.m3u8"
     ]
   },
   {
@@ -23479,15 +23498,15 @@
   },
   {
     "id": "ESPN.us@SD",
-    "name": "ESPN (432p)",
+    "name": "ESPN (720p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://tvsen7.aynascope.net/espn/index.m3u8",
       "http://212.5.144.156:8080/espn/index.m3u8",
+      "http://tvsen7.aynascope.net/espn/index.m3u8",
       "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
     ]
   },
@@ -24171,7 +24190,9 @@
     "id": "TheGrioTV.us@SD",
     "name": "TheGrio (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "entertainment"
+    ],
     "visible": true,
     "urls": [
       "https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8"
@@ -24721,13 +24742,14 @@
   },
   {
     "id": "Nickelodeon.us@East",
-    "name": "Nickelodeon",
+    "name": "Nickelodeon (1080p)",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
       "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
       "https://tvnow.hostless.app/nickelodeon.m3u8"
     ]
@@ -24736,7 +24758,9 @@
     "id": "TheGrioTV.us@FAST",
     "name": "TheGrio TV FAST (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "entertainment"
+    ],
     "visible": true,
     "urls": [
       "https://blacknewschannel-vizio.amagi.tv/playlist.m3u8",
@@ -26522,6 +26546,101 @@
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryScience.us@SD",
+    "name": "Discovery Science (1080p)",
+    "country": "US",
+    "categories": [
+      "science"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
+    ]
+  },
+  {
+    "id": "BBCAmerica.us@East",
+    "name": "BBC America (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8"
+    ]
+  },
+  {
+    "id": "ESPNDeportes.us@SD",
+    "name": "ESPN Deportes (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://168.228.194.242:48002/play/a0of/index.m3u8"
+    ]
+  },
+  {
+    "id": "ACCNetwork.us@SD",
+    "name": "ACC Network (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.106:8080/USA_ACCN/index.m3u8"
+    ]
+  },
+  {
+    "id": "CartoonitoLatinAmerica.us@Mexico",
+    "name": "Cartoonito Latin America Mexico (720p)",
+    "country": "US",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/CARTOONITO/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "UniversalTVLatinAmerica.us@Mexico",
+    "name": "Universal TV Latin America Mexico (720p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "HolaTVLatinAmerica.us@Panregional",
+    "name": "Hola! TV Latin America (720p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/HOLA_TV/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "TLCLatinAmerica.us@Mexico",
+    "name": "TLC Latin America Mexico (720p)",
+    "country": "US",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/TLC/playlist.m3u8"
     ]
   }
 ]
