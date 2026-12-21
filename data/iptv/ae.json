@@ -780,5 +780,30 @@
     "urls": [
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8"
     ]
+  },
+  {
+    "id": "MBC2.ae@SD",
+    "name": "MBC 2 (1080p)",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://185.9.2.18/chid_375/index.m3u8"
+    ]
+  },
+  {
+    "id": "MBCAction.ae@SD",
+    "name": "MBC Action (1080p)",
+    "country": "AE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://185.9.2.18/chid_378/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8"
+    ]
   }
 ]

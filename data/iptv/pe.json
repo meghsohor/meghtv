@@ -375,6 +375,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8",
       "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
     ]
   },
@@ -1098,7 +1099,8 @@
     "visible": true,
     "urls": [
       "http://187.102.210.46/NATIVATV/index.m3u8",
-      "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8"
+      "https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8",
+      "http://190.93.224.42/NATIVA-TV/index.m3u8"
     ]
   },
   {

@@ -157,5 +157,17 @@
     "urls": [
       "https://tv.daabaaru.bj/hls/live.m3u8"
     ]
+  },
+  {
+    "id": "ORTBTV.bj@SD",
+    "name": "ORTB TV (1080i)",
+    "country": "BJ",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8"
+    ]
   }
 ]

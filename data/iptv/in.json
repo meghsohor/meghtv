@@ -2843,6 +2843,7 @@
     "visible": false,
     "urls": [
       "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8",
+      "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8",
       "https://cdn.pishow.tv/ott/live/1287/master.m3u8"
     ]
   },
@@ -8088,6 +8089,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8",
       "https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8",
       "https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8",
       "https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8",
@@ -11291,6 +11293,19 @@
     "visible": true,
     "urls": [
       "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+    ]
+  },
+  {
+    "id": "IndiaTVAapKiAdalat.in@HD",
+    "name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
+    "country": "IN",
+    "categories": [
+      "documentary",
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8"
     ]
   }
 ]

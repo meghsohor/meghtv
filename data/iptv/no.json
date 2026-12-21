@@ -165,5 +165,17 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/no/no/unit/tv_norge_hd/index.m3u8"
     ]
+  },
+  {
+    "id": "Nickelodeon.no@SD",
+    "name": "Nickelodeon (720p)",
+    "country": "NO",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/no/no/nickelodeon/nickelodeon_hd/index.m3u8"
+    ]
   }
 ]

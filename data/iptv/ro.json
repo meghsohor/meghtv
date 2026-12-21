@@ -1094,13 +1094,14 @@
   },
   {
     "id": "ProCinema.ro@SD",
-    "name": "Pro Cinema (480p)",
+    "name": "Pro Cinema (576i)",
     "country": "RO",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
       "https://live.colatvromania.com/procinema/manifest",
       "https://dokagents.site/live/procinema/mono.m3u8",
       "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-procinema/live_fullhd?offsetSeconds=0",
@@ -1982,6 +1983,7 @@
     "visible": true,
     "urls": [
       "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+      "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
@@ -2074,18 +2076,6 @@
     "urls": [
       "http://92.83.151.161:8808/play/a046/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm"
-    ]
-  },
-  {
-    "id": "DigiSport3.ro@SD",
-    "name": "Digi Sport 3 (576i)",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm"
     ]
   },
   {
@@ -2746,6 +2736,18 @@
     "visible": true,
     "urls": [
       "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "PrimaSport5.ro@HD",
+    "name": "Prima Sport 5 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
     ]
   }
 ]

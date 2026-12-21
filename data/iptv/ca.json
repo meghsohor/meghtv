@@ -2050,19 +2050,6 @@
     ]
   },
   {
-    "id": "TSN4.ca@SD",
-    "name": "TSN4 (720p)",
-    "country": "CA",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://109.104.153.220/TSN-4/index.m3u8",
-      "http://109.104.153.220:80/TSN-4/index.m3u8"
-    ]
-  },
-  {
     "id": "LoveNature.ca@Czechia",
     "name": "Love Nature Czechia",
     "country": "CA",
@@ -2120,6 +2107,18 @@
     "visible": true,
     "urls": [
       "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8"
+    ]
+  },
+  {
+    "id": "StingrayAlternative.ca@SD",
+    "name": "Stingray Alternative (1080p)",
+    "country": "CA",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
     ]
   }
 ]

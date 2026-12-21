@@ -276,5 +276,40 @@
     "urls": [
       "https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8"
     ]
+  },
+  {
+    "id": "MTV3.fi@HD",
+    "name": "MTV3 (720p)",
+    "country": "FI",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live-fi.tvkaista.net/mtv3/live.m3u8",
+      "http://195.222.7.17:8002/ch352"
+    ]
+  },
+  {
+    "id": "MTVAva.fi@HD",
+    "name": "MTV Ava (720p)",
+    "country": "FI",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live-fi.tvkaista.net/ava/live.m3u8"
+    ]
+  },
+  {
+    "id": "MTVSub.fi@HD",
+    "name": "MTV Sub (720p)",
+    "country": "FI",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://live-fi.tvkaista.net/sub/live.m3u8"
+    ]
   }
 ]

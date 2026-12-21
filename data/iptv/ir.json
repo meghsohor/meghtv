@@ -1385,5 +1385,25 @@
     "urls": [
       "https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202"
     ]
+  },
+  {
+    "id": "DejTV.ir@SD",
+    "name": "Dej TV",
+    "country": "IR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://rdejhls.wns.live/hls/stream.m3u8"
+    ]
+  },
+  {
+    "id": "ZedTV.ir@SD",
+    "name": "Zed TV",
+    "country": "IR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://zedhls.wns.live/hls/stream.m3u8"
+    ]
   }
 ]

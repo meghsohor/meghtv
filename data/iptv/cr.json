@@ -279,6 +279,7 @@
       "https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8",
       "http://177.234.247.66:9975/Enlace/index.m3u8",
       "http://186.33.57.100:8000/play/a15t/index.m3u8",
+      "https://streaming.onnethn.com/ENLACE/playlist.m3u8",
       "http://187.102.208.209:8000/play/a0ae/index.m3u8"
     ]
   },
@@ -321,15 +322,15 @@
   },
   {
     "id": "FUTV.cr@SD",
-    "name": "FUTV (1080p)",
+    "name": "FUTV (720p)",
     "country": "CR",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://45.228.234.9:8000/play/a06o/index.m3u8",
       "http://186.33.57.100:8000/play/a179/index.m3u8",
+      "http://45.228.234.9:8000/play/a06o/index.m3u8",
       "http://190.61.90.17:40000/play/a03v/index.m3u8"
     ]
   },

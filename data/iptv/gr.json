@@ -877,5 +877,15 @@
     "urls": [
       "https://av.hellasnet.tv/rst/alf/index.m3u8"
     ]
+  },
+  {
+    "id": "ZouglaTV.gr@SD",
+    "name": "Zougla TV (720p)",
+    "country": "GR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
+    ]
   }
 ]

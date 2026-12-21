@@ -386,7 +386,8 @@
     "urls": [
       "https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8",
       "https://amg00378-mavtv-amg00378c2-samsung-nz-1791.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungnz/playlist.m3u8",
-      "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8"
+      "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8",
+      "http://23.237.104.106:8080/USA_MAV_TV/index.m3u8"
     ]
   },
   {
@@ -3402,6 +3403,7 @@
     "visible": true,
     "urls": [
       "https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8",
+      "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
       "https://amg01269-amg01269c1-firetv-us-5377.playouts.now.amagi.tv/playlist.m3u8",
       "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8",
       "https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg01269-willowtvfast-willowplus-distrotvus/playlist.m3u8",
@@ -8652,15 +8654,15 @@
   },
   {
     "id": "DisneyJunior.us@East",
-    "name": "Disney Junior (720p) [Not 24/7]",
+    "name": "Disney Junior (576p) [Geo-blocked]",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
       "http://212.5.144.156/disneyjr/index.m3u8",
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
       "http://tvsen5.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disneyjr/index.m3u8",
@@ -9410,7 +9412,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://212.5.144.156:8080/history/index.m3u8"
+      "http://212.5.144.156:8080/history/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8"
     ]
   },
   {
@@ -10534,13 +10537,14 @@
   },
   {
     "id": "MohabatTV.us@SD",
-    "name": "Mohabat TV (540p)",
+    "name": "Mohabat TV",
     "country": "US",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://mohabathls.wns.live/hls/stream.m3u8",
       "http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8"
     ]
   },
@@ -11077,6 +11081,7 @@
     "visible": true,
     "urls": [
       "http://212.5.144.156:8080/nickjr/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8",
       "http://tvsen7.aynascope.net/nickjr/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMjkiLCJjaGFpbiI6InIyIiwidHMiOjE3OTU1Mzc2NjY0OTZ9",
       "https://tvnow.hostless.app/nick-jr.m3u8"
@@ -11395,6 +11400,7 @@
       "http://190.93.224.42/PASIONES/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/pasiones/chunks.m3u8",
       "https://streaming.onnethn.com/PASIONES/playlist.m3u8",
+      "http://190.121.140.222:8081/PASIONES/index.m3u8",
       "http://45.173.231.22:8000/play/a06n/index.m3u8",
       "http://190.60.55.141:9083/play/a0ni/index.m3u8"
     ]
@@ -11694,6 +11700,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8",
       "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
       "http://23.237.104.106:8080/USA_REELZ/index.m3u8"
     ]
@@ -12233,7 +12240,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8"
+      "http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8"
     ]
   },
   {
@@ -13993,7 +14001,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8"
+      "http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/yes_network/index.m3u8"
     ]
   },
   {
@@ -14226,7 +14235,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8"
+      "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8"
     ]
   },
   {
@@ -14653,7 +14663,8 @@
     "urls": [
       "http://181.78.8.199:8000/play/a0cu/index.m3u8",
       "https://cdnbarinas.tvzamora.com/axn/index.m3u8",
-      "http://38.250.174.39:8199/play/a03e/index.m3u8"
+      "http://38.250.174.39:8199/play/a03e/index.m3u8",
+      "http://190.121.140.222:8081/AXN/index.m3u8"
     ]
   },
   {
@@ -22552,6 +22563,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8",
       "https://linear-860.frequency.stream/dist/xumo/860/hls/master/playlist.m3u8"
     ]
   },
@@ -22946,7 +22958,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8"
+      "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
     ]
   },
   {
@@ -23196,7 +23209,8 @@
     "visible": true,
     "urls": [
       "http://45.171.64.30:6060/play/a012/index.m3u8",
-      "https://streaming.onnethn.com/HTV/playlist.m3u8"
+      "https://streaming.onnethn.com/HTV/playlist.m3u8",
+      "http://190.121.140.222:8081/HTV/index.m3u8"
     ]
   },
   {
@@ -23470,7 +23484,7 @@
   },
   {
     "id": "TCM.us@East",
-    "name": "TCM East (720p) [Geo-blocked]",
+    "name": "TCM (720p)",
     "country": "US",
     "categories": [
       "classic",
@@ -23478,6 +23492,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8"
     ]
@@ -23506,6 +23521,7 @@
     "visible": true,
     "urls": [
       "http://212.5.144.156:8080/espn/index.m3u8",
+      "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
       "http://tvsen7.aynascope.net/espn/index.m3u8",
       "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
     ]
@@ -23626,7 +23642,7 @@
   },
   {
     "id": "CartoonNetwork.us@East",
-    "name": "Cartoon Network East (720p) [Not 24/7;Geo-blocked]",
+    "name": "Cartoon Network (1080p)",
     "country": "US",
     "categories": [
       "animation",
@@ -23634,6 +23650,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
       "https://tvnow.hostless.app/cartoon-network.m3u8",
@@ -24015,13 +24032,14 @@
   },
   {
     "id": "FoxSports2.us@HD",
-    "name": "Fox Sports 2 (720p)",
+    "name": "Fox Sports 2 (1080p)",
     "country": "US",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://23.237.104.27:8080/USA_FS1/index.m3u8",
       "https://tvsen7.aynascope.net/foxsports2/index.m3u8"
     ]
   },
@@ -24034,6 +24052,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://23.237.104.27:8080/USA_FX/index.m3u8",
       "https://tvsen7.aynascope.net/fx/index.m3u8"
     ]
   },
@@ -24433,13 +24452,14 @@
   },
   {
     "id": "DisneyChannel.us@East",
-    "name": "Disney Channel (720p)",
+    "name": "Disney Channel (1080p)",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
       "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
       "https://tvnow.hostless.app/disney-channel.m3u8"
     ]
@@ -24454,18 +24474,6 @@
     "visible": true,
     "urls": [
       "http://181.78.79.131:8000/play/a0na"
-    ]
-  },
-  {
-    "id": "beINSportsUSA.us@SD",
-    "name": "beIN Sports USA (576p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tvsen6.aynaott.com/beinsports/index.m3u8"
     ]
   },
   {
@@ -24489,7 +24497,8 @@
     "urls": [
       "http://181.78.14.26:4000/play/a04d/index.m3u8",
       "https://cdnbarinas.tvzamora.com/tcm/index.m3u8",
-      "https://tinyurl.com/COLtcm"
+      "https://tinyurl.com/COLtcm",
+      "http://190.121.140.222:8081/TCM/index.m3u8"
     ]
   },
   {
@@ -25601,13 +25610,14 @@
   },
   {
     "id": "Freeform.us@East",
-    "name": "Freeform (720p)",
+    "name": "Freeform (480p)",
     "country": "US",
     "categories": [
       "family"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9"
     ]
   },
@@ -25684,11 +25694,11 @@
     "visible": true,
     "urls": [
       "http://45.167.1.138:8000/play/a01m",
-      "http://45.228.234.9:8000/play/a06v/index.m3u8",
       "http://186.33.57.100:8000/play/a20k/index.m3u8",
       "http://38.250.174.39:8199/play/a02y/index.m3u8",
       "https://streaming.sattvgo.com.br/EWTN/playlist.m3u8",
-      "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8"
+      "https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8",
+      "http://45.228.234.9:8000/play/a06v/index.m3u8"
     ]
   },
   {
@@ -25783,7 +25793,8 @@
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
-      "http://38.250.174.39:8199/play/a03b/index.m3u8"
+      "http://38.250.174.39:8199/play/a03b/index.m3u8",
+      "http://190.121.140.222:8081/TNT/index.m3u8"
     ]
   },
   {
@@ -26209,19 +26220,22 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9"
     ]
   },
   {
     "id": "FXX.us@East",
-    "name": "FXX (1080p)",
+    "name": "FXX (720p)",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://23.237.104.27:8080/USA_FXX/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0"
     ]
   },
@@ -26246,6 +26260,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://23.237.104.27:8080/USA_LMN/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
     ]
   },
@@ -26557,7 +26572,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
+      "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8"
     ]
   },
   {
@@ -26641,6 +26657,261 @@
     "visible": true,
     "urls": [
       "https://streaming.onnethn.com/TLC/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "STARRADIOSHOWTV.us@HD",
+    "name": "STAR RADIO SHOW TV (1080p)",
+    "country": "US",
+    "categories": [
+      "music",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://novacasthd.com/hls/straradioshowtv/index.m3u8"
+    ]
+  },
+  {
+    "id": "Starz.us@East",
+    "name": "Starz (720p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.27:8080/USA_STARZ/index.m3u8"
+    ]
+  },
+  {
+    "id": "HallmarkChannel.us@East",
+    "name": "Hallmark Channel (1080p)",
+    "country": "US",
+    "categories": [
+      "family"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.27:8080/USA_HALLMARK/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBOComedy.us@East",
+    "name": "HBO Comedy (1080p)",
+    "country": "US",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8"
+    ]
+  },
+  {
+    "id": "BET.us@East",
+    "name": "BET (720p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "TLC.us@East",
+    "name": "TLC (1080p)",
+    "country": "US",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8"
+    ]
+  },
+  {
+    "id": "OxygenTrueCrime.us@East",
+    "name": "Oxygen True Crime (720p)",
+    "country": "US",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8"
+    ]
+  },
+  {
+    "id": "SundanceTV.us@East",
+    "name": "Sundance TV (1080p) [Not 24/7]",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "CNBCWorld.us@SD",
+    "name": "CNBC World (480p)",
+    "country": "US",
+    "categories": [
+      "business"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/cnbc_world/index.m3u8"
+    ]
+  },
+  {
+    "id": "ESPNU.us@SD",
+    "name": "ESPNU (720p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8"
+    ]
+  },
+  {
+    "id": "Showtime2.us@East",
+    "name": "Showtime 2 (480p)",
+    "country": "US",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8"
+    ]
+  },
+  {
+    "id": "ShowtimeShowcase.us@East",
+    "name": "Showtime Showcase (480p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8"
+    ]
+  },
+  {
+    "id": "TheMovieChannel.us@East",
+    "name": "The Movie Channel (720p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8"
+    ]
+  },
+  {
+    "id": "StarzEdge.us@East",
+    "name": "Starz Edge (480p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8"
+    ]
+  },
+  {
+    "id": "StarzEncore.us@East",
+    "name": "Starz Encore (1080p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8"
+    ]
+  },
+  {
+    "id": "ESPN2.us@SD",
+    "name": "ESPN 2 (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
+    ]
+  },
+  {
+    "id": "Fox.us@East",
+    "name": "Fox (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.27:8080/USA_FOX/index.m3u8"
+    ]
+  },
+  {
+    "id": "NESN.us@SD",
+    "name": "NESN (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.106:8080/USA_NESN/index.m3u8"
+    ]
+  },
+  {
+    "id": "NFLNetwork.us@SD",
+    "name": "NFL Network (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+    ]
+  },
+  {
+    "id": "ELatinAmerica.us@Andes",
+    "name": "E! Latin America Andes (720p)",
+    "country": "US",
+    "categories": [
+      "entertainment",
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FanDuelTV.us@SD",
+    "name": "FanDuel TV (720p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8"
     ]
   }
 ]

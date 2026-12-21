@@ -32,7 +32,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://juicex.nz/hls/mystream.m3u8"
+      "https://juicex.nz/hls/mystream.m3u8",
+      "https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8"
     ]
   },
   {

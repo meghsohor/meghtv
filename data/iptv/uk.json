@@ -1355,6 +1355,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://klmhls.wns.live/hls/stream.m3u8",
       "https://kalemeh.tv/live/hls/gate.php?p=/live/ngrp:kalemeh_all/playlist.m3u8"
     ]
   },
@@ -3217,13 +3218,14 @@
   },
   {
     "id": "DAZNF1.uk@Spain",
-    "name": "DAZN F1",
+    "name": "DAZN F1 (1080p)",
     "country": "UK",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8",
       "https://tvorb.net/ZTV/6918-live.m3u8",
       "http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8"
     ]
@@ -3619,7 +3621,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/uk/unit/nickelodeon/index.m3u8"
     ]
   },
   {
@@ -3763,6 +3766,88 @@
     "visible": true,
     "urls": [
       "https://144.21.55.147/live/pbc/index.m3u8"
+    ]
+  },
+  {
+    "id": "SetarehTV.uk@SD",
+    "name": "Setareh TV",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://setarehhls.wns.live/hls/stream.m3u8"
+    ]
+  },
+  {
+    "id": "DisneyChannelScandinavia.uk@SD",
+    "name": "Disney Channel Scandinavia (360p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8"
+    ]
+  },
+  {
+    "id": "DAZN1.uk@Spain",
+    "name": "DAZN 1 Spain",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DAZN3.uk@Spain",
+    "name": "DAZN 3 Spain (1080p)",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8"
+    ]
+  },
+  {
+    "id": "NickJr.uk@SD",
+    "name": "Nick Jr. (1080p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8"
+    ]
+  },
+  {
+    "id": "NickJrToo.uk@SD",
+    "name": "Nick Jr. Too (540p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8"
+    ]
+  },
+  {
+    "id": "BlippiFriends.uk@SD",
+    "name": "Blippi & Friends (720p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8"
     ]
   }
 ]

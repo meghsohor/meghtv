@@ -286,18 +286,6 @@
     ]
   },
   {
-    "id": "beINSportsEnglish3.qa@SD",
-    "name": "beIN Sports English 3 (576p)",
-    "country": "QA",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://27.124.71.27/beIN_Sports_3/index.m3u8"
-    ]
-  },
-  {
     "id": "beINSports.qa@MENA",
     "name": "beIN Sports (720p)",
     "country": "QA",

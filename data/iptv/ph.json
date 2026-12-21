@@ -152,5 +152,17 @@
     "urls": [
       "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8"
     ]
+  },
+  {
+    "id": "CinemaOne.ph@SD",
+    "name": "Cinema One (720p)",
+    "country": "PH",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8"
+    ]
   }
 ]

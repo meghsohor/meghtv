@@ -2571,5 +2571,17 @@
     "urls": [
       "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
     ]
+  },
+  {
+    "id": "beINSports4Turk.tr@SD",
+    "name": "beIN Sports 4 Turk (1080p)",
+    "country": "TR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8"
+    ]
   }
 ]

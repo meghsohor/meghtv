@@ -3967,5 +3967,18 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8"
     ]
+  },
+  {
+    "id": "RadioItaliaTrendTV.it@SD",
+    "name": "Radio Italia Trend (720p)",
+    "country": "IT",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8",
+      "https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8"
+    ]
   }
 ]

@@ -69,7 +69,8 @@
     "visible": true,
     "urls": [
       "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
-      "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8"
+      "https://edge19.vedge.infomaniak.com/livecast/ik:chadatv/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/chada/index.m3u8"
     ]
   },
   {
@@ -133,6 +134,68 @@
     "visible": true,
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "LaayouneTV.ma@SD",
+    "name": "Laayoune TV (720p)",
+    "country": "MA",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8"
+    ]
+  },
+  {
+    "id": "2MMENA.ma@SD",
+    "name": "2M MENA (576p)",
+    "country": "MA",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8"
+    ]
+  },
+  {
+    "id": "TamazightTV.ma@SD",
+    "name": "Tamazight TV (576p)",
+    "country": "MA",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8"
+    ]
+  },
+  {
+    "id": "AflamTV.ma@SD",
+    "name": "Aflam TV (720p)",
+    "country": "MA",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8"
+    ]
+  },
+  {
+    "id": "TeleMaroc.ma@SD",
+    "name": "Tele Maroc (1080p)",
+    "country": "MA",
+    "categories": [
+      "entertainment",
+      "news",
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8"
     ]
   }
 ]

@@ -58,8 +58,8 @@
     "urls": [
       "https://shift03.isp.bg/BNT1_HD/index.m3u8",
       "http://213.91.179.28:8000/play/a046",
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0",
       "http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8",
+      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0",
       "http://hls127.freeott.top:8080/BG_BNT_1/video.m3u8"
     ]
   },
@@ -906,6 +906,18 @@
     "visible": true,
     "urls": [
       "http://92.247.25.42:11175/"
+    ]
+  },
+  {
+    "id": "NickJr.bg@SD",
+    "name": "Nick Jr. (1080p)",
+    "country": "BG",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8"
     ]
   }
 ]

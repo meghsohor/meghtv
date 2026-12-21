@@ -152,5 +152,29 @@
     "urls": [
       "http://92.118.39.47:8081/skyarena/index.m3u8"
     ]
+  },
+  {
+    "id": "PremierSports1.ie@SD",
+    "name": "Premier Sports 1 (1080p)",
+    "country": "IE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8"
+    ]
+  },
+  {
+    "id": "PremierSports2.ie@SD",
+    "name": "Premier Sports 2 (720p)",
+    "country": "IE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
+    ]
   }
 ]

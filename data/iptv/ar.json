@@ -14,16 +14,16 @@
   },
   {
     "id": "A24.ar@SD",
-    "name": "A24 (1080p)",
+    "name": "A24 (720p)",
     "country": "AR",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://138.59.227.20:8000/play/a05u/index.m3u8",
       "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
-      "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true"
+      "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true",
+      "http://138.59.227.20:8000/play/a05u/index.m3u8"
     ]
   },
   {
@@ -1092,8 +1092,8 @@
     "visible": true,
     "urls": [
       "http://200.115.120.1:8000/play/ca131/index.m3u8",
-      "http://45.228.234.9:8000/play/a06g/index.m3u8",
       "https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8",
+      "http://45.228.234.9:8000/play/a06g/index.m3u8",
       "http://15.204.246.24:8080/FilmArtsHD/index.m3u8"
     ]
   },
@@ -1817,9 +1817,9 @@
     "visible": true,
     "urls": [
       "http://38.252.238.18:8000/play/a01d/index.m3u8",
-      "http://45.228.234.9:8000/play/a06z/index.m3u8",
       "http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8",
-      "https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8"
+      "https://iptv.bitred.cl/EUROPAEUROPA_HD/index.m3u8",
+      "http://45.228.234.9:8000/play/a06z/index.m3u8"
     ]
   },
   {
@@ -2123,6 +2123,7 @@
     "urls": [
       "http://45.171.64.30:6060/play/a04n/index.m3u8",
       "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8",
+      "http://190.121.140.222:8081/SPACE/index.m3u8",
       "https://cdnbarinas.tvzamora.com/space/index.m3u8"
     ]
   },
@@ -2228,13 +2229,14 @@
   },
   {
     "id": "TelePosadas.ar@SD",
-    "name": "Tele Posadas SD (576p) [Not 24/7]",
+    "name": "Tele Posadas HD (576p) [Not 24/7]",
     "country": "AR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8",
       "https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8"
     ]
   },
@@ -2485,6 +2487,18 @@
     "visible": true,
     "urls": [
       "https://cdnbarinas.tvzamora.com/space/index.m3u8"
+    ]
+  },
+  {
+    "id": "C5N.ar@SD",
+    "name": "C5N (1080p)",
+    "country": "AR",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://200.50.155.180:8010/play/a0h22/index.m3u8"
     ]
   }
 ]

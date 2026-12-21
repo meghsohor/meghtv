@@ -1754,13 +1754,14 @@
   },
   {
     "id": "FILMBOXPlusHits.pl@Poland",
-    "name": "FILMBOX+ Hits (720p)",
+    "name": "FILMBOX+ Hits",
     "country": "PL",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
       "https://cdn.bulgariatv.workers.dev/filmboxplus.m3u8",
       "http://92.114.85.87:8008/play/a00a/index.m3u8"
     ]
