@@ -195,13 +195,14 @@
   },
   {
     "id": "HyaTV.eg@SD",
-    "name": "Hya TV (576p)",
+    "name": "Hya TV (1080p)",
     "country": "EG",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
       "https://freem3u.xyz/api/live/play.m3u8?vid=187"
     ]
@@ -220,25 +221,27 @@
   },
   {
     "id": "DMC.eg@SD",
-    "name": "DMC (720p)",
+    "name": "DMC (1080p)",
     "country": "EG",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8"
     ]
   },
   {
     "id": "DMCDrama.eg@SD",
-    "name": "DMC Drama (720p)",
+    "name": "DMC Drama (1080p)",
     "country": "EG",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8"
     ]
   },
@@ -251,30 +254,33 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8"
     ]
   },
   {
     "id": "CBCDrama.eg@SD",
-    "name": "CBC Drama (720p)",
+    "name": "CBC Drama (1080p)",
     "country": "EG",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8"
     ]
   },
   {
     "id": "CBCSofra.eg@SD",
-    "name": "CBC Sofra (720p)",
+    "name": "CBC Sofra (1080p)",
     "country": "EG",
     "categories": [
       "lifestyle"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8"
     ]
   },
@@ -287,6 +293,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8"
     ]
   },
@@ -299,6 +306,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8"
     ]
   },
@@ -311,30 +319,33 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8"
     ]
   },
   {
     "id": "MixBelAraby.eg@SD",
-    "name": "Mix Bel Araby (720p)",
+    "name": "Mix Bel Araby (1080p)",
     "country": "EG",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8"
     ]
   },
   {
     "id": "MixOne.eg@SD",
-    "name": "Mix One (576p)",
+    "name": "Mix One (1080p)",
     "country": "EG",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8"
     ]
   }

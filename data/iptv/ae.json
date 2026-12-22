@@ -506,7 +506,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8"
+      "http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8"
     ]
   },
   {
@@ -804,6 +805,31 @@
     "urls": [
       "http://185.9.2.18/chid_378/index.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeAflam.ae@SD",
+    "name": "Zee Aflam (1080p) [Geo-blocked]",
+    "country": "AE",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME"
+    ]
+  },
+  {
+    "id": "ZeeAlwan.ae@SD",
+    "name": "Zee Alwan (1080p)",
+    "country": "AE",
+    "categories": [
+      "series",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8"
     ]
   }
 ]

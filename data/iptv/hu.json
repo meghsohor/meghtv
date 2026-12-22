@@ -2015,6 +2015,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8",
       "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
     ]
   }

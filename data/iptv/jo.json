@@ -46,6 +46,7 @@
     "urls": [
       "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
       "https://htvnksdtmy.erbvr.com/ammantvhd/ammantvhd.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/jo/xx/amman/index.m3u8"
     ]
   },
@@ -217,13 +218,14 @@
   },
   {
     "id": "AlMamlakaTV.jo@SD",
-    "name": "Al Mamlaka TV (720p)",
+    "name": "Al Mamlaka TV (1080p)",
     "country": "JO",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/jo/xx/almamlaka/index.m3u8"
     ]
   }

@@ -166,15 +166,15 @@
   },
   {
     "id": "MyCinemaEurope.ch@SD",
-    "name": "My Cinema Europe",
+    "name": "My Cinema Europe [Geo-blocked]",
     "country": "CH",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8",
-      "https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8"
+      "https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8",
+      "https://op-group1-densxvisionhd-1.dens.tv/h/h18/index.m3u8"
     ]
   },
   {

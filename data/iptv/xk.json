@@ -126,6 +126,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/al/al/unit/rtk_1/index.m3u8"
     ]
   },
@@ -136,6 +137,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/al/al/unit/rtk_2/index.m3u8"
     ]
   }

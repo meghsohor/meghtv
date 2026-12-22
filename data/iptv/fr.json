@@ -251,6 +251,7 @@
       "http://5.180.164.197:8080/ARTEFR/index.m3u8",
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8",
       "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/arte/index.m3u8",
       "https://c9851ec-rbm-hilv-fsly.cdn.redbee.live/L5/3264727f/d0a3cb71.isml/.m3u8",
       "http://145.239.5.177/300/index.m3u8"
@@ -333,6 +334,7 @@
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8",
       "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/canalplus/cstar-dm.m3u8",
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/c_star/index.m3u8",
       "http://145.239.5.177/361/index.m3u8"
     ]
@@ -842,6 +844,7 @@
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
       "https://test.946985.filegear-sg.me/proxy/803c517b325bfafc",
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
       "http://145.239.5.177/320/index.m3u8"
     ]
@@ -1373,6 +1376,7 @@
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
       "https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd720.m3u8",
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
       "http://5.180.164.197:8080/W9/index.m3u8",
       "https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-w9/cmaf_q2hyb21h/hls-short-hd.m3u8",
@@ -2567,6 +2571,7 @@
     "visible": true,
     "urls": [
       "http://185.228.163.146:8000/play/a00g/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8"
     ]
   },
@@ -2907,6 +2912,7 @@
     "visible": true,
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8"
     ]
   },
@@ -3078,6 +3084,7 @@
     "visible": true,
     "urls": [
       "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8"
     ]
   },
@@ -3178,23 +3185,25 @@
   },
   {
     "id": "TCMCinema.fr@SD",
-    "name": "TCM Cinema (720p)",
+    "name": "TCM Cinema (1080p)",
     "country": "FR",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8"
     ]
   },
   {
     "id": "RFMTV.fr@SD",
-    "name": "RFM TV (504p)",
+    "name": "RFM TV (1080p)",
     "country": "FR",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8"
     ]
   },
@@ -3215,61 +3224,66 @@
   },
   {
     "id": "BerbereTV.fr@SD",
-    "name": "Berbere TV (720p)",
+    "name": "Berbere TV (1080p)",
     "country": "FR",
     "categories": [
       "culture"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8"
     ]
   },
   {
     "id": "CanalPlus.fr@SD",
-    "name": "Canal+ (720p)",
+    "name": "Canal+ (1080p)",
     "country": "FR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal/index.m3u8"
     ]
   },
   {
     "id": "CanalPlusBoxOffice.fr@French",
-    "name": "Canal+ Box Office (720p)",
+    "name": "Canal+ Box Office (1080p)",
     "country": "FR",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8"
     ]
   },
   {
     "id": "CanalPlusDocs.fr@SD",
-    "name": "Canal+ Docs (720p)",
+    "name": "Canal+ Docs (1080p)",
     "country": "FR",
     "categories": [
       "documentary"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8"
     ]
   },
   {
     "id": "CanalPlusFoot.fr@SD",
-    "name": "Canal+ Foot",
+    "name": "Canal+ Foot (1080p)",
     "country": "FR",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8"
     ]
   },
@@ -3282,64 +3296,70 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8"
     ]
   },
   {
     "id": "CinePlusFrisson.fr@SD",
-    "name": "Cine+ Frisson (720p)",
+    "name": "Cine+ Frisson (1080p)",
     "country": "FR",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8"
     ]
   },
   {
     "id": "DiscoveryChannel.fr@SD",
-    "name": "Discovery Channel",
+    "name": "Discovery Channel (1080p)",
     "country": "FR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8"
     ]
   },
   {
     "id": "NovelasTV.fr@SD",
-    "name": "Novelas TV (504p)",
+    "name": "Novelas TV (1080p)",
     "country": "FR",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/novelas_tv_hd/index.m3u8"
     ]
   },
   {
     "id": "TiJi.fr@SD",
-    "name": "TiJi",
+    "name": "TiJi (1080p)",
     "country": "FR",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8"
     ]
   },
   {
     "id": "PiwiPlus.fr@SD",
-    "name": "Piwi+ (720p)",
+    "name": "Piwi+ (1080p)",
     "country": "FR",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8"
     ]
   },
@@ -3350,6 +3370,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8"
     ]
   },
@@ -3360,18 +3381,20 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8"
     ]
   },
   {
     "id": "PlanetePlusCrime.fr@SD",
-    "name": "Planete+ Crime (504p)",
+    "name": "Planete+ Crime (1080p)",
     "country": "FR",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/plan_te_crime/index.m3u8"
     ]
   },
@@ -3384,12 +3407,13 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8"
     ]
   },
   {
     "id": "TeletoonPlus.fr@SD",
-    "name": "Teletoon+",
+    "name": "Teletoon+ (1080p)",
     "country": "FR",
     "categories": [
       "animation",
@@ -3397,6 +3421,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8"
     ]
   },
@@ -3407,6 +3432,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8"
     ]
   },

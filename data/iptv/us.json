@@ -3532,7 +3532,8 @@
       "http://23.237.104.106:8080/USA_TENNIS/index.m3u8",
       "http://138.59.177.78:9999/play/a0gl/index.m3u8",
       "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8",
-      "https://rezofoot.tv/Tennis/index.m3u8"
+      "https://rezofoot.tv/Tennis/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/tennis_channel/index.m3u8"
     ]
   },
   {
@@ -7618,7 +7619,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_BTN/index.m3u8"
+      "http://23.237.104.106:8080/USA_BTN/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8"
     ]
   },
   {
@@ -7841,6 +7843,7 @@
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
+      "https://buzzrota-ono.amagi.tv/playlist720p.m3u8",
       "https://buzzrota-ono.amagi.tv/playlist.m3u8",
       "https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8",
       "https://buzzr-vizio.amagi.tv/playlist.m3u8",
@@ -8342,7 +8345,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_CMT/index.m3u8"
+      "http://23.237.104.106:8080/USA_CMT/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8"
     ]
   },
   {
@@ -8662,6 +8666,7 @@
     "visible": true,
     "urls": [
       "http://212.5.144.156/disneyjr/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
       "http://tvsen5.aynascope.net/disney/index.m3u8",
       "http://tvsen7.aynascope.net/disney/index.m3u8",
@@ -8768,7 +8773,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_E/index.m3u8"
+      "http://23.237.104.106:8080/USA_E/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8"
     ]
   },
   {
@@ -9649,6 +9655,7 @@
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_ION/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8",
       "https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8",
       "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8"
     ]
@@ -10642,6 +10649,7 @@
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_MTV/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8",
       "http://198.58.104.90:8989/mtv/index.m3u8"
     ]
   },
@@ -11116,6 +11124,7 @@
     "visible": true,
     "urls": [
       "http://41.205.93.154/NICKTOONS/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8",
       "https://tvsen7.aynascope.net/nicktoons/index.m3u8",
       "https://tvnow.hostless.app/nicktoons.m3u8"
     ]
@@ -12082,6 +12091,7 @@
       "https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd",
       "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8",
       "https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8",
+      "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel%28ott%29/index.m3u8",
       "https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(ShopLCStirrTV)/master.m3u8",
       "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8"
     ]
@@ -12341,6 +12351,7 @@
     "visible": true,
     "urls": [
       "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8",
       "http://tvsen7.aynascope.net/syfy/index.m3u8"
     ]
   },
@@ -23061,7 +23072,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_HLN/index.m3u8"
+      "http://23.237.104.106:8080/USA_HLN/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8"
     ]
   },
   {
@@ -23492,9 +23504,10 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8",
-      "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8"
+      "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_3_1928000.m3u8",
+      "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8"
     ]
   },
   {
@@ -23522,6 +23535,7 @@
     "urls": [
       "http://212.5.144.156:8080/espn/index.m3u8",
       "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8",
       "http://tvsen7.aynascope.net/espn/index.m3u8",
       "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
     ]
@@ -24452,13 +24466,14 @@
   },
   {
     "id": "DisneyChannel.us@East",
-    "name": "Disney Channel (1080p)",
+    "name": "Disney Channel (720p)",
     "country": "US",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
       "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
       "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
       "https://tvnow.hostless.app/disney-channel.m3u8"
@@ -24734,7 +24749,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8"
+      "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_action_hd/index.m3u8"
     ]
   },
   {
@@ -24751,7 +24767,7 @@
   },
   {
     "id": "Nickelodeon.us@East",
-    "name": "Nickelodeon (1080p)",
+    "name": "Nickelodeon (1080p) [Not 24/7]",
     "country": "US",
     "categories": [
       "kids"
@@ -24786,7 +24802,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8"
+      "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8",
+      "http://23.237.104.27:8080/USA_ABC/index.m3u8"
     ]
   },
   {
@@ -25878,7 +25895,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8"
+      "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8"
     ]
   },
   {
@@ -26220,6 +26238,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9"
@@ -26393,18 +26412,20 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8"
     ]
   },
   {
     "id": "FoodNetworkEMEA.us@SD",
-    "name": "Food Network EMEA (720p)",
+    "name": "Food Network EMEA (1080p)",
     "country": "US",
     "categories": [
       "cooking"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8"
     ]
   },
@@ -26417,6 +26438,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8"
     ]
   },
@@ -26446,23 +26468,25 @@
   },
   {
     "id": "InvestigationDiscoveryEurope.us@SD",
-    "name": "Investigation Discovery Europe (720p)",
+    "name": "Investigation Discovery Europe (1080p)",
     "country": "US",
     "categories": [
       "documentary"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
     ]
   },
   {
     "id": "TheFilipinoChannelMiddleEast.us@SD",
-    "name": "The Filipino Channel Middle East (720p)",
+    "name": "The Filipino Channel Middle East (1080p)",
     "country": "US",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
     ]
   },
@@ -26475,6 +26499,8 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8"
     ]
@@ -26493,13 +26519,14 @@
   },
   {
     "id": "DiscoveryFamilyMiddleEast.us@SD",
-    "name": "Discovery Family Middle East (720p)",
+    "name": "Discovery Family Middle East (1080p)",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8"
     ]
   },
@@ -26541,13 +26568,14 @@
   },
   {
     "id": "CNNInternational.us@MENA",
-    "name": "CNN International MENA (576p)",
+    "name": "CNN International MENA (1080p)",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8"
     ]
   },
@@ -26609,7 +26637,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_ACCN/index.m3u8"
+      "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8"
     ]
   },
   {
@@ -26850,7 +26879,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
+      "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8"
     ]
   },
   {
@@ -26874,7 +26904,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_NESN/index.m3u8"
+      "http://23.237.104.106:8080/USA_NESN/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nesn/index.m3u8"
     ]
   },
   {
@@ -26886,7 +26917,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+      "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8"
     ]
   },
   {

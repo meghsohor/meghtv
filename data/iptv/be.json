@@ -415,5 +415,27 @@
     "urls": [
       "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass"
     ]
+  },
+  {
+    "id": "LaUne.be@SD",
+    "name": "La Une (1080p)",
+    "country": "BE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://41.205.93.154/LA-UNE/index.m3u8"
+    ]
+  },
+  {
+    "id": "Tipik.be@SD",
+    "name": "Tipik (1080p)",
+    "country": "BE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://41.205.93.154/TIPIK/index.m3u8"
+    ]
   }
 ]
