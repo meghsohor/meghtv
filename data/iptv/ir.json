@@ -256,6 +256,7 @@
     "visible": true,
     "urls": [
       "https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/press_tv/index.m3u8"
     ]
   },
@@ -543,8 +544,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8",
-      "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8",
+      "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8"
     ]
   },
   {
@@ -556,8 +558,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
-      "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
+      "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8"
     ]
   },
   {
@@ -569,8 +572,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
-      "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
+      "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8"
     ]
   },
   {
@@ -582,8 +586,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
-      "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
+      "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8"
     ]
   },
   {
@@ -761,8 +766,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
-      "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
+      "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8"
     ]
   },
   {
@@ -774,8 +780,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8",
-      "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8",
+      "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8"
     ]
   },
   {
@@ -809,8 +816,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
-      "https://ncdn.telewebion.ir/omid/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+      "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8"
     ]
   },
   {
@@ -985,8 +993,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
-      "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
+      "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8"
     ]
   },
   {
@@ -1360,30 +1369,6 @@
     "visible": true,
     "urls": [
       "https://zedhls.wns.live/hls/stream.m3u8"
-    ]
-  },
-  {
-    "id": "EkranMovies.ir@SD",
-    "name": "Ekran Movies",
-    "country": "IR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/EkranMovies/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "T2Movies.ir@SD",
-    "name": "T2 Movies",
-    "country": "IR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/T2Movies/index-0.m3u8?token=onetv202"
     ]
   },
   {

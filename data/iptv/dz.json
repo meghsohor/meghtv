@@ -85,6 +85,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8"
     ]
   },
@@ -193,7 +194,7 @@
   },
   {
     "id": "TV1.dz@SD",
-    "name": "TV1 (1080p)",
+    "name": "TV1 (720p)",
     "country": "DZ",
     "categories": [
       "general"

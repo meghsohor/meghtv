@@ -403,7 +403,7 @@
   },
   {
     "id": "SkyNewsExtra1.au@SD",
-    "name": "Sky News Extra 1 (540p)",
+    "name": "News24 Extra 1 (540p) [Not 24/7]",
     "country": "AU",
     "categories": [
       "news"
@@ -415,7 +415,7 @@
   },
   {
     "id": "SkyNewsExtra2.au@SD",
-    "name": "Sky News Extra 2 (540p) [Not 24/7]",
+    "name": "News24 Extra 2 (540p) [Not 24/7]",
     "country": "AU",
     "categories": [
       "news"
@@ -427,7 +427,7 @@
   },
   {
     "id": "SkyNewsExtra3.au@SD",
-    "name": "Sky News Extra 3 (1080p)",
+    "name": "News24 Extra 3 (540p) [Not 24/7]",
     "country": "AU",
     "categories": [
       "news"

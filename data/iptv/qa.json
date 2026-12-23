@@ -201,6 +201,7 @@
       "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
       "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
       "https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8"
     ]
   },
@@ -217,6 +218,7 @@
       "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
       "https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8",
       "https://streamer1.qna.org.qa/148133344_live/148133344_63.sdp/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8"
     ]
   },
@@ -255,6 +257,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
       "http://92.118.39.47:8081/bein1fr/index.m3u8"
     ]
@@ -268,6 +271,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
       "http://27.124.71.27/beIN_Sports_1/index.m3u8"
     ]
@@ -294,6 +298,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8"
     ]
   },
@@ -306,6 +311,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8"
     ]
   },
@@ -318,6 +324,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8"
     ]
   },
@@ -330,6 +337,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
     ]
   },
@@ -342,6 +350,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8"
     ]
   },
@@ -354,6 +363,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8"
     ]
   },
@@ -366,6 +376,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8"
     ]
   },
@@ -378,6 +389,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8"
     ]
   },
@@ -390,6 +402,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8"
     ]
   },
@@ -400,6 +413,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8"
     ]
   },
@@ -412,6 +426,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
     ]
   },
@@ -424,6 +439,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8"
     ]
   },
@@ -436,6 +452,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8"
     ]
   },
@@ -448,6 +465,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8"
     ]
   },
@@ -460,6 +478,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8"
     ]
   },
@@ -472,6 +491,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8"
     ]
   },
@@ -484,6 +504,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8"
     ]
   },
@@ -496,6 +517,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8"
     ]
   },
@@ -508,6 +530,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8"
     ]
   },
@@ -520,6 +543,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8"
     ]
   },
@@ -532,6 +556,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8"
     ]
   },
@@ -545,6 +570,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8"
     ]
   },
@@ -557,6 +583,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8"
     ]
   },
@@ -581,6 +608,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
     ]
   },
@@ -593,6 +621,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8"
     ]
   },
@@ -605,6 +634,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8"
     ]
   },
@@ -617,6 +647,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
     ]
   },
@@ -629,6 +660,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8"
     ]
   },
@@ -641,6 +673,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8"
     ]
   },
@@ -653,6 +686,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8"
     ]
   },
@@ -665,6 +699,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8"
     ]
   },
@@ -677,6 +712,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8"
     ]
   },
@@ -689,6 +725,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8"
     ]
   },
@@ -701,6 +738,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8"
     ]
   },
@@ -713,6 +751,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8"
     ]
   },
@@ -725,6 +764,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8"
     ]
   },
@@ -737,6 +777,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8"
     ]
   },
@@ -749,6 +790,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8"
     ]
   },
@@ -761,6 +803,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8"
     ]
   },
@@ -773,6 +816,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8"
     ]
   },
@@ -785,6 +829,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8"
     ]
   },
@@ -797,6 +842,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8"
     ]
   },
@@ -809,6 +855,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8"
     ]
   },
@@ -821,6 +868,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8"
     ]
   }

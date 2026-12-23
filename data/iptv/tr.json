@@ -146,18 +146,6 @@
     ]
   },
   {
-    "id": "AlanyaPostaTV.tr@SD",
-    "name": "Alanya Posta TV (1080p)",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "AlmahriahTV.tr@SD",
     "name": "Almahriah TV (576p)",
     "country": "TR",
@@ -306,16 +294,6 @@
     ]
   },
   {
-    "id": "BursaTV.tr@SD",
-    "name": "Bursa TV (720p) [Not 24/7]",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CayTV.tr@SD",
     "name": "Cay TV (720p) [Geo-blocked]",
     "country": "TR",
@@ -326,18 +304,6 @@
     "urls": [
       "https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8",
       "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CekmekoyTV.tr@SD",
-    "name": "Cekmeköy TV (1080p)",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8"
     ]
   },
   {
@@ -476,18 +442,6 @@
     ]
   },
   {
-    "id": "ErzurumWebTV.tr@SD",
-    "name": "Erzurum Web TV (720p)",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8"
-    ]
-  },
-  {
     "id": "ESTV.tr@SD",
     "name": "ES TV (720p)",
     "country": "TR",
@@ -569,18 +523,6 @@
     ]
   },
   {
-    "id": "FortunaTV.tr@HD",
-    "name": "Fortuna TV (1080p)",
-    "country": "TR",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8"
-    ]
-  },
-  {
     "id": "FortunaTV.tr@SD",
     "name": "Fortuna TV (1080p)",
     "country": "TR",
@@ -604,19 +546,6 @@
     "urls": [
       "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8",
       "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "GZT.tr@SD",
-    "name": "GZT (1080p)",
-    "country": "TR",
-    "categories": [
-      "documentary",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8"
     ]
   },
   {
@@ -715,21 +644,6 @@
     ]
   },
   {
-    "id": "Kanal3.tr@SD",
-    "name": "Kanal 3 (1080p) [Not 24/7]",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-      "https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8",
-      "http://stream.taksimbilisim.com:1935/kanal3/bant1/playlist.m3u8",
-      "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Kanal7.tr@SD",
     "name": "Kanal 7 (1080p) [Not 24/7]",
     "country": "TR",
@@ -817,30 +731,6 @@
     ]
   },
   {
-    "id": "Kanal33.tr@SD",
-    "name": "Kanal 33 (720p) [Not 24/7]",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Kanal34.tr@SD",
-    "name": "Kanal 34 (720p) [Not 24/7]",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8"
-    ]
-  },
-  {
     "id": "Kanal58.tr@SD",
     "name": "KANAL 58 (720p) [Not 24/7]",
     "country": "TR",
@@ -890,18 +780,6 @@
     "visible": true,
     "urls": [
       "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "KanalHayat.tr@SD",
-    "name": "Kanal Hayat (1080p)",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tbn02a.ltnschedule.com/hls/nx21i.m3u8"
     ]
   },
   {
@@ -1114,18 +992,6 @@
     ]
   },
   {
-    "id": "MovieSmartTurk.tr@SD",
-    "name": "MovieSmart Turk (576p)",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://playhdnewjj.xyz:8080/recc121412/KVqfhtdJ2nQ7/174"
-    ]
-  },
-  {
     "id": "MTurkTV.tr@SD",
     "name": "MTürk TV (720p)",
     "country": "TR",
@@ -1136,32 +1002,6 @@
     "urls": [
       "https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8",
       "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NationalGeographicWild.tr@SD",
-    "name": "National Geographic Wild (1080p) [Geo-blocked]",
-    "country": "TR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://saran-live.ercdn.net/natgeowild/index.m3u8",
-      "https://nord.ayakkabiparti.lol/natgeowild/index.m3u8"
-    ]
-  },
-  {
-    "id": "NaturalTV.tr@SD",
-    "name": "Natural TV (720p) [Not 24/7]",
-    "country": "TR",
-    "categories": [
-      "culture"
-    ],
-    "visible": true,
-    "urls": [
-      "http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8",
-      "https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8"
     ]
   },
   {
@@ -1335,16 +1175,6 @@
     ]
   },
   {
-    "id": "QafTV.tr@SD",
-    "name": "Qaf TV (1080p)",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8"
-    ]
-  },
-  {
     "id": "BricveSatrancTV.tr@SD",
     "name": "Satranç TV (480p) [Not 24/7]",
     "country": "TR",
@@ -1427,18 +1257,6 @@
     "visible": true,
     "urls": [
       "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TGRTBelgesel.tr@SD",
-    "name": "TGRT Belgesel TV (576p) [Not 24/7]",
-    "country": "TR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8"
     ]
   },
   {
@@ -1525,17 +1343,6 @@
     ]
   },
   {
-    "id": "TRT3.tr@SD",
-    "name": "TRT 3 (1080p)",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243",
-      "https://tv-trt3.live.trt.com.tr/master.m3u8"
-    ]
-  },
-  {
     "id": "TRTArabi.tr@SD",
     "name": "TRT Arabi (1080p) [Not 24/7]",
     "country": "TR",
@@ -1592,30 +1399,6 @@
     "visible": true,
     "urls": [
       "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8"
-    ]
-  },
-  {
-    "id": "TRTEBAIlkokul.tr@SD",
-    "name": "TRT EBA Ilkokul (720p)",
-    "country": "TR",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tv-e-okul00.medya.trt.com.tr/master.m3u8"
-    ]
-  },
-  {
-    "id": "TRTEBALise.tr@SD",
-    "name": "TRT EBA Lise (720p)",
-    "country": "TR",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tv-e-okul02.medya.trt.com.tr/master.m3u8"
     ]
   },
   {
@@ -1806,26 +1589,6 @@
     ]
   },
   {
-    "id": "TVNET.tr@SD",
-    "name": "TVNET (1080p)",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "UlkeTV.tr@SD",
-    "name": "Ulke TV",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://217.174.229.138:8000/play/a0el"
-    ]
-  },
-  {
     "id": "UrfaNatikTV.tr@SD",
     "name": "Urfa Natik TV (720p)",
     "country": "TR",
@@ -1881,18 +1644,6 @@
     ]
   },
   {
-    "id": "ViasatHistory.tr@SD",
-    "name": "Viasat History (720p)",
-    "country": "TR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://nord.ayakkabiparti.lol/viasathistory/index.m3u8"
-    ]
-  },
-  {
     "id": "ShowTurk.tr@SD",
     "name": "Show Turk (1080p)",
     "country": "TR",
@@ -1901,17 +1652,6 @@
     "urls": [
       "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
       "https://raw.githubusercontent.com/bnyusuf67-crypto/streams/refs/heads/main/streams/shturk.m3u8"
-    ]
-  },
-  {
-    "id": "ATVAvrupa.tr@SD",
-    "name": "ATV Avrupa (576p)",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8",
-      "https://flask-api-hls-atvavrupahdtrkvz-live.onrender.com/hls_stream/master.m3u8"
     ]
   },
   {
@@ -1950,317 +1690,6 @@
     "visible": true,
     "urls": [
       "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8"
-    ]
-  },
-  {
-    "id": "GEMPixel.tr@SD",
-    "name": "GEM Pixel",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://glserver1.tamashaland.com/live/aBCH96886YznRbGOiqTnnQ__/stream_0.m3u8",
-      "https://ca-rt.onetv.app/gempixel/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEM24B.tr@SD",
-    "name": "GEM 24B",
-    "country": "TR",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMBollywood.tr@SD",
-    "name": "GEM Bollywood",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMClassic.tr@SD",
-    "name": "GEM Classic",
-    "country": "TR",
-    "categories": [
-      "classic"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMComedy.tr@SD",
-    "name": "GEM Comedy",
-    "country": "TR",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemcomedy/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMDrama.tr@SD",
-    "name": "GEM Drama",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMDramaPlus.tr@SD",
-    "name": "GEM Drama Plus",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMEntertainment.tr@SD",
-    "name": "GEM Entertainment",
-    "country": "TR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMFilm.tr@SD",
-    "name": "GEM Film",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMFit.tr@SD",
-    "name": "GEM Fit",
-    "country": "TR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemfit/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMFood.tr@SD",
-    "name": "GEM Food",
-    "country": "TR",
-    "categories": [
-      "cooking"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMJunior.tr@SD",
-    "name": "GEM Junior",
-    "country": "TR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemjunior/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMKids.tr@SD",
-    "name": "GEM Kids",
-    "country": "TR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemkids/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMLife.tr@SD",
-    "name": "GEM Life",
-    "country": "TR",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMMifa.tr@SD",
-    "name": "GEM Mifa",
-    "country": "TR",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMMifaPlus.tr@SD",
-    "name": "GEM Mifa Plus",
-    "country": "TR",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMNature.tr@SD",
-    "name": "GEM Nature",
-    "country": "TR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMOnyx.tr@SD",
-    "name": "GEM Onyx",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMRiver.tr@SD",
-    "name": "GEM River",
-    "country": "TR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMRiverPlus.tr@SD",
-    "name": "GEM River Plus",
-    "country": "TR",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMRubix.tr@SD",
-    "name": "GEM Rubix",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMRubixPlus.tr@SD",
-    "name": "GEM Rubix Plus",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMSeriesPlus.tr@SD",
-    "name": "GEM Series Plus",
-    "country": "TR",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMTV.tr@SD",
-    "name": "GEM TV",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "GEMTVPlus.tr@SD",
-    "name": "GEM TV Plus",
-    "country": "TR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202"
-    ]
-  },
-  {
-    "id": "TurksatTanitim.tr@SD",
-    "name": "Turksat Tanitim (1080p) [Geo-blocked]",
-    "country": "TR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://176.65.153.26:6004/play/a02s/index.m3u8"
     ]
   },
   {
@@ -2346,6 +1775,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad",
       "http://57.129.0.61:1990/stream/117/index.m3u8"
@@ -2557,6 +1987,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
     ]
   },
@@ -2569,6 +2000,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
     ]
   },
@@ -2581,6 +2013,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8"
     ]
   }

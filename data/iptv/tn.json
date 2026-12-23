@@ -58,6 +58,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8"
     ]
   },
@@ -70,6 +71,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8"
     ]
   },
@@ -82,6 +84,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8"
     ]
   },
@@ -94,6 +97,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8"
     ]
   },
@@ -106,6 +110,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8"
     ]
   }

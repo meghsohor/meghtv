@@ -1101,6 +1101,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
       "https://live.colatvromania.com/procinema/manifest",
       "https://dokagents.site/live/procinema/mono.m3u8",
@@ -2747,6 +2748,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
     ]
   },

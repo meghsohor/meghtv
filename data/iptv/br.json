@@ -933,8 +933,8 @@
     "urls": [
       "http://45.177.114.114/HISTORY/index.m3u8",
       "http://170.83.16.50/HISTORY/index.m3u8",
-      "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8",
-      "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8"
+      "https://cdn-6.nxplay.com.br/HISTORY/index.m3u8",
+      "https://streaming.sattvgo.com.br/HISTORY_HD/playlist.m3u8"
     ]
   },
   {
@@ -1679,8 +1679,8 @@
     "urls": [
       "http://170.83.16.50/SONY_CHANNEL/index.m3u8",
       "https://cdn-5.nxplay.com.br/SONY_CHANNEL/index.m3u8",
-      "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8",
-      "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8"
+      "https://cdn-6.nxplay.com.br/SONY_CHANNEL/index.m3u8",
+      "https://streaming.sattvgo.com.br/SONY_HD/playlist.m3u8"
     ]
   },
   {
@@ -2091,8 +2091,8 @@
       "https://v-us-01.wisestream.io/memfs/e8740862-7a1f-45f3-acb2-4f357e144059.m3u8",
       "https://cdn-5.nxplay.com.br/TV_CULTURA/index.m3u8",
       "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8",
-      "https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8",
       "https://jmp2.uk/plu-62e010e6cd663f0007e57dc8.m3u8",
+      "https://streaming.sattvgo.com.br/TV_CULTURA_HD/playlist.m3u8",
       "http://45.162.64.114/TV_CULTURA/index.m3u8",
       "http://168.197.104.22/TV_CULTURA/index.m3u8"
     ]
@@ -2283,8 +2283,8 @@
     "urls": [
       "http://170.84.165.204/Globo_HD/index.m3u8",
       "https://cdn-5.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
-      "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8",
-      "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8"
+      "https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8",
+      "https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8"
     ]
   },
   {
@@ -3560,6 +3560,18 @@
     "visible": true,
     "urls": [
       "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Xsports.br@SD",
+    "name": "Xsports (576i)",
+    "country": "BR",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://186.219.52.187/zoomoo/index.m3u8"
     ]
   }
 ]

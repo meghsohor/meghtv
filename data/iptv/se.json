@@ -3221,6 +3221,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8",
       "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295"
     ]
@@ -3257,6 +3258,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8"
     ]
   },
@@ -3267,6 +3269,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8"
     ]
   },
@@ -3279,6 +3282,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8"
     ]
   },
@@ -3291,6 +3295,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8"
     ]
   },
@@ -3303,6 +3308,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8"
     ]
   },
@@ -3315,6 +3321,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8"
     ]
   },
@@ -3487,6 +3494,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8"
     ]
   },
@@ -3499,6 +3507,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8"
     ]
   },
@@ -3511,6 +3520,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8"
     ]
   },
@@ -3523,6 +3533,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8"
     ]
   },
@@ -3533,6 +3544,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8"
     ]
   },

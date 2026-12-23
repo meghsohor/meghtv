@@ -594,18 +594,6 @@
     ]
   },
   {
-    "id": "CanalSierradeCadiz.es@SD",
-    "name": "Canal Sierra de Cádiz (1080p) [Not 24/7]",
-    "country": "ES",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://s.emisoras.tv:8081/sierradecadiz/index.m3u8"
-    ]
-  },
-  {
     "id": "CanalSurAndalucia.es@SD",
     "name": "Canal Sur Andalucia (1080p)",
     "country": "ES",
@@ -2091,7 +2079,7 @@
   },
   {
     "id": "TVEInternacionalAmerica.es@SD",
-    "name": "TVE Internacional America (720p)",
+    "name": "TVE Internacional America",
     "country": "ES",
     "categories": [
       "general",
@@ -2099,9 +2087,9 @@
     ],
     "visible": true,
     "urls": [
-      "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8",
       "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a",
       "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8",
+      "https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8",
       "https://cdnbarinas.tvzamora.com/tve/index.m3u8"
     ]
   },
@@ -3585,6 +3573,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
       "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8"
     ]
   },
@@ -3597,6 +3586,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
       "http://edge01.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8"
     ]
   },
@@ -3609,6 +3599,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
     ]
   },
@@ -3621,6 +3612,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
     ]
   },

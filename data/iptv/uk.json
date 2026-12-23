@@ -186,16 +186,16 @@
   },
   {
     "id": "ZeeOne.uk@UK",
-    "name": "Zee One",
+    "name": "Zee One (1080p)",
     "country": "UK",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://87e3eec452134557a82da031f54a1899.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-fr_ZeeMagic/playlist.m3u8",
       "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8",
       "https://536ec699.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9aZWVXb3JsZC0xX0hMUw/playlist.m3u8",
+      "https://87e3eec452134557a82da031f54a1899.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-fr_ZeeMagic/playlist.m3u8",
       "https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8"
     ]
   },
@@ -521,8 +521,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8",
-      "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8"
+      "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8",
+      "https://amg00426-littledotstudio-thechatshow-samsungnz-uqmtt.amagi.tv/playlist/amg00426-littledotstudio-thechatshow-samsungnz/playlist.m3u8"
     ]
   },
   {
@@ -632,18 +632,6 @@
     "urls": [
       "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8",
       "https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Manoto.uk@SD",
-    "name": "Manoto TV",
-    "country": "UK",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ca-rt.onetv.app/manototv/index-0.m3u8?token=onetv202"
     ]
   },
   {
@@ -2053,20 +2041,20 @@
   },
   {
     "id": "BBCAlba.uk@SD",
-    "name": "BBC Alba",
+    "name": "BBC Alba (1080p) (HEVC) [Geo-blocked]",
     "country": "UK",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd",
-      "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd"
+      "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd",
+      "https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd"
     ]
   },
   {
     "id": "BBCFour.uk@UK",
-    "name": "BBC Four",
+    "name": "BBC Four (720p) [Not 24/7]",
     "country": "UK",
     "categories": [
       "documentary",
@@ -2074,12 +2062,12 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd",
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8",
       "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.mpd",
       "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8",
       "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8",
-      "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/hevc_iptv_mse_v0.mpd"
+      "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/hevc_iptv_mse_v0.mpd",
+      "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd"
     ]
   },
   {
@@ -3427,6 +3415,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8"
     ]
   },
@@ -3439,6 +3428,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8"
     ]
   },
@@ -3451,6 +3441,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8"
     ]
   },
@@ -3463,6 +3454,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8"
     ]
   },
@@ -3475,6 +3467,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8"
     ]
   },
@@ -3488,6 +3481,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8"
     ]
   },
@@ -3500,6 +3494,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8"
     ]
   },
@@ -3524,6 +3519,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
     ]
   },
@@ -3536,6 +3532,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
     ]
   },
@@ -3729,6 +3726,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
     ]
   },
@@ -3741,6 +3739,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8"
     ]
   },

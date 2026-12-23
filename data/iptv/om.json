@@ -21,6 +21,7 @@
     "visible": true,
     "urls": [
       "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/om/xx/oman_culture/index.m3u8"
     ]
   },
@@ -34,6 +35,7 @@
     "visible": true,
     "urls": [
       "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/om/xx/oman_live/index.m3u8"
     ]
   },

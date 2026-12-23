@@ -333,6 +333,7 @@
     "visible": true,
     "urls": [
       "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8"
     ]
   },
@@ -718,6 +719,7 @@
     "visible": true,
     "urls": [
       "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8"
     ]
   },
@@ -732,6 +734,7 @@
     "urls": [
       "https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8",
       "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8"
     ]
   },
@@ -1471,8 +1474,9 @@
       "http://team-tv.co:81/rai1/index.m3u8",
       "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803",
       "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803",
-      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8",
-      "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8",
+      "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8"
     ]
   },
   {
@@ -1483,6 +1487,7 @@
     "visible": true,
     "urls": [
       "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
       "http://team-tv.co:81/rai2/index.m3u8"
     ]
@@ -1498,8 +1503,9 @@
       "https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8",
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8",
       "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709",
-      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8",
-      "https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8"
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8",
+      "https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8",
+      "http://edge01.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8"
     ]
   },
   {
@@ -1575,6 +1581,7 @@
     "visible": true,
     "urls": [
       "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8"
     ]
   },
@@ -3027,6 +3034,7 @@
     "visible": true,
     "urls": [
       "http://185.227.34.104/stream/117/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F30393892159798f5cebb7c",
       "https://hostemea1236.s.gy/italia/nikc/23/32/93/locos.m3u8",
@@ -3148,6 +3156,7 @@
     "visible": true,
     "urls": [
       "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8"
     ]
   },
@@ -3217,6 +3226,7 @@
     "visible": true,
     "urls": [
       "http://team-tv.co:81/rai5/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8"
     ]
   },
@@ -3228,6 +3238,7 @@
     "visible": true,
     "urls": [
       "http://95.141.36.9:8080/stream/170/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8",
       "http://team-tv.co:81/raipremium/index.m3u8"
     ]
@@ -3534,6 +3545,7 @@
     "urls": [
       "http://95.141.36.9:8080/stream/156/index.m3u8",
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8"
     ]
   },
@@ -3706,6 +3718,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8"
     ]
   },
@@ -3718,6 +3731,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8"
     ]
   },
@@ -3730,6 +3744,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8"
     ]
   },
@@ -3742,6 +3757,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8"
     ]
   },
@@ -3754,6 +3770,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8"
     ]
   },
@@ -3764,6 +3781,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8"
     ]
   },
@@ -3776,6 +3794,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8"
     ]
   },
@@ -3788,6 +3807,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8"
     ]
   },
@@ -3800,6 +3820,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8"
     ]
   },
@@ -3810,6 +3831,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8"
     ]
   },
@@ -3822,6 +3844,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8"
     ]
   },
@@ -3834,6 +3857,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8"
     ]
   },
@@ -3844,6 +3868,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8"
     ]
   },
@@ -3856,6 +3881,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8"
     ]
   },
@@ -3868,6 +3894,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8"
     ]
   },
@@ -3880,6 +3907,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8"
     ]
   },
@@ -3892,6 +3920,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8"
     ]
   },
@@ -3904,6 +3933,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8"
     ]
   },
@@ -3916,6 +3946,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8"
     ]
   },
@@ -3928,6 +3959,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8"
     ]
   },
@@ -3940,6 +3972,8 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-tennis/index.m3u8"
     ]
@@ -3953,6 +3987,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8"
     ]
   },

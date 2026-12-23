@@ -22,6 +22,7 @@
     "urls": [
       "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
       "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8"
     ]
   },
@@ -36,6 +37,7 @@
     "visible": true,
     "urls": [
       "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8"
     ]
   },
@@ -146,6 +148,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8"
     ]
   },
@@ -158,6 +161,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8"
     ]
   },
@@ -168,6 +172,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8"
     ]
   }
