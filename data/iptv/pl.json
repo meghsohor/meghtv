@@ -2407,5 +2407,17 @@
     "urls": [
       "https://tvpi.bartek.lol/tvphistoria.m3u8"
     ]
+  },
+  {
+    "id": "FILMBOXPlusOne.pl@Poland",
+    "name": "FILMBOX+ One (1080p)",
+    "country": "PL",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8"
+    ]
   }
 ]

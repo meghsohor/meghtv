@@ -3729,5 +3729,29 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8"
     ]
+  },
+  {
+    "id": "Mega.es@SD",
+    "name": "Mega (1080p)",
+    "country": "ES",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/mega/index.m3u8"
+    ]
+  },
+  {
+    "id": "Nova.es@SD",
+    "name": "Nova (1080p)",
+    "country": "ES",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8"
+    ]
   }
 ]

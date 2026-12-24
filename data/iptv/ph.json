@@ -176,5 +176,17 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8"
     ]
+  },
+  {
+    "id": "TheFilipinoChannel.ph@APACEMEA",
+    "name": "The Filipino Channel (1080p)",
+    "country": "PH",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
+    ]
   }
 ]

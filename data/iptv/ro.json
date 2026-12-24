@@ -1033,18 +1033,6 @@
     ]
   },
   {
-    "id": "B1.ro@SD",
-    "name": "B1",
-    "country": "RO",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8"
-    ]
-  },
-  {
     "id": "NationalTV.ro@SD",
     "name": "National TV",
     "country": "RO",
@@ -2379,18 +2367,6 @@
     "visible": true,
     "urls": [
       "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
-    ]
-  },
-  {
-    "id": "PrimaPPV3.ro@SD",
-    "name": "Prima PPV 3 (576p)",
-    "country": "RO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://rundle.tv/proxy5.php?src=https://pulse1.sanseny001.shop/puki2/usergendxpk2s6utg0l.m3u8"
     ]
   },
   {
