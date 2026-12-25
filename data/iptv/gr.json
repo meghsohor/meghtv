@@ -887,5 +887,17 @@
     "urls": [
       "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
     ]
+  },
+  {
+    "id": "MadTV.gr@SD",
+    "name": "Mad TV (406p)",
+    "country": "GR",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8"
+    ]
   }
 ]

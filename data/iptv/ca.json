@@ -2014,18 +2014,6 @@
     ]
   },
   {
-    "id": "TotalCrime.ca@CA",
-    "name": "Total Crime (1080p)",
-    "country": "CA",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8"
-    ]
-  },
-  {
     "id": "LegislativeAssemblyofBritishColumbia.ca@SD",
     "name": "Legislative Assembly of British Columbia",
     "country": "CA",
@@ -2131,6 +2119,31 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8"
+    ]
+  },
+  {
+    "id": "FX.ca@SD",
+    "name": "FX (720p)",
+    "country": "CA",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "Bravo.ca@SD",
+    "name": "Bravo (1080p)",
+    "country": "CA",
+    "categories": [
+      "entertainment",
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8"
     ]
   }
 ]

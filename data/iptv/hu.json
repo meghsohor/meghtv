@@ -2018,5 +2018,17 @@
       "http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8",
       "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
     ]
+  },
+  {
+    "id": "JimJam.hu@Czechia",
+    "name": "JimJam Czechia",
+    "country": "HU",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://88.212.15.50/live/test_jim_jam/playlist.m3u8"
+    ]
   }
 ]

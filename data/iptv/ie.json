@@ -21,7 +21,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/oirtv/hls.m3u8",
+      "https://oirtv.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -33,7 +34,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr1/hls.m3u8",
+      "https://cr1.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -45,7 +47,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr2/hls.m3u8",
+      "https://cr2.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -57,7 +60,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr3/hls.m3u8",
+      "https://cr3.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -69,7 +73,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8",
+      "https://cr4.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -81,7 +86,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8",
+      "https://dail.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -93,7 +99,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8"
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8",
+      "https://seanad.oireachtas.ie/hls.m3u8"
     ]
   },
   {
@@ -175,6 +182,18 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DublinCommunityTelevision.ie@SD",
+    "name": "Dublin Community Television (1080p) [Not 24/7]",
+    "country": "IE",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8"
     ]
   }
 ]

@@ -247,7 +247,102 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://php.jdshipin.com/TVOD/iptv.php?id=viutv"
+      "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+      "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv"
+    ]
+  },
+  {
+    "id": "ViuTVsix.hk@SD",
+    "name": "ViuTVsix",
+    "country": "HK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
+    ]
+  },
+  {
+    "id": "HOY76.hk@SD",
+    "name": "HOY 76",
+    "country": "HK",
+    "categories": [
+      "business"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76"
+    ]
+  },
+  {
+    "id": "HOY77.hk@SD",
+    "name": "HOY 77",
+    "country": "HK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77"
+    ]
+  },
+  {
+    "id": "HOY78.hk@SD",
+    "name": "HOY 78",
+    "country": "HK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78"
+    ]
+  },
+  {
+    "id": "nowBaoguMovies.hk@SD",
+    "name": "now Baogu Movies",
+    "country": "HK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
+    ]
+  },
+  {
+    "id": "nowBaoguSuperstars.hk@SD",
+    "name": "now Baogu Superstars",
+    "country": "HK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
+    ]
+  },
+  {
+    "id": "nowChineseDramaChannel.hk@SD",
+    "name": "now Chinese Drama Channel",
+    "country": "HK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
+    ]
+  },
+  {
+    "id": "CelestialClassicMovies.hk@SD",
+    "name": "Celestial Classic Movies",
+    "country": "HK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Acccm"
     ]
   }
 ]

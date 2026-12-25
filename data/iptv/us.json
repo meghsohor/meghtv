@@ -10777,10 +10777,10 @@
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/NatGeoHD/index.m3u8",
-      "http://181.78.12.119:16123/play/ch30",
       "http://190.93.224.42/NAT-GEO/index.m3u8",
       "http://181.78.79.131:8000/play/a0pt",
       "http://38.250.174.39:8199/play/a03a/index.m3u8",
+      "http://181.78.12.119:16123/play/ch30",
       "https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8",
       "http://45.173.231.22:8000/play/a05z/index.m3u8",
       "http://181.119.66.28:8081/NATGEO-HD/index.m3u8"
@@ -12005,6 +12005,7 @@
     "urls": [
       "http://168.196.127.137:6001/play/a04y/index.m3u8",
       "http://45.5.117.99:8000/play/a0g3/index.m3u8",
+      "https://streaming.onnethn.com/SEMILLITAS/index.m3u8",
       "http://38.252.238.18:8000/play/a00g/index.m3u8",
       "http://132.255.210.69:8000/play/a011/index.m3u8"
     ]
@@ -12480,7 +12481,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://190.60.46.156:8089/TELEMUNDO/index.m3u8"
+      "http://190.60.46.156:8089/TELEMUNDO/index.m3u8",
+      "https://streaming.onnethn.com/TELEMUNDO/index.m3u8"
     ]
   },
   {
@@ -14693,6 +14695,7 @@
     "visible": true,
     "urls": [
       "http://200.32.231.178/USA_NETWORK/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
       "http://190.197.41.183/USA_NETWORK/index.m3u8"
     ]
   },
@@ -15660,6 +15663,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8",
       "https://nhl-firetv.amagi.tv/playlist.m3u8",
       "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8"
     ]
@@ -15895,13 +15899,14 @@
   },
   {
     "id": "GameShowNetwork.us@East",
-    "name": "Game Show Network East (720p) [Not 24/7]",
+    "name": "Game Show Network (1080p)",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8",
       "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8"
     ]
   },
@@ -21622,18 +21627,6 @@
     ]
   },
   {
-    "id": "DuckDynasty.us@US",
-    "name": "Duck Dynasty (1080p)",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://aegis-cloudfront-1.tubi.video/ae3cd8ce-3c41-452b-92a0-78fdb3c5b855/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Fox.us@KCPQ",
     "name": "FOX 13 Seattle WA (KCPQ) (1080p)",
     "country": "US",
@@ -22682,13 +22675,14 @@
   },
   {
     "id": "truTV.us@East",
-    "name": "truTV East (720p) [Geo-blocked]",
+    "name": "truTV (1080p)",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_2_1964000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_3_1464000.m3u8",
@@ -23017,7 +23011,8 @@
     "visible": true,
     "urls": [
       "http://212.5.144.156:8080/discovery/index.m3u8",
-      "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8"
+      "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/discovery_channel/index.m3u8"
     ]
   },
   {
@@ -23381,15 +23376,15 @@
   },
   {
     "id": "ESPN5LatinAmerica.us@South",
-    "name": "ESPN 5 Latin America (1080p)",
+    "name": "ESPN 5 Latin America (720p)",
     "country": "US",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://181.78.12.119:16123/play/ch19/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8",
+      "http://181.78.12.119:16123/play/ch19/index.m3u8",
       "https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
       "https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8"
     ]
@@ -23585,6 +23580,7 @@
     "visible": true,
     "urls": [
       "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8",
       "https://a-cdn.klowdtv.com/live2/theweatherchannel_720p/playlist.m3u8"
     ]
   },
@@ -24547,7 +24543,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://tvsen6.aynaott.com/golfchannel/index.m3u8"
+      "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8"
     ]
   },
   {
@@ -24614,13 +24611,14 @@
   },
   {
     "id": "Lifetime.us@East",
-    "name": "Lifetime",
+    "name": "Lifetime (1080p)",
     "country": "US",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8",
       "https://tvsen7.aynascope.net/lifetime/index.m3u8"
     ]
   },
@@ -25407,13 +25405,14 @@
   },
   {
     "id": "LocalNow.us@SD",
-    "name": "Local Now (720p) [Geo-blocked]",
+    "name": "Local Now",
     "country": "US",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8",
       "https://localnow-vizio.amagi.tv/playlist.m3u8"
     ]
   },
@@ -26966,6 +26965,163 @@
     "visible": true,
     "urls": [
       "https://hls.botflix.tv/vh010/index.m3u8"
+    ]
+  },
+  {
+    "id": "Freeform.us@West",
+    "name": "Freeform West (480p)",
+    "country": "US",
+    "categories": [
+      "family"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8"
+    ]
+  },
+  {
+    "id": "CBSSportsNetworkUSA.us@HD",
+    "name": "CBS Sports Network USA HD (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8"
+    ]
+  },
+  {
+    "id": "AE.us@East",
+    "name": "A&E (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8"
+    ]
+  },
+  {
+    "id": "TravelChannel.us@East",
+    "name": "Travel Channel (1080p)",
+    "country": "US",
+    "categories": [
+      "travel"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8"
+    ]
+  },
+  {
+    "id": "MLBNetwork.us@SD",
+    "name": "MLB Network (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8"
+    ]
+  },
+  {
+    "id": "NFLRedZone.us@SD",
+    "name": "NFL RedZone (1080p) [Not 24/7]",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8"
+    ]
+  },
+  {
+    "id": "beINSportsUSA.us@SD",
+    "name": "beIN Sports USA (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8"
+    ]
+  },
+  {
+    "id": "WWENetwork.us@SD",
+    "name": "WWE Network (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8"
+    ]
+  },
+  {
+    "id": "NBCSportsCaliforniaPlus.us@HD",
+    "name": "NBC Sports California Plus (1080p) [Not 24/7]",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8"
+    ]
+  },
+  {
+    "id": "NBCSportsBoston.us@SD",
+    "name": "NBC Sports Boston (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8"
+    ]
+  },
+  {
+    "id": "UniMas.us@West",
+    "name": "UniMas West (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null"
+    ]
+  },
+  {
+    "id": "MeTV.us@SD",
+    "name": "MeTV",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8"
+    ]
+  },
+  {
+    "id": "TheIndieBeatTelevision.us@HD",
+    "name": "The Indie Beat Television (720p)",
+    "country": "US",
+    "categories": [
+      "music",
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.theindiebeat.fm/hls/stream.m3u8"
     ]
   }
 ]

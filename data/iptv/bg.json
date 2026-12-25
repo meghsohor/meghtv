@@ -923,5 +923,17 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8"
     ]
+  },
+  {
+    "id": "DisneyJunior.bg@SD",
+    "name": "Disney Junior",
+    "country": "BG",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8"
+    ]
   }
 ]

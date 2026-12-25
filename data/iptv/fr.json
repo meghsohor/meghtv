@@ -3102,13 +3102,14 @@
   },
   {
     "id": "DisneyChannel.fr@SD",
-    "name": "Disney Channel",
+    "name": "Disney Channel (720p)",
     "country": "FR",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5"
     ]
   },
@@ -3446,6 +3447,18 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8"
+    ]
+  },
+  {
+    "id": "TraceChristmas.fr@SD",
+    "name": "Trace Christmas",
+    "country": "FR",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8"
     ]
   }
 ]

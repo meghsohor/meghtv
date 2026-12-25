@@ -950,13 +950,14 @@
   },
   {
     "id": "Fox.pl@SD",
-    "name": "Fox (576i)",
+    "name": "Fox",
     "country": "PL",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8",
       "http://92.114.85.87:8015/play/a00a/index.m3u8",
       "http://57.128.231.171:8080/249/index.m3u8"
     ]
@@ -1732,30 +1733,33 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8",
       "http://92.114.85.87:8008/play/a007/index.m3u8"
     ]
   },
   {
     "id": "FILMBOXPlusComedy.pl@Poland",
-    "name": "FILMBOX+ Comedy (720p)",
+    "name": "FILMBOX+ Comedy",
     "country": "PL",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8",
       "http://92.114.85.87:8008/play/a009/index.m3u8"
     ]
   },
   {
     "id": "FILMBOXPlusEmotion.pl@Poland",
-    "name": "FILMBOX+ Emotion (720p)",
+    "name": "FILMBOX+ Emotion",
     "country": "PL",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8",
       "http://92.114.85.87:8008/play/a008/index.m3u8"
     ]
   },
@@ -2172,13 +2176,14 @@
   },
   {
     "id": "Nickelodeon.pl@SD",
-    "name": "Nickelodeon (1080p)",
+    "name": "Nickelodeon (404p)",
     "country": "PL",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8",
       "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5189779876700e71d303b"
     ]
@@ -2418,6 +2423,30 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8"
+    ]
+  },
+  {
+    "id": "13Ulica.pl@SD",
+    "name": "13 Ulica (1080p)",
+    "country": "PL",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DaVinci.pl@SD",
+    "name": "Da Vinci (404p)",
+    "country": "PL",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8"
     ]
   }
 ]

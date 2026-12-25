@@ -352,5 +352,85 @@
     "urls": [
       "https://live.wcetv.com/hls/master-ttvnews.m3u8"
     ]
+  },
+  {
+    "id": "EBCMovie.tw@SD",
+    "name": "EBC Movie",
+    "country": "TW",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie"
+    ]
+  },
+  {
+    "id": "EBCVariety.tw@SD",
+    "name": "EBC Variety",
+    "country": "TW",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro"
+    ]
+  },
+  {
+    "id": "CTiEntertainment.tw@SD",
+    "name": "CTi Entertainment",
+    "country": "TW",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule"
+    ]
+  },
+  {
+    "id": "VideolandSports.tw@SD",
+    "name": "Videoland Sports",
+    "country": "TW",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport"
+    ]
+  },
+  {
+    "id": "VideolandDrama.tw@SD",
+    "name": "Videoland Drama",
+    "country": "TW",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama"
+    ]
+  },
+  {
+    "id": "VideolandMaxTV.tw@SD",
+    "name": "Videoland Max TV",
+    "country": "TW",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule"
+    ]
+  },
+  {
+    "id": "VideolandMovie.tw@SD",
+    "name": "Videoland Movie",
+    "country": "TW",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie"
+    ]
   }
 ]

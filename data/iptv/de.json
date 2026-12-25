@@ -260,7 +260,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+      "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+      "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master360p1200.m3u8"
     ]
   },
   {
@@ -270,7 +271,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+      "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8",
+      "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master360p1200.m3u8"
     ]
   },
   {
@@ -430,6 +432,7 @@
       "https://fta.ektv.in/live/116/116_0.m3u8",
       "https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8",
       "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
+      "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8",
       "https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8",
       "http://stream.mcquack.net/440/index.m3u8",
       "https://live.fptplay53.net/fnxhd2/dwenglish_hls.smil/chunklist.m3u8"
@@ -779,7 +782,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8"
+      "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8",
+      "https://mdr-live.ard-mcdn.de/mdr/live/hls/de/master360p1200.m3u8"
     ]
   },
   {
@@ -2164,7 +2168,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+      "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
+      "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8"
     ]
   },
   {
@@ -4539,6 +4544,7 @@
     "visible": true,
     "urls": [
       "https://wer.hopslan.com/tele5X/index.m3u8",
+      "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8",
       "https://s6.hopslan.com/tele5X/index.m3u8"
     ]
   },
@@ -4733,6 +4739,7 @@
     "visible": true,
     "urls": [
       "https://wer.hopslan.com/5/index.m3u8",
+      "https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8",
       "https://s6.hopslan.com/voxupz/index.m3u8"
     ]
   },
@@ -4743,6 +4750,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8",
       "https://wer.hopslan.com/2/index.m3u8",
       "https://s6.hopslan.com/rtltupz/index.m3u8"
     ]
@@ -4839,6 +4847,26 @@
     "visible": true,
     "urls": [
       "https://live.nordtv24.eu/live_ntv24_b08e4fc321864e90/index.m3u8"
+    ]
+  },
+  {
+    "id": "SAT1Gold.de@HD",
+    "name": "SAT.1 Gold HD (576p)",
+    "country": "DE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://s5.hopslan.com/SAT1GOLD0/index.m3u8"
+    ]
+  },
+  {
+    "id": "RadioBremenFernsehen.de@HD",
+    "name": "Radio Bremen Fernsehen HD (360p) [Geo-blocked]",
+    "country": "DE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8"
     ]
   }
 ]

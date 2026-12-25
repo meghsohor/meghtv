@@ -1113,13 +1113,14 @@
   },
   {
     "id": "Historia.es@HD",
-    "name": "Historia HD (1080p)",
+    "name": "Historia HD (576p)",
     "country": "ES",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8",
       "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8"
     ]
   },
@@ -3752,6 +3753,87 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/es/es/unit/nova_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "WarnerTV.es@SD",
+    "name": "Warner TV",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8"
+    ]
+  },
+  {
+    "id": "AMCLiving.es@SD",
+    "name": "AMC Living",
+    "country": "ES",
+    "categories": [
+      "lifestyle",
+      "travel"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8"
+    ]
+  },
+  {
+    "id": "BeMad.es@SD",
+    "name": "Be Mad (720p)",
+    "country": "ES",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "Energy.es@SD",
+    "name": "Energy (1080p)",
+    "country": "ES",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8"
+    ]
+  },
+  {
+    "id": "Somos.es@SD",
+    "name": "Somos",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8"
+    ]
+  },
+  {
+    "id": "VinTV.es@SD",
+    "name": "VinTV",
+    "country": "ES",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8"
+    ]
+  },
+  {
+    "id": "XTRM.es@SD",
+    "name": "XTRM (1080p)",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8"
     ]
   }
 ]

@@ -103,13 +103,14 @@
   },
   {
     "id": "TVJurmala.lv@SD",
-    "name": "TV Jūrmala (1080p)",
+    "name": "TV Jurmala (1080p) [Geo-blocked]",
     "country": "LV",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "http://air.star.lv/TV_Jurmala_multistream/index.m3u8",
       "https://air.star.lv/TV_Jurmala_multistream/index.m3u8"
     ]
   },

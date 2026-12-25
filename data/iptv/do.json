@@ -297,18 +297,6 @@
     ]
   },
   {
-    "id": "Canal17RTVD.do@HD",
-    "name": "Canal 17 RTVD (1080p)",
-    "country": "DO",
-    "categories": [
-      "culture"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CanalCatorce.do@SD",
     "name": "Canal Catorce (1080p) [Not 24/7]",
     "country": "DO",
@@ -660,18 +648,6 @@
     "visible": true,
     "urls": [
       "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8"
-    ]
-  },
-  {
-    "id": "DelPuebloTV.do@HD",
-    "name": "Del Pueblo TV [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8"
     ]
   },
   {
@@ -1116,18 +1092,6 @@
     ]
   },
   {
-    "id": "LaCaletaTV.do@SD",
-    "name": "La Caleta TV (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://edge.essastream.com/lacaletatv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "LaDescargaTV.do@HD",
     "name": "La Descarga TV [Geo-blocked]",
     "country": "DO",
@@ -1176,18 +1140,6 @@
     ]
   },
   {
-    "id": "LaSultanadelEsteTV.do@SD",
-    "name": "La Sultana del Este TV (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://micanal.ovh/livestreams/544.EP3QGO4KPL66.m3u8"
-    ]
-  },
-  {
     "id": "LaVozdeJesusHD.do@HD",
     "name": "La Voz de Jesus HD (720p) [Not 24/7]",
     "country": "DO",
@@ -1210,18 +1162,6 @@
     "visible": true,
     "urls": [
       "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8"
-    ]
-  },
-  {
-    "id": "LaVozdelTropico.do@SD",
-    "name": "La Voz del Tropico (480p) [Geo-blocked]",
-    "country": "DO",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8"
     ]
   },
   {
@@ -1373,18 +1313,6 @@
     "visible": true,
     "urls": [
       "https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "MarlaVision.do@SD",
-    "name": "Marla Vision (576p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://soportedvb.click:3877/live/merlavisionlive.m3u8"
     ]
   },
   {
@@ -1581,18 +1509,6 @@
     "visible": true,
     "urls": [
       "https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NuevaVision14.do@HD",
-    "name": "Nueva Vision 14 (1080p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live20.bozztv.com/akamaissh101/ssh101/nuevavisionhd/playlist.m3u8"
     ]
   },
   {
@@ -1980,21 +1896,6 @@
     "visible": true,
     "urls": [
       "https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8"
-    ]
-  },
-  {
-    "id": "TeleAntillas.do@SD",
-    "name": "Tele Antillas (480p)",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://hls.tvabierta.net/hls/010.m3u8",
-      "http://45.171.108.253:8888/TELEANTILLAS/index.m3u8",
-      "http://168.196.127.137:6001/play/a04o/index.m3u8",
-      "http://190.122.104.210:5080/LiveApp/streams/C6ngUWmvwMhliYPN3668193473821155.m3u8"
     ]
   },
   {
@@ -2724,30 +2625,6 @@
     ]
   },
   {
-    "id": "ZASTV.do@HD",
-    "name": "ZAS TV",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cloud5.zastv.net/hls/zastv.m3u8"
-    ]
-  },
-  {
-    "id": "ZincNombreTV.do@HD",
-    "name": "Zinc Nombre TV (720p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ZonavisionTV.do@SD",
     "name": "Zonavision TV (720p) [Not 24/7]",
     "country": "DO",
@@ -2821,18 +2698,6 @@
     "visible": true,
     "urls": [
       "http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8"
-    ]
-  },
-  {
-    "id": "Coral39.do@SD",
-    "name": "Coral 39 (1080p) [Not 24/7]",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://hls.tvabierta.net/hls/039.m3u8"
     ]
   },
   {

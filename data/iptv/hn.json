@@ -779,7 +779,8 @@
     "visible": true,
     "urls": [
       "http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8",
-      "https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8"
+      "https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8",
+      "https://streaming.onnethn.com/TSI/index.m3u8"
     ]
   },
   {
@@ -984,6 +985,30 @@
     "urls": [
       "https://streaming.onnethn.com/HCH/playlist.m3u8",
       "http://190.124.20.69/HCH/index.m3u8"
+    ]
+  },
+  {
+    "id": "DTV.hn@SD",
+    "name": "DTV (720p)",
+    "country": "HN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/DTV/index.m3u8"
+    ]
+  },
+  {
+    "id": "Canal8.hn@SD",
+    "name": "Canal 8 (720p)",
+    "country": "HN",
+    "categories": [
+      "legislative"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/TNH/index.m3u8"
     ]
   }
 ]

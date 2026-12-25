@@ -184,5 +184,17 @@
     "urls": [
       "https://maawjhls.wns.live/hls/stream.m3u8"
     ]
+  },
+  {
+    "id": "11TV.af@SD",
+    "name": "11 TV [Geo-blocked]",
+    "country": "AF",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live-dangal2.akamaized.net/liveabr/playlist.m3u9"
+    ]
   }
 ]

@@ -145,5 +145,41 @@
       "http://212.42.111.152:8080/hls/manas.m3u8",
       "http://120.70.60.179:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0"
     ]
+  },
+  {
+    "id": "UTRK.kg@SD",
+    "name": "UTRK",
+    "country": "KG",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.utrk.kg/tv/utrk2026/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Madaniyat.kg@SD",
+    "name": "Madaniyat",
+    "country": "KG",
+    "categories": [
+      "culture"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.utrk.kg/tv/madanyat/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Balastan.kg@SD",
+    "name": "Balastan",
+    "country": "KG",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.utrk.kg/tv/balastan/playlist.m3u8"
+    ]
   }
 ]

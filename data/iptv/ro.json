@@ -1397,6 +1397,7 @@
     "visible": true,
     "urls": [
       "https://live3vox.antenaplay.ro/a3free/a3free.m3u8",
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_3/index.m3u8",
       "https://live4dai.antenaplay.ro/live2_aws4_sdi11/live2_aws4_sdi11_600k.m3u8"
     ]
   },
@@ -1988,6 +1989,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8",
       "http://92.83.151.161:8808/play/a04d/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
       "http://sultanios.alwaysdata.net/vavo.php?ID=4124538275"
@@ -2635,13 +2637,14 @@
   },
   {
     "id": "DigiSport1.ro@HD",
-    "name": "Digi Sport 1 HD (1080p)",
+    "name": "Digi Sport 1 HD (1080i)",
     "country": "RO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8",
       "http://92.83.151.161:8808/play/a041/index.m3u8"
     ]
   },
@@ -2738,6 +2741,66 @@
     "visible": true,
     "urls": [
       "http://91.235.165.117:8002/play/a014/index.m3u8"
+    ]
+  },
+  {
+    "id": "PrimaTV.ro@HD",
+    "name": "Prima TV HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8"
+    ]
+  },
+  {
+    "id": "DigiSport3.ro@SD",
+    "name": "Digi Sport 3 (576i)",
+    "country": "RO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8"
+    ]
+  },
+  {
+    "id": "AntenaStars.ro@SD",
+    "name": "Antena Stars (576i)",
+    "country": "RO",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8"
+    ]
+  },
+  {
+    "id": "MedikaTV.ro@SD",
+    "name": "Medika TV",
+    "country": "RO",
+    "categories": [
+      "lifestyle"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DigiSport2.ro@HD",
+    "name": "Digi Sport 2 HD (1080i)",
+    "country": "RO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8"
     ]
   }
 ]

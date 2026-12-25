@@ -673,8 +673,8 @@
       "http://38.19.41.46:8081/GOLDENEDGE/index.m3u8",
       "http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8",
       "http://168.196.127.137:6001/play/a09p/index.m3u8",
-      "http://181.78.12.119:16123/play/ch47/index.m3u8",
       "http://181.224.200.5:2277/play/a0bd/index.m3u8",
+      "http://181.78.12.119:16123/play/ch47/index.m3u8",
       "http://209.14.115.253:8081/GOLDEN-EDGE/index.m3u8"
     ]
   },
@@ -1631,7 +1631,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://138.121.15.230:9002/UNIVISION/index.m3u8"
+      "http://138.121.15.230:9002/UNIVISION/index.m3u8",
+      "https://streaming.onnethn.com/UNIVISION/index.m3u8"
     ]
   },
   {
@@ -2262,6 +2263,18 @@
     "visible": true,
     "urls": [
       "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FX.mx@SD",
+    "name": "FX (1080p)",
+    "country": "MX",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8"
     ]
   }
 ]
