@@ -98,24 +98,24 @@
     ],
     "visible": true,
     "urls": [
+      "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
       "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
-      "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/4.m3u8"
+      "https://cdn-globecast.akamaized.net/live/eds/al_ekhbariya/hls_roku/index.m3u8"
     ]
   },
   {
     "id": "AlQuranAlKareemTV.sa@SD",
-    "name": "Al Quran Al Kareem TV (720p)",
+    "name": "Al Quran Al Kareem TV (1080p)",
     "country": "SA",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
       "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
       "http://m.live.net.sa:1935/live/quran/playlist.m3u8",
-      "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/7.m3u8"
+      "https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8"
     ]
   },
   {
@@ -150,10 +150,10 @@
     ],
     "visible": true,
     "urls": [
+      "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
       "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
       "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8",
-      "https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/2.m3u8"
+      "https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8"
     ]
   },
   {
@@ -168,17 +168,17 @@
   },
   {
     "id": "AlSunnahAlNabawiyahTV.sa@SD",
-    "name": "Al Sunnah Al Nabawiyah TV (720p)",
+    "name": "Al Sunnah Al Nabawiyah TV (1080p)",
     "country": "SA",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
       "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
       "http://m.live.net.sa:1935/live/sunnah/playlist.m3u8",
-      "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/6.m3u8"
+      "https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8"
     ]
   },
   {
@@ -422,8 +422,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8"
     ]
   },
@@ -491,7 +491,7 @@
   },
   {
     "id": "HolyQuranRadio.sa@SD",
-    "name": "Quran Radio (1080p)",
+    "name": "Holy Quran Radio (1080p)",
     "country": "SA",
     "categories": [
       "religious",
@@ -499,8 +499,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/13.m3u8"
+      "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
+      "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
     ]
   },
   {
@@ -614,7 +614,7 @@
   },
   {
     "id": "RotanaMusic.sa@SD",
-    "name": "Rotana Music",
+    "name": "Rotana Music (540p)",
     "country": "SA",
     "categories": [
       "music"
@@ -657,21 +657,21 @@
     ],
     "visible": true,
     "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/1.m3u8"
+      "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8"
     ]
   },
   {
     "id": "ThikrayatTV.sa@SD",
-    "name": "Thikrayat TV (1080p) [Geo-blocked]",
+    "name": "Thikrayat TV (1080p)",
     "country": "SA",
     "categories": [
       "classic"
     ],
     "visible": true,
     "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8",
-      "https://m3u8-byte.alwaysdata.net/live/3.m3u8"
+      "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8"
     ]
   },
   {

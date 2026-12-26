@@ -79,28 +79,28 @@
   },
   {
     "id": "OireachtasTVDailEireann.ie@SD",
-    "name": "Oireachtas TV Dáil Éireann (720p)",
+    "name": "Oireachtas TV Dail Eireann (720p) [Not 24/7]",
     "country": "IE",
     "categories": [
       "legislative"
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8",
-      "https://dail.oireachtas.ie/hls.m3u8"
+      "https://dail.oireachtas.ie/hls.m3u8",
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8"
     ]
   },
   {
     "id": "OireachtasTVSeanadEireann.ie@SD",
-    "name": "Oireachtas TV Seanad Éireann (720p)",
+    "name": "Oireachtas TV Seanad Eireann (720p) [Not 24/7]",
     "country": "IE",
     "categories": [
       "legislative"
     ],
     "visible": false,
     "urls": [
-      "https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8",
-      "https://seanad.oireachtas.ie/hls.m3u8"
+      "https://seanad.oireachtas.ie/hls.m3u8",
+      "https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8"
     ]
   },
   {
@@ -146,18 +146,6 @@
     "visible": true,
     "urls": [
       "http://41.180.140.146:4200/bysid/2106"
-    ]
-  },
-  {
-    "id": "SkySportsNews.ie@SD",
-    "name": "Sky Sports News (720p)",
-    "country": "IE",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://92.118.39.47:8081/skyarena/index.m3u8"
     ]
   },
   {

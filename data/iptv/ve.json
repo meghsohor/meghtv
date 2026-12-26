@@ -122,8 +122,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8",
-      "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8"
+      "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8",
+      "https://calm-forest-3478.cristianbracho904.workers.dev/live/index.m3u8"
     ]
   },
   {
@@ -299,15 +299,15 @@
   },
   {
     "id": "LaPuraCremaTelevision.ve@SD",
-    "name": "LaPuraCrema Television",
+    "name": "LaPuraCrema Television (1080p)",
     "country": "VE",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8",
-      "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8"
+      "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
+      "https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8"
     ]
   },
   {
@@ -409,15 +409,15 @@
   },
   {
     "id": "NortenaTv.ve@HD",
-    "name": "Norteña TV (576p)",
+    "name": "Nortena Tv (1080p)",
     "country": "VE",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8",
-      "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8"
+      "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
+      "https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8"
     ]
   },
   {
@@ -434,16 +434,16 @@
   },
   {
     "id": "OnzaTV.ve@SD",
-    "name": "Onza TV (720p)",
+    "name": "Onza TV (1080p)",
     "country": "VE",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://streaming.hostpannel.lat/hls/video_156/index.m3u8",
       "https://stmv1.srvstm.com/gproducciones/gproducciones/playlist.m3u8",
-      "https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8",
-      "https://streaming.hostpannel.lat/hls/video_156/index.m3u8"
+      "https://live20.bozztv.com/giatv/giatv-onzatv1234/onzatv1234/chunks.m3u8"
     ]
   },
   {
@@ -665,9 +665,9 @@
     "visible": true,
     "urls": [
       "http://38.134.250.110:8000/play/a02i/index.m3u8",
+      "http://186.33.57.100:8000/play/a2pz/index.m3u8",
       "http://181.78.8.199:8000/play/a09j/index.m3u8",
-      "http://200.59.191.177:8000/play/a00k/index.m3u8",
-      "http://186.33.57.100:8000/play/a2pz/index.m3u8"
+      "http://200.59.191.177:8000/play/a00k/index.m3u8"
     ]
   },
   {
@@ -869,15 +869,15 @@
   },
   {
     "id": "WataVision.ve@SD",
-    "name": "Wata Vision",
+    "name": "Wata Vision (1080p)",
     "country": "VE",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8",
-      "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8"
+      "https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8",
+      "https://live20.bozztv.com/giatv/giatv-watavision/watavision/chunks.m3u8"
     ]
   },
   {

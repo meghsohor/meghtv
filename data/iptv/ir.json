@@ -59,7 +59,7 @@
   },
   {
     "id": "AVAFamily.ir@SD",
-    "name": "AVA Family",
+    "name": "AVA Family (1080p)",
     "country": "IR",
     "categories": [
       "family"
@@ -308,15 +308,15 @@
   },
   {
     "id": "YourTimeTV.ir@SD",
-    "name": "YourTime TV",
+    "name": "YourTime TV (1080p)",
     "country": "IR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://hls.yourtime.live/hls/stream.m3u8",
-      "https://live.yourtime.tv/hls/stream.m3u8"
+      "https://live.yourtime.tv/hls/stream.m3u8",
+      "https://hls.yourtime.live/hls/stream.m3u8"
     ]
   },
   {

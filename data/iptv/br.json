@@ -229,18 +229,6 @@
     ]
   },
   {
-    "id": "BoxKidsTV.br@SD",
-    "name": "Box Kids TV (720p)",
-    "country": "BR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://170.83.49.66:8083/BOXKIDSHD/index.m3u8"
-    ]
-  },
-  {
     "id": "BR8TV.br@SD",
     "name": "BR8 TV",
     "country": "BR",
@@ -608,15 +596,15 @@
   },
   {
     "id": "ConexaoTV.br@SD",
-    "name": "Conexão TV (720p)",
+    "name": "Conexao TV (720p)",
     "country": "BR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8",
-      "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8"
+      "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8",
+      "https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8"
     ]
   },
   {
@@ -748,16 +736,16 @@
   },
   {
     "id": "EUTV.br@SD",
-    "name": "EUTV (720p)",
+    "name": "EUTV (1080p)",
     "country": "BR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://srt01.logicahost.com.br/kc_eutv/index.m3u8",
       "https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8",
-      "https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8",
-      "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
+      "https://video01.logicahost.com.br/ypetv/ypetv/playlist.m3u8"
     ]
   },
   {
@@ -811,19 +799,6 @@
     "visible": true,
     "urls": [
       "https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Futura.br@SD",
-    "name": "Futura (720p)",
-    "country": "BR",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "http://170.83.49.66:8083/FUTURAHD/index.m3u8",
-      "http://168.197.104.22/FUTURA/index.m3u8"
     ]
   },
   {
@@ -990,15 +965,15 @@
   },
   {
     "id": "KpopTVPlay.br@SD",
-    "name": "KpopTV Play (576p)",
+    "name": "KpopTV Play (720p)",
     "country": "BR",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
-      "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8",
-      "https://live.kpoptv.top/cdn/index.m3u8"
+      "https://live.kpoptv.top/cdn/index.m3u8",
+      "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8"
     ]
   },
   {
@@ -1057,19 +1032,6 @@
     "visible": true,
     "urls": [
       "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "MusicBoxBrazil.br@SD",
-    "name": "Music Box Brazil (720p)",
-    "country": "BR",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://170.83.49.66:8083/MUSICBOXBRASILHD/index.m3u8",
-      "http://168.197.104.22/MUSIC/index.m3u8"
     ]
   },
   {
@@ -1791,19 +1753,6 @@
     ]
   },
   {
-    "id": "TravelBoxBrazil.br@SD",
-    "name": "Travel Box Brazil (720p)",
-    "country": "BR",
-    "categories": [
-      "travel"
-    ],
-    "visible": true,
-    "urls": [
-      "http://170.83.49.66:8083/TRAVELBOXHD/index.m3u8",
-      "http://168.197.104.22/TRAVEL_BOX_BRASIL/index.m3u8"
-    ]
-  },
-  {
     "id": "TV3Curitiba.br@SD",
     "name": "TV 3 Curitiba (720p)",
     "country": "BR",
@@ -1960,8 +1909,8 @@
       "http://45.177.114.115/TV_BRASIL/index.m3u8",
       "http://170.84.165.204/TVBRASIL/index.m3u8",
       "http://186.219.52.187/tv_brasil/index.m3u8",
-      "https://tvbrasil-stream.ebc.com.br/index.m3u8",
       "https://cdn-6.nxplay.com.br/TV_BRASIL/index.m3u8",
+      "https://tvbrasil-stream.ebc.com.br/index.m3u8",
       "http://170.83.49.66:8083/TVBRASILHD/index.m3u8",
       "http://45.162.64.114/TV_BRASIL/index.m3u8",
       "http://168.197.104.22/TV_BRASIL/index.m3u8"
@@ -3251,7 +3200,7 @@
   },
   {
     "id": "NickOnlineBobEsponja.br@HD",
-    "name": "NickOnline Bob Esponja [Not 24/7]",
+    "name": "NickOnline Bob Esponja (720p) [Not 24/7]",
     "country": "BR",
     "categories": [
       "animation",
@@ -3259,8 +3208,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://bob.x1colegal.com/hls/stream.m3u8",
-      "https://bob.x1co.com.br/hls/stream.m3u8"
+      "https://bob.x1co.com.br/hls/stream.m3u8",
+      "https://bob.x1colegal.com/hls/stream.m3u8"
     ]
   },
   {

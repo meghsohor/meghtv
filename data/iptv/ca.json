@@ -381,18 +381,6 @@
     ]
   },
   {
-    "id": "CHCHDT.ca@SD",
-    "name": "CHCH-DT (720p)",
-    "country": "CA",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.246.209.113/CHCHHD/index.m3u8"
-    ]
-  },
-  {
     "id": "CHCOTV.ca@SD",
     "name": "CHCO-TV (720p) [Geo-blocked]",
     "country": "CA",
@@ -453,19 +441,6 @@
     ]
   },
   {
-    "id": "CottageLife.ca@SD",
-    "name": "Cottage Life (720p)",
-    "country": "CA",
-    "categories": [
-      "outdoor",
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.246.209.113/CottageLife/index.m3u8"
-    ]
-  },
-  {
     "id": "CP24.ca@SD",
     "name": "CP24 (576p)",
     "country": "CA",
@@ -500,18 +475,6 @@
     "visible": true,
     "urls": [
       "http://stream.cammonitorplus.net/1731/index.m3u8"
-    ]
-  },
-  {
-    "id": "CTVLifeChannel.ca@SD",
-    "name": "CTV Life Channel (720p)",
-    "country": "CA",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.246.209.113/ANIMALPLANETHD/index.m3u8"
     ]
   },
   {
@@ -1143,18 +1106,6 @@
     "visible": true,
     "urls": [
       "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8"
-    ]
-  },
-  {
-    "id": "TPlusE.ca@SD",
-    "name": "T+E (720p)",
-    "country": "CA",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.246.209.113/T+E/index.m3u8"
     ]
   },
   {

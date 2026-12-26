@@ -454,15 +454,15 @@
   },
   {
     "id": "HLAODTV.kr@SD",
-    "name": "MBC Chungbuk (MBC 충북) (720p) [Not 24/7]",
+    "name": "HLAO-DTV",
     "country": "KR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8",
-      "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8"
+      "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8",
+      "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8"
     ]
   },
   {
@@ -725,28 +725,28 @@
   },
   {
     "id": "HLCGDTV.kr@SD",
-    "name": "SBS G1 (360p) [Not 24/7]",
+    "name": "HLCG-DTV",
     "country": "KR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
-      "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
+      "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+      "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8"
     ]
   },
   {
     "id": "HLKJDTV.kr@SD",
-    "name": "SBS JIBS (720p) [Not 24/7]",
+    "name": "HLKJ-DTV",
     "country": "KR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://123.140.197.22/stream/1/play.m3u8",
-      "https://media.jibs.co.kr/stream/1/play.m3u8"
+      "https://media.jibs.co.kr/stream/1/play.m3u8",
+      "http://123.140.197.22/stream/1/play.m3u8"
     ]
   },
   {

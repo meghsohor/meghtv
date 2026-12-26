@@ -8,8 +8,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8",
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8"
     ]
   },
@@ -34,9 +34,9 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8",
       "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
       "https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8",
-      "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8"
     ]
   },

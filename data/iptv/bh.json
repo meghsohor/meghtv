@@ -1,15 +1,15 @@
 [
   {
     "id": "BahrainInternational.bh@SD",
-    "name": "Bahrain International (720p) [Not 24/7]",
+    "name": "Bahrain International (1080p)",
     "country": "BH",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8",
+      "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain_international/index.m3u8"
     ]
   },
@@ -51,15 +51,15 @@
   },
   {
     "id": "BahrainTV.bh@SD",
-    "name": "Bahrain TV (720p) [Not 24/7]",
+    "name": "Bahrain TV (1080p)",
     "country": "BH",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8",
+      "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/bh/xx/bahrain/index.m3u8"
     ]
   }

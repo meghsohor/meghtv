@@ -1899,18 +1899,6 @@
     ]
   },
   {
-    "id": "FilmMania.hu@Poland",
-    "name": "Film Mania Poland",
-    "country": "HU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608"
-    ]
-  },
-  {
     "id": "CoolTV.hu@SD",
     "name": "Cool TV (1080p) [Geo-blocked]",
     "country": "HU",

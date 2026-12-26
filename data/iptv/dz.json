@@ -45,8 +45,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
-      "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8",
+      "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8"
     ]
   },
   {
@@ -71,8 +71,8 @@
     "visible": true,
     "urls": [
       "http://185.9.2.18/chid_347/index.m3u8",
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8",
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/dz/xx/canal_algerie/index.m3u8"
     ]
   },

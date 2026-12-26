@@ -13,15 +13,15 @@
   },
   {
     "id": "GuadalupeMedia.bz@SD",
-    "name": "Guadalupe Media (720p)",
+    "name": "Guadalupe Media (1080p)",
     "country": "BZ",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
-      "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8",
-      "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8"
+      "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8",
+      "https://streamer1.nexgen.bz/GUADALUPE_MEDIA/index.m3u8"
     ]
   }
 ]

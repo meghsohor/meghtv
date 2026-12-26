@@ -248,6 +248,7 @@
     "visible": true,
     "urls": [
       "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+      "http://70.39.201.210/gatt?id=gat%3A%3Aviutv",
       "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv"
     ]
   },
@@ -258,6 +259,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
       "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6"
     ]
   },
@@ -270,6 +272,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76",
       "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76"
     ]
   },
@@ -282,6 +285,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77",
       "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77"
     ]
   },
@@ -294,6 +298,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78",
       "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78"
     ]
   },
@@ -306,6 +311,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
       "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y"
     ]
   },
@@ -318,6 +324,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y",
       "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y"
     ]
   },
@@ -330,6 +337,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
       "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama"
     ]
   },
@@ -342,6 +350,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
       "http://70.39.201.210/gatt/?id=gat%3A%3Acccm"
     ]
   }

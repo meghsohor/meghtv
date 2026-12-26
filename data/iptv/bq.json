@@ -1,15 +1,15 @@
 [
   {
     "id": "Bonairetv.bq@SD",
-    "name": "Bonaire.tv (1080p) [Not 24/7]",
+    "name": "Bonaire.tv (1080p)",
     "country": "BQ",
     "categories": [
       "culture"
     ],
     "visible": true,
     "urls": [
-      "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8",
-      "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8"
+      "https://play.video.streambrothers.com/p/mediasb/8506/8506/playlist.m3u8",
+      "https://media.streambrothers.com:1936/8506/8506/playlist.m3u8"
     ]
   },
   {

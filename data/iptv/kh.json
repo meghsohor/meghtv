@@ -25,30 +25,30 @@
   },
   {
     "id": "BayonTV.kh@SD",
-    "name": "Bayon TV (720p)",
+    "name": "Bayon TV (1080p)",
     "country": "KH",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
       "https://live-evg2.tv360.metfone.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8",
-      "https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8",
-      "https://live.krongkhmernews.com.kh/livebayontv/bayontvhd.stream/playlist.m3u8"
+      "https://ip.pdtvhd.com/Khmer/streams/Bayonhd.m3u8"
     ]
   },
   {
     "id": "BTVNews.kh@SD",
-    "name": "BTV News (720p)",
+    "name": "BTV News (1080p)",
     "country": "KH",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8",
       "https://live-evg2.tv360.metfone.com.kh/livetest/bayontest.stream/playlist.m3u8",
-      "https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8",
-      "https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8"
+      "https://server.dtvhd.com/memfs/cf0911cf-4ccc-47b1-8996-e5d705442b89.m3u8"
     ]
   },
   {

@@ -78,15 +78,15 @@
   },
   {
     "id": "Canal10.sv@SD",
-    "name": "Canal 10 (720p)",
+    "name": "Canal 10 (1080p)",
     "country": "SV",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
       "http://186.33.57.100:8000/play/a1xa/index.m3u8",
+      "https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8",
       "http://45.167.2.101:8000/play/a0r8/index.m3u8"
     ]
   },
@@ -400,18 +400,6 @@
     ]
   },
   {
-    "id": "Canal63TVCatolicoCorinto.sv@SD",
-    "name": "Canal 63 TV Catolico Corinto (720p)",
-    "country": "SV",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "http://167.249.23.102:8000/play/TvCatolico_CO/index.m3u8"
-    ]
-  },
-  {
     "id": "TLPlus.sv@HD",
     "name": "TL+ (1080p)",
     "country": "SV",
@@ -427,7 +415,7 @@
   },
   {
     "id": "TLPlusSantaAna.sv@HD",
-    "name": "TL+ Santa Ana (720p) [Not 24/7]",
+    "name": "TL+ Santa Ana (1080p) [Not 24/7]",
     "country": "SV",
     "categories": [
       "animation",
@@ -438,8 +426,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
-      "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8"
+      "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
+      "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8"
     ]
   },
   {

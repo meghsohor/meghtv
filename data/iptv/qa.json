@@ -198,10 +198,10 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8",
       "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
       "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
       "https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8",
-      "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8"
     ]
   },
@@ -214,11 +214,11 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8",
       "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
       "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
       "https://qatartv.akamaized.net/hls/live/2026574/qtv2/master.m3u8",
       "https://streamer1.qna.org.qa/148133344_live/148133344_63.sdp/playlist.m3u8",
-      "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8"
     ]
   },

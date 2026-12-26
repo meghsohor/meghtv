@@ -1401,6 +1401,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://138.201.201.47/playlist.php?id=pravda_lviv",
       "http://138.201.201.47//playlist.php?id=pravda_lviv"
     ]
   },
@@ -1413,6 +1414,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://138.201.201.47/playlist.php?id=avtoradio_fm",
       "http://138.201.201.47//playlist.php?id=avtoradio_fm"
     ]
   },

@@ -35,15 +35,15 @@
   },
   {
     "id": "AZATVHD.hn@SD",
-    "name": "AZA TV HD (1080p)",
+    "name": "AZA TV HD (1280p)",
     "country": "HN",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8",
-      "https://novacasthd.com/hls/azatvhn/index.m3u8"
+      "https://novacasthd.com/hls/azatvhn/index.m3u8",
+      "https://tv.webmedialive.com/azatvhn/live/playlist.m3u8"
     ]
   },
   {
@@ -61,15 +61,15 @@
   },
   {
     "id": "BuendiaTV.hn@SD",
-    "name": "Buendia TV",
+    "name": "Buendia TV (1080p)",
     "country": "HN",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "https://servilive.com:3508/stream/play.m3u8",
-      "https://novacasthd.com/hls/buendiamundo/index.m3u8"
+      "https://novacasthd.com/hls/buendiamundo/index.m3u8",
+      "https://servilive.com:3508/stream/play.m3u8"
     ]
   },
   {
@@ -282,16 +282,16 @@
   },
   {
     "id": "GloboTV.hn@SD",
-    "name": "Globo TV",
+    "name": "Globo TV (1080p)",
     "country": "HN",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8",
       "https://stream.radiosmundiales.com/hls/globotvhonduras/globotvhonduras.m3u8",
-      "https://panel.dattalive.com/8122/8122/playlist.m3u8",
-      "https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8"
+      "https://panel.dattalive.com/8122/8122/playlist.m3u8"
     ]
   },
   {
@@ -340,8 +340,8 @@
     "visible": true,
     "urls": [
       "https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8",
-      "https://viewhn.com/jbn_live/enlace/playlist.m3u8",
-      "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8"
+      "https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8",
+      "https://viewhn.com/jbn_live/enlace/playlist.m3u8"
     ]
   },
   {
@@ -771,16 +771,16 @@
   },
   {
     "id": "TSi.hn@SD",
-    "name": "TSi",
+    "name": "TSi (720p)",
     "country": "HN",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://streaming.onnethn.com/TSI/index.m3u8",
       "http://181.114.57.246:4000/play/9w2G3HTtuTmrtgPZ/index.m3u8",
-      "https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8",
-      "https://streaming.onnethn.com/TSI/index.m3u8"
+      "https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8"
     ]
   },
   {
@@ -854,15 +854,15 @@
   },
   {
     "id": "VTV.hn@SD",
-    "name": "VTV (480p) [Not 24/7]",
+    "name": "VTV (720p)",
     "country": "HN",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://d3q93l5bumjyoq.cloudfront.net/index.m3u8",
-      "https://streaming.onnethn.com/VTV/playlist.m3u8"
+      "https://streaming.onnethn.com/VTV/playlist.m3u8",
+      "https://d3q93l5bumjyoq.cloudfront.net/index.m3u8"
     ]
   },
   {
@@ -976,15 +976,15 @@
   },
   {
     "id": "HCH.hn@SD",
-    "name": "HCH (720p)",
+    "name": "HCH (1080p)",
     "country": "HN",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "https://streaming.onnethn.com/HCH/playlist.m3u8",
-      "http://190.124.20.69/HCH/index.m3u8"
+      "http://190.124.20.69/HCH/index.m3u8",
+      "https://streaming.onnethn.com/HCH/playlist.m3u8"
     ]
   },
   {

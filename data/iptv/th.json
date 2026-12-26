@@ -725,14 +725,14 @@
   },
   {
     "id": "WorkpointTV.th@SD",
-    "name": "Workpoint TV (576p)",
+    "name": "Workpoint TV (1080p)",
     "country": "TH",
     "categories": [],
     "visible": true,
     "urls": [
+      "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8",
       "https://live-us1.thaimomo.com/live-as/chworkpointt-3/playlist.m3u8",
-      "https://lb1-live-mv.v2h-cdn.com/hls/ffcb/gbinrvp/gbinrvp.m3u8",
-      "https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8"
+      "https://lb1-live-mv.v2h-cdn.com/hls/ffcb/gbinrvp/gbinrvp.m3u8"
     ]
   },
   {

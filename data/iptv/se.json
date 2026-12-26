@@ -3227,18 +3227,6 @@
     ]
   },
   {
-    "id": "InvestigationDiscovery.se@SD",
-    "name": "Investigation Discovery",
-    "country": "SE",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985"
-    ]
-  },
-  {
     "id": "VSeries.se@SD",
     "name": "V Series (1080p)",
     "country": "SE",
@@ -3397,7 +3385,7 @@
   },
   {
     "id": "TV4Sportkanalen.se@SD",
-    "name": "TV4 Sportkanalen",
+    "name": "TV4 Sportkanalen (720p)",
     "country": "SE",
     "categories": [
       "sports"

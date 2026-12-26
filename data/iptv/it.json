@@ -325,15 +325,15 @@
   },
   {
     "id": "Canale5.it@SD",
-    "name": "Canale 5 [Geo-blocked]",
+    "name": "Canale 5 (1080p)",
     "country": "IT",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
+      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(C5)/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8"
     ]
   },
@@ -711,30 +711,30 @@
   },
   {
     "id": "Italia1.it@SD",
-    "name": "Italia 1 [Geo-blocked]",
+    "name": "Italia 1 (1080p)",
     "country": "IT",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8",
+      "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i1)/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8"
     ]
   },
   {
     "id": "Italia2.it@SD",
-    "name": "Italia 2 (480p) [Geo-blocked]",
+    "name": "Italia 2 (1080p)",
     "country": "IT",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8",
       "https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8",
       "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(i2)/index.m3u8",
-      "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8"
     ]
   },
@@ -1471,10 +1471,10 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8",
       "http://team-tv.co:81/rai1/index.m3u8",
       "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803",
       "https://mediapolisevent.rai.it/relinker/relinkerServlet.htm?cont=2606803",
-      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8",
       "https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8"
     ]
@@ -1486,8 +1486,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
+      "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
       "http://team-tv.co:81/rai2/index.m3u8"
     ]
@@ -1499,11 +1499,11 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8",
       "http://team-tv.co:81/rai3/index.m3u8",
       "https://d3k8wzt41aflvx.cloudfront.net/RAI3/Live.m3u8",
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8",
       "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709",
-      "http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8",
       "https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8"
     ]
@@ -1573,15 +1573,15 @@
   },
   {
     "id": "RaiNews24.it@SD",
-    "name": "Rai News 24 (720p)",
+    "name": "Rai News 24 (1080p)",
     "country": "IT",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8",
+      "https://rainews1-live.akamaized.net/hls/live/598326/rainews1/rainews1/playlist.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8"
     ]
   },
@@ -3026,15 +3026,15 @@
   },
   {
     "id": "Nickelodeon.it@SD",
-    "name": "Nickelodeon",
+    "name": "Nickelodeon (720p)",
     "country": "IT",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "http://185.227.34.104/stream/117/index.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
+      "http://185.227.34.104/stream/117/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F30393892159798f5cebb7c",
       "https://hostemea1236.s.gy/italia/nikc/23/32/93/locos.m3u8",
@@ -3155,8 +3155,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8",
+      "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8"
     ]
   },
@@ -3220,25 +3220,25 @@
   },
   {
     "id": "Rai5.it@SD",
-    "name": "Rai 5 (576p)",
+    "name": "Rai 5 (1080p)",
     "country": "IT",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://team-tv.co:81/rai5/index.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8",
+      "http://team-tv.co:81/rai5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8"
     ]
   },
   {
     "id": "RaiPremium.it@SD",
-    "name": "Rai Premium",
+    "name": "Rai Premium (1080p)",
     "country": "IT",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://95.141.36.9:8080/stream/170/index.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8",
+      "http://95.141.36.9:8080/stream/170/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8",
       "http://team-tv.co:81/raipremium/index.m3u8"
     ]
@@ -3536,16 +3536,16 @@
   },
   {
     "id": "RaiYoyo.it@SD",
-    "name": "Rai Yoyo",
+    "name": "Rai Yoyo (1080p)",
     "country": "IT",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "http://95.141.36.9:8080/stream/156/index.m3u8",
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8",
       "http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8",
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8",
+      "http://95.141.36.9:8080/stream/156/index.m3u8",
       "http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8"
     ]
   },
@@ -3601,18 +3601,6 @@
     "visible": true,
     "urls": [
       "https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "SkySportF1.it@SD",
-    "name": "Sky Sport F1",
-    "country": "IT",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d"
     ]
   },
   {
@@ -4014,6 +4002,19 @@
     "urls": [
       "https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8",
       "https://radioitalia-samsungitaly.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ClubTV.it@SD",
+    "name": "Club TV (576p)",
+    "country": "IT",
+    "categories": [
+      "sports",
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8"
     ]
   }
 ]

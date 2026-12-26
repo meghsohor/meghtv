@@ -767,6 +767,7 @@
     "visible": true,
     "urls": [
       "http://185.227.34.179:8080/disney-xd/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_xd/index.m3u8",
       "http://57.128.231.171:8080/276/index.m3u8"
     ]
   },
@@ -779,7 +780,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://185.227.34.179:8080/disney-channel-hd/index.m3u8"
+      "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_channel_hd/index.m3u8"
     ]
   },
   {
@@ -792,6 +794,7 @@
     "visible": true,
     "urls": [
       "http://185.227.34.179:8080/jimjam/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/pl/pl/unit/polsat_jim_jam/index.m3u8",
       "http://92.114.85.87:8014/play/a00d/index.m3u8",
       "http://57.128.210.196:8080/202/index.m3u8"
     ]
@@ -924,13 +927,13 @@
   },
   {
     "id": "TVPRozrywka.pl@SD",
-    "name": "TVP Rozrywka (576p)",
+    "name": "TVP Rozrywka (1080p)",
     "country": "PL",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://185.227.34.179:8080/tvp-rozrywka/index.m3u8",
-      "https://tvpi.bartek.lol/tvprozrywka.m3u8"
+      "https://tvpi.bartek.lol/tvprozrywka.m3u8",
+      "http://185.227.34.179:8080/tvp-rozrywka/index.m3u8"
     ]
   },
   {
@@ -1501,16 +1504,16 @@
   },
   {
     "id": "TVPSport.pl@SD",
-    "name": "TVP Sport (720p)",
+    "name": "TVP Sport (1080p)",
     "country": "PL",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "https://tvpi.bartek.lol/tvpsport.m3u8",
       "http://91.226.96.110:5555/tvpsport/index.m3u8",
       "rtsp://213.189.46.75/wmt-14963-1.sdp",
-      "https://tvpi.bartek.lol/tvpsport.m3u8",
       "http://57.128.210.196:8080/134/index.m3u8"
     ]
   },
@@ -1580,20 +1583,6 @@
     "visible": true,
     "urls": [
       "http://57.128.210.196:8080/263/index.m3u8"
-    ]
-  },
-  {
-    "id": "Eurosport3Polska.pl@SD",
-    "name": "Eurosport 3 Polska (1080p)",
-    "country": "PL",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35",
-      "http://sultanios.alwaysdata.net/vavo.php?ID=512159637",
-      "http://91.228.35.249:8001/1:0:1:3D:1964:13E:820000:0:0:0"
     ]
   },
   {
@@ -1739,7 +1728,7 @@
   },
   {
     "id": "FILMBOXPlusComedy.pl@Poland",
-    "name": "FILMBOX+ Comedy",
+    "name": "FILMBOX+ Comedy (576p)",
     "country": "PL",
     "categories": [
       "movies"
@@ -1752,7 +1741,7 @@
   },
   {
     "id": "FILMBOXPlusEmotion.pl@Poland",
-    "name": "FILMBOX+ Emotion",
+    "name": "FILMBOX+ Emotion (720p)",
     "country": "PL",
     "categories": [
       "movies"
@@ -1765,7 +1754,7 @@
   },
   {
     "id": "FILMBOXPlusHits.pl@Poland",
-    "name": "FILMBOX+ Hits",
+    "name": "FILMBOX+ Hits (1080p)",
     "country": "PL",
     "categories": [
       "movies"
@@ -2066,7 +2055,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://111.88.7.92:8000/play/a00o/index.m3u8"
+      "http://111.88.7.92:8000/play/a00o/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/pl/pl/disney/disney_junior/index.m3u8"
     ]
   },
   {
@@ -2077,19 +2067,6 @@
     "visible": true,
     "urls": [
       "https://bingbang.kotmiuaczek.workers.dev/?id=1594464"
-    ]
-  },
-  {
-    "id": "Eurosport4Polska.pl@SD",
-    "name": "Eurosport 4 Polska (1080p)",
-    "country": "PL",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72",
-      "http://sultanios.alwaysdata.net/vavo.php?ID=2896573317"
     ]
   },
   {

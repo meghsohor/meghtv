@@ -359,9 +359,9 @@
     ],
     "visible": true,
     "urls": [
+      "http://58.147.140.106:8000/play/a0hw/index.m3u8",
       "http://178.134.1.158:8081/BRIDGE/index.m3u8",
       "http://194.143.148.28:8080/RT_DOC/index.m3u8",
-      "http://58.147.140.106:8000/play/a0hw/index.m3u8",
       "http://31.148.48.15/Bridge_TV/index.m3u8",
       "http://stream.mcquack.net/318/index.m3u8"
     ]
@@ -412,16 +412,16 @@
   },
   {
     "id": "Carousel.ru@SD",
-    "name": "Carousel (576p)",
+    "name": "Carousel (1080p)",
     "country": "RU",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "https://stream.russian-tv.com/stream?channel=karusel",
       "http://88.212.15.50/live/test_karusel/playlist.m3u8",
       "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8",
-      "https://stream.russian-tv.com/stream?channel=karusel",
       "https://streaming.televizor-24-tochka.ru/live/11.m3u8",
       "https://streaming.televizor-24-tochka.ru/live/232.m3u8",
       "http://31.148.48.15/Karusel_HD/index.m3u8",
@@ -813,8 +813,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://188.113.190.12/329/index.m3u8",
       "http://185.121.1.163:8083/IndiyskoeKino/index.m3u8",
+      "http://188.113.190.12/329/index.m3u8",
       "https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv",
       "https://stream8.cinerama.uz/1060/tracks-v1a1/mono.m3u8",
       "http://stream.mcquack.net/104/index.m3u8",
@@ -905,15 +905,15 @@
   },
   {
     "id": "KinoTV.ru@SD",
-    "name": "КИНОТВ (576p)",
+    "name": "Kino TV (576p)",
     "country": "RU",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "https://vod.tuva.ru/kinotv/index.m3u8",
       "http://185.121.1.163:8083/KinoTV/index.m3u8",
+      "https://vod.tuva.ru/kinotv/index.m3u8",
       "http://31.148.48.15/Kino_TV_HD/index.m3u8",
       "http://31.148.48.15/Kino_TV/index.m3u8",
       "http://flussonic.linkintel.ru/kino-tv/index.m3u8",
@@ -1937,8 +1937,8 @@
     "visible": true,
     "urls": [
       "http://31.148.48.15/RT_HD/index.m3u8",
-      "https://wisewatchoott.wiseplayout.com/RT/master.m3u8",
-      "http://186.33.57.100:8000/play/a2sl/index.m3u8"
+      "http://186.33.57.100:8000/play/a2sl/index.m3u8",
+      "https://wisewatchoott.wiseplayout.com/RT/master.m3u8"
     ]
   },
   {
@@ -1999,15 +1999,15 @@
   },
   {
     "id": "Russia1.ru@SD",
-    "name": "Russia-1 SD (576p)",
+    "name": "Russia-1 (1080p)",
     "country": "RU",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://109.207.243.18/2/index.m3u8",
       "http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8",
+      "http://109.207.243.18/2/index.m3u8",
       "https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8",
       "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8",
       "http://live-gtrk.smotrim.ru/vgtrk/vladikavkaz/russia1-hd/index.m3u8",
@@ -3148,9 +3148,9 @@
     "visible": true,
     "urls": [
       "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv",
+      "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8",
       "http://185.71.81.6:8080/10/index.m3u8",
       "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8",
-      "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8",
       "https://streaming.televizor-24-tochka.ru/live/13.m3u8",
       "https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8",
       "http://31.148.5.241/kanal_10/index.m3u8",
@@ -3581,8 +3581,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
       "https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8",
+      "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8"
     ]
@@ -4828,15 +4828,15 @@
   },
   {
     "id": "Bollywood.ru@HD",
-    "name": "Bollywood HD (576p)",
+    "name": "Bollywood HD (1080p)",
     "country": "RU",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "http://176.118.197.101/Bollywood_HD/index.m3u8",
       "http://185.121.1.163:8083/Bollywood/index.m3u8",
+      "http://176.118.197.101/Bollywood_HD/index.m3u8",
       "http://str2.iptvhd.ru:8080/Bollywood_HD/index.m3u8"
     ]
   },
@@ -5044,15 +5044,15 @@
   },
   {
     "id": "ChannelOne.ru@Europa",
-    "name": "Channel One Europa (480p)",
+    "name": "Channel One Europa (1080p)",
     "country": "RU",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8",
-      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8"
+      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8",
+      "https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8"
     ]
   },
   {
@@ -6534,6 +6534,7 @@
     "visible": true,
     "urls": [
       "https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8",
+      "http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8",
       "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
     ]
   },

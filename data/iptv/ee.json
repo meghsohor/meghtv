@@ -197,17 +197,17 @@
   },
   {
     "id": "VantageMusic.ee@HD",
-    "name": "Vantage Music (720p) [Geo-blocked]",
+    "name": "Vantage Music (1080p) [Geo-blocked]",
     "country": "EE",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
+      "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
       "https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8",
       "https://cdn-backup.lulzy.eu/vrock_stream/index.m3u8",
-      "https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8",
-      "https://hls.lulzy.eu/vmusic_1080/index.m3u8"
+      "https://hls.vantagetv.ee/vmusic_stream/main_stream.m3u8"
     ]
   },
   {
@@ -231,8 +231,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://hls.vantagetv.ee/vrock_stream/index.m3u8",
-      "https://hls.lulzy.eu/vrock_1080/index.m3u8"
+      "https://hls.lulzy.eu/vrock_1080/index.m3u8",
+      "https://hls.vantagetv.ee/vrock_stream/index.m3u8"
     ]
   },
   {

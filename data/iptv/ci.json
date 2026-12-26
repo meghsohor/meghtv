@@ -1,15 +1,15 @@
 [
   {
     "id": "7Info.ci@SD",
-    "name": "7 Info",
+    "name": "7 Info (1080p)",
     "country": "CI",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
-      "https://stream.7info.net/live/7info/index.m3u8"
+      "https://stream.7info.net/live/7info/index.m3u8",
+      "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8"
     ]
   },
   {

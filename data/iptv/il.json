@@ -13,15 +13,15 @@
   },
   {
     "id": "Channel13.il@SD",
-    "name": "Reshet 13 (720p)",
+    "name": "Channel 13",
     "country": "IL",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
       "https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8",
+      "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
       "http://stream.mcquack.net/295/index.m3u8"
     ]
   },
@@ -281,8 +281,8 @@
     "visible": true,
     "urls": [
       "https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
-      "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8",
-      "https://vod2live.univtec.com/manifest/3a2d8c0f-b192-46fe-bf19-776c38952fc1.m3u8"
+      "https://vod2live.univtec.com/manifest/3a2d8c0f-b192-46fe-bf19-776c38952fc1.m3u8",
+      "https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8"
     ]
   },
   {
@@ -745,7 +745,7 @@
   },
   {
     "id": "FreeTVMoviesDrama.il@SD",
-    "name": "FreeTV Movies Drama",
+    "name": "FreeTV Movies Drama (1080p)",
     "country": "IL",
     "categories": [
       "movies"
@@ -757,7 +757,7 @@
   },
   {
     "id": "FreeTVMoviesHorror.il@SD",
-    "name": "FreeTV Movies Horror",
+    "name": "FreeTV Movies Horror (1080p)",
     "country": "IL",
     "categories": [
       "movies"
@@ -793,7 +793,7 @@
   },
   {
     "id": "FreeTVMoviesIsraeli.il@SD",
-    "name": "FreeTV Movies Israeli",
+    "name": "FreeTV Movies Israeli (1080p)",
     "country": "IL",
     "categories": [
       "movies"
@@ -817,7 +817,7 @@
   },
   {
     "id": "FreeTVComedy.il@SD",
-    "name": "FreeTV Comedy",
+    "name": "FreeTV Comedy (1080p)",
     "country": "IL",
     "categories": [
       "entertainment"
@@ -841,7 +841,7 @@
   },
   {
     "id": "FreeTVLifestyle.il@SD",
-    "name": "FreeTV Lifestyle",
+    "name": "FreeTV Lifestyle (1080p)",
     "country": "IL",
     "categories": [
       "lifestyle"
@@ -883,7 +883,7 @@
   },
   {
     "id": "FreeTVMusic.il@SD",
-    "name": "FreeTV Music",
+    "name": "FreeTV Music (1080p)",
     "country": "IL",
     "categories": [],
     "visible": true,

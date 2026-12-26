@@ -1972,8 +1972,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
+      "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
@@ -2373,11 +2373,12 @@
   },
   {
     "id": "UTV.ro@SD",
-    "name": "UTV (576i)",
+    "name": "UTV (576p)",
     "country": "RO",
     "categories": [],
     "visible": true,
     "urls": [
+      "http://85.122.151.4:2323",
       "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8",
       "http://85.122.151.4:2323/"
     ]
@@ -2432,7 +2433,7 @@
   },
   {
     "id": "ArdealTV.ro@SD",
-    "name": "Ardeal TV",
+    "name": "Ardeal TV (1080p)",
     "country": "RO",
     "categories": [
       "general"

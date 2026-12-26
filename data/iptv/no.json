@@ -34,6 +34,7 @@
     "visible": true,
     "urls": [
       "http://185.19.191.171:8090/NRK1/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/no/no/unit/nrk_1_hd/index.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1/muxed.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1_dk8/muxed.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1_dk10/muxed.m3u8",
@@ -44,21 +45,20 @@
       "https://nrk-live-no.akamaized.net/nrk1_dk7/muxed.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1_dk9/muxed.m3u8",
       "https://nrk-live-no.akamaized.net/nrk1_dk6/muxed.m3u8",
-      "http://edge02.cdn.omxx.net/live/no/no/unit/nrk_1_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/no/no/unit/nrk_1_hd/index.m3u8"
     ]
   },
   {
     "id": "NRK2.no@SD",
-    "name": "NRK 2 (1080i) [Geo-blocked]",
+    "name": "NRK2",
     "country": "NO",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8",
-      "http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8"
+      "http://edge02.cdn.omxx.net/live/no/no/unit/nrk_2_hd/index.m3u8",
+      "https://nrk-live-no.akamaized.net/nrk2/muxed.m3u8"
     ]
   },
   {
@@ -119,18 +119,6 @@
     "visible": true,
     "urls": [
       "https://streamnorge.com:8088/hls/tvo.m3u8"
-    ]
-  },
-  {
-    "id": "Eurosport.no@SD",
-    "name": "Eurosport",
-    "country": "NO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485"
     ]
   },
   {

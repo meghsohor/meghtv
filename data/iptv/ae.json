@@ -465,7 +465,7 @@
   },
   {
     "id": "PMC.ae@SD",
-    "name": "PMC",
+    "name": "PMC (1080p)",
     "country": "AE",
     "categories": [
       "music"
@@ -544,8 +544,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
       "http://185.9.2.18/chid_376/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8"
     ]
   },
@@ -771,6 +771,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_premiere/index.m3u8",
       "http://edge02.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8",
       "http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8"
     ]
@@ -836,7 +837,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME"
+      "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
+      "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8"
     ]
   },
   {

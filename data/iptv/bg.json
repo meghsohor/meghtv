@@ -56,9 +56,9 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8",
       "https://shift03.isp.bg/BNT1_HD/index.m3u8",
       "http://213.91.179.28:8000/play/a046",
-      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0",
       "http://hls127.freeott.top:8080/BG_BNT_1/video.m3u8"
@@ -73,9 +73,9 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8",
       "https://shift03.isp.bg/BNT2_HD/index.m3u8",
       "http://213.91.179.28:8000/play/a049",
-      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8",
       "http://hls127.freeott.top:8080/BG_BNT_2_HD/video.m3u8"
     ]
@@ -89,9 +89,9 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8",
       "https://shift03.isp.bg/BNT3_HD/index.m3u8",
       "http://213.91.179.28:8000/play/a03x",
-      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8",
       "http://hls127.freeott.top:8080/BG_BNT_3_HD/video.m3u8"
     ]
@@ -105,9 +105,9 @@
     ],
     "visible": true,
     "urls": [
+      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8",
       "https://shift03.isp.bg/BNT4_HD/index.m3u8",
       "http://213.91.179.28:8000/play/a04u",
-      "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8",
       "http://hls127.freeott.top:8080/BG_BNT_4_HD/video.m3u8"
     ]
@@ -380,7 +380,7 @@
   },
   {
     "id": "HopeChannelBulgaria.bg@SD",
-    "name": "Hope Channel Bulgaria",
+    "name": "Hope Channel Bulgaria (1080p)",
     "country": "BG",
     "categories": [
       "religious"
@@ -541,6 +541,7 @@
     "urls": [
       "http://87.120.179.187:8000/play/a00x",
       "http://213.91.179.28:8000/play/a056",
+      "http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nickelodeon/index.m3u8",
       "http://hls127.freeott.top:8080/BG_Nickelodeon/video.m3u8"
     ]
   },
@@ -909,6 +910,7 @@
     "categories": [],
     "visible": true,
     "urls": [
+      "http://92.247.25.42:11175",
       "http://92.247.25.42:11175/"
     ]
   },
@@ -926,7 +928,7 @@
   },
   {
     "id": "DisneyJunior.bg@SD",
-    "name": "Disney Junior",
+    "name": "Disney Junior (576p)",
     "country": "BG",
     "categories": [
       "kids"
