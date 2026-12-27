@@ -8336,6 +8336,7 @@
     "urls": [
       "http://38.250.174.39:8199/play/a01d/index.m3u8",
       "http://190.93.224.42/COMEDY-CENTRAL/index.m3u8",
+      "https://streaming.onnethn.com/COMEDY_CENTRAL_HD/playlist.m3u8",
       "https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/Comedy_Central/playlist.m3u8",
       "https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8",
@@ -14078,18 +14079,6 @@
     ]
   },
   {
-    "id": "ESPNDeportes.us@HD",
-    "name": "ESPN Deportes HD (720p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://168.228.44.241:9998/play/a0dz/index.m3u8"
-    ]
-  },
-  {
     "id": "StarzEncoreSpanish.us@East",
     "name": "Starz Encore Spanish (720p)",
     "country": "US",
@@ -14364,19 +14353,6 @@
     "visible": true,
     "urls": [
       "http://livestream.usatv.com/hls/master-iUSATVLIVENET.m3u8"
-    ]
-  },
-  {
-    "id": "KidOO.us@SD",
-    "name": "KidOO (1080p) [Geo-blocked]",
-    "country": "US",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://15.204.246.24:8080/KidooHD/index.m3u8"
     ]
   },
   {
@@ -23124,18 +23100,6 @@
     ]
   },
   {
-    "id": "TeenNick.us@East",
-    "name": "TeenNick (432p)",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tvsen7.aynascope.net/teennick/index.m3u8"
-    ]
-  },
-  {
     "id": "FoodNetworkLatinAmerica.us@Panregional",
     "name": "Food Network Latin America (1080p)",
     "country": "US",
@@ -23641,32 +23605,6 @@
     ]
   },
   {
-    "id": "HBOHits.us@East",
-    "name": "HBO Hits (720p)",
-    "country": "US",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tvsen7.aynascope.net/hbo2/index.m3u8"
-    ]
-  },
-  {
-    "id": "HBO.us@East",
-    "name": "HBO (720p)",
-    "country": "US",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tvsen7.aynascope.net/hbo/index.m3u8"
-    ]
-  },
-  {
     "id": "CNNInternational.us@NorthAmerica",
     "name": "CNN International North America (1080p)",
     "country": "US",
@@ -23910,18 +23848,6 @@
     "urls": [
       "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/StarChannel.stream/chunks.m3u8"
-    ]
-  },
-  {
-    "id": "HGTV.us@East",
-    "name": "HGTV (720p)",
-    "country": "US",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tvsen7.aynascope.net/hgtv/index.m3u8"
     ]
   },
   {
@@ -27000,6 +26926,43 @@
     "visible": true,
     "urls": [
       "https://hls.botflix.tv/pleasant-programming/index.m3u8"
+    ]
+  },
+  {
+    "id": "TNTSeriesLatinAmerica.us@Mexico",
+    "name": "TNT Series Latin America Mexico (720p)",
+    "country": "US",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/TNT_SERIES/index.m3u8"
+    ]
+  },
+  {
+    "id": "UniMas.us@Central",
+    "name": "UniMas Central (720p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/UNIMAS/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBO2LatinAmerica.us@SD",
+    "name": "HBO 2 Latin America (720p)",
+    "country": "US",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/HBO2/playlist.m3u8"
     ]
   }
 ]

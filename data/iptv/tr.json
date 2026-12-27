@@ -2016,5 +2016,27 @@
       "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8"
     ]
+  },
+  {
+    "id": "RadyoGunes.tr@SD",
+    "name": "Radyo Gunes (360p)",
+    "country": "TR",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hls.radyogunes.com/live-video/visual.m3u8"
+    ]
+  },
+  {
+    "id": "KozaTV.tr@SD",
+    "name": "Koza TV",
+    "country": "TR",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8"
+    ]
   }
 ]

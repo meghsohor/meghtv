@@ -37,30 +37,6 @@
     ]
   },
   {
-    "id": "Aqjaiyq.kz@SD",
-    "name": "Aqjaiyq (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/oraltv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Aqtobe.kz@SD",
-    "name": "Aqtóbe (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/aktobetv/index.m3u8"
-    ]
-  },
-  {
     "id": "AstanaTV.kz@SD",
     "name": "Astana TV (576p)",
     "country": "KZ",
@@ -71,18 +47,6 @@
     "urls": [
       "https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv",
       "http://stream.mcquack.net/28/index.m3u8"
-    ]
-  },
-  {
-    "id": "Atyray.kz@SD",
-    "name": "Atyraý (720p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/atyrautv/index.m3u8"
     ]
   },
   {
@@ -123,30 +87,6 @@
     ]
   },
   {
-    "id": "Ertis.kz@SD",
-    "name": "Ertis (1080p) [Not 24/7]",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/pavlodartv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Jambyl.kz@SD",
-    "name": "Jambyl (360p) [Not 24/7]",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/taraztv/index.m3u8"
-    ]
-  },
-  {
     "id": "JibekJoly.kz@HD",
     "name": "Jibek Joly HD (1080p)",
     "country": "KZ",
@@ -156,18 +96,6 @@
     "visible": true,
     "urls": [
       "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Kokshe.kz@SD",
-    "name": "Kókshe (720p) [Not 24/7]",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/kokshetautv/index.m3u8"
     ]
   },
   {
@@ -194,18 +122,6 @@
     "urls": [
       "http://89.218.30.37/ktklive/live.hq/playlist.m3u8",
       "https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Mangystay.kz@SD",
-    "name": "Mańǵystaý (540p) [Not 24/7]",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/mangystautv/index.m3u8"
     ]
   },
   {
@@ -244,18 +160,6 @@
     "urls": [
       "https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv",
       "http://stream.mcquack.net/389/index.m3u8"
-    ]
-  },
-  {
-    "id": "Ontustik.kz@SD",
-    "name": "Ontústik (360p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/shymkenttv/index.m3u8"
     ]
   },
   {
@@ -298,38 +202,6 @@
     ]
   },
   {
-    "id": "Qostanai.kz@SD",
-    "name": "Qostanai (576p) [Not 24/7]",
-    "country": "KZ",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/kostanaytv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Qyzyljar.kz@SD",
-    "name": "Qyzyljar (720p)",
-    "country": "KZ",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/petropavltv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Qyzylorda.kz@SD",
-    "name": "Qyzylorda (720p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/kyzylordatv/index.m3u8"
-    ]
-  },
-  {
     "id": "RikaTV.kz@SD",
     "name": "Rika TV (480p)",
     "country": "KZ",
@@ -339,30 +211,6 @@
     "visible": true,
     "urls": [
       "https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Saryarqa.kz@SD",
-    "name": "Saryarqa (720p) [Not 24/7]",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/karagandytv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Semei.kz@SD",
-    "name": "Semeı (1080p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.kaztrk.kz/regional/semeytv/index.m3u8"
     ]
   },
   {

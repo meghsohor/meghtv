@@ -1390,5 +1390,18 @@
     "urls": [
       "https://zedhls.wns.live/hls/stream.m3u8"
     ]
+  },
+  {
+    "id": "IMAMHUSSEINTV1.ir@HD",
+    "name": "IMAMHUSSEINTV1 (1080p)",
+    "country": "IR",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://fa.imamhossaintv.com/live/ih1.m3u8",
+      "https://live.imamhossaintv.com/live/ih1.m3u8"
+    ]
   }
 ]

@@ -287,7 +287,7 @@
   },
   {
     "id": "HakkaTV.tw@SD",
-    "name": "Hakka TV",
+    "name": "Hakka TV [Not 24/7]",
     "country": "TW",
     "categories": [
       "culture"
@@ -343,13 +343,14 @@
   },
   {
     "id": "TTVNews.tw@SD",
-    "name": "TTV News",
+    "name": "TTV News [Not 24/7]",
     "country": "TW",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8",
       "https://live.wcetv.com/hls/master-ttvnews.m3u8"
     ]
   },

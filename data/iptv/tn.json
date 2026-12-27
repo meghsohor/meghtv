@@ -114,5 +114,29 @@
       "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8"
     ]
+  },
+  {
+    "id": "NessmaElJadida.tn@SD",
+    "name": "Nessma El Jadida (720p)",
+    "country": "TN",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8"
+    ]
+  },
+  {
+    "id": "AlInsenTV.tn@SD",
+    "name": "Al Insen TV (576p)",
+    "country": "TN",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/tn/xx/alinsen/index.m3u8"
+    ]
   }
 ]

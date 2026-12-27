@@ -851,7 +851,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8"
+      "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/ae/xx/zee_alwan/index.m3u8"
     ]
   },
   {
@@ -864,6 +865,19 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeAlwan.ae@Egypt",
+    "name": "Zee Alwan Egypt (576p)",
+    "country": "AE",
+    "categories": [
+      "series",
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/ar/eg/xx/zee_alwan_egypt/index.m3u8"
     ]
   }
 ]

@@ -1446,31 +1446,6 @@
     ]
   },
   {
-    "id": "GolfPlus.fr@SD",
-    "name": "Golf + (1080p) [Geo-blocked]",
-    "country": "FR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8"
-    ]
-  },
-  {
-    "id": "TMC.fr@HD",
-    "name": "TMC HD (1080p) [Geo-blocked]",
-    "country": "FR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8",
-      "http://149.62.177.107:9999/TMC/index.m3u8"
-    ]
-  },
-  {
     "id": "Europe1TV.fr@HD",
     "name": "Europe 1 TV (1080p)",
     "country": "FR",
@@ -3403,13 +3378,14 @@
   },
   {
     "id": "TraceChristmas.fr@SD",
-    "name": "Trace Christmas",
+    "name": "Trace Christmas (1080p)",
     "country": "FR",
     "categories": [
       "music"
     ],
     "visible": true,
     "urls": [
+      "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8",
       "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8"
     ]
   }

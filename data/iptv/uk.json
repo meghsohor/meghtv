@@ -973,18 +973,6 @@
     ]
   },
   {
-    "id": "EpicDrama.uk@ROM",
-    "name": "Epic Drama",
-    "country": "UK",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "http://82.78.243.219:45739/play/a01p/index.m3u8"
-    ]
-  },
-  {
     "id": "FaithWorldTV.uk@SD",
     "name": "Faith World TV (1080p)",
     "country": "UK",
@@ -1309,16 +1297,6 @@
     ]
   },
   {
-    "id": "MBC.uk@HD",
-    "name": "MBC (1080p)",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdn8.fntvchannel.com/v1/master/02eeb1726c343dc9c30c32e93dee82013e157021/FNTV-CHANNEL_CDN77/index.m3u8"
-    ]
-  },
-  {
     "id": "MiracleTV.uk@SD",
     "name": "Miracle TV (480p)",
     "country": "UK",
@@ -1453,21 +1431,6 @@
     "visible": true,
     "urls": [
       "https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "MTVGlobal.uk@SD",
-    "name": "MTV Global",
-    "country": "UK",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://85.14.32.26:8800/udp/239.100.10.67:5000",
-      "http://dvr2.kablova.tv/MTV/index.m3u8",
-      "https://shift03.isp.bg/MTVEurope/index.m3u8",
-      "http://315e5a5d.ottrast.com/iptv/MM4E93NGF5LADZ/12055/index.m3u8"
     ]
   },
   {
@@ -1676,40 +1639,6 @@
     ]
   },
   {
-    "id": "TotalmusicConcerts.uk@HD",
-    "name": "Totalmusic Concerts (720p)",
-    "country": "UK",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8"
-    ]
-  },
-  {
-    "id": "TotalmusicDance.uk@HD",
-    "name": "Totalmusic Dance (720p)",
-    "country": "UK",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8"
-    ]
-  },
-  {
-    "id": "TVWarehouse.uk@SD",
-    "name": "TV Warehouse (720p)",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tvwarehouse.r.worldssl.net/mystream.m3u8"
-    ]
-  },
-  {
     "id": "UtsavBharat.uk@SD",
     "name": "Utsav Bharat (720p)",
     "country": "UK",
@@ -1741,18 +1670,6 @@
       "http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8",
       "http://88.212.15.17/live/test_epic_drama_atk_tv/playlist.m3u8",
       "http://88.212.15.29/live/test_epic_drama_atk_tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "BBCEarth.uk@Turkiye",
-    "name": "BBC Earth Turkiye",
-    "country": "UK",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://nord.ayakkabiparti.lol/bbc/index.m3u8"
     ]
   },
   {
@@ -2902,19 +2819,6 @@
     ]
   },
   {
-    "id": "CartoonitoCEE.uk@Poland",
-    "name": "Cartoonito CEE Poland (1080p)",
-    "country": "UK",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://92.114.85.87:8007/play/a008",
-      "http://57.128.231.171:8080/303/index.m3u8"
-    ]
-  },
-  {
     "id": "ViasatEpicDrama.uk@Poland",
     "name": "Viasat Epic Drama Poland (1080p)",
     "country": "UK",
@@ -2962,18 +2866,6 @@
     "urls": [
       "https://saran-live.ercdn.net/babytv/index.m3u8",
       "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8"
-    ]
-  },
-  {
-    "id": "DAZN1.uk@Portugal",
-    "name": "DAZN 1 Portugal",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://50.7.120.34:8080/DAZN1/index.m3u8"
     ]
   },
   {
@@ -3047,30 +2939,6 @@
     "visible": true,
     "urls": [
       "http://45.186.240.164:9000/stream/54/index.m3u8"
-    ]
-  },
-  {
-    "id": "DAZN1.uk@Germany",
-    "name": "DAZN 1 Germany",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.142.104.86/stream/25/index.m3u8"
-    ]
-  },
-  {
-    "id": "DAZN2.uk@Germany",
-    "name": "DAZN 2 Germany",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.142.104.86/stream/15/index.m3u8"
     ]
   },
   {
@@ -3221,30 +3089,6 @@
     "visible": true,
     "urls": [
       "https://tv.ihypnosis.org.uk/live/index.m3u8"
-    ]
-  },
-  {
-    "id": "EuropeanRacingChannel.uk@SD",
-    "name": "European Racing Channel",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0"
-    ]
-  },
-  {
-    "id": "ClublandTV.uk@SD",
-    "name": "Clubland TV (576i)",
-    "country": "UK",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001"
     ]
   },
   {
@@ -3817,6 +3661,80 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "BBCEarth.uk@Romania",
+    "name": "BBC Earth Romania (576i)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/ert/usergenrx8ofzq1kr-got.htm"
+    ]
+  },
+  {
+    "id": "AMCEurope.uk@Romania",
+    "name": "AMC Europe Romania (576i)",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/amece/usergenrx3oq1ervvkr.m3u8"
+    ]
+  },
+  {
+    "id": "CartoonitoMENA.uk@Turkiye",
+    "name": "Cartoonito MENA Turkiye (1080p)",
+    "country": "UK",
+    "categories": [
+      "animation",
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "BabyTV.uk@UK",
+    "name": "BabyTV (576p)",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8"
+    ]
+  },
+  {
+    "id": "GODTV.uk@UKEurope",
+    "name": "GOD TV (1080p)",
+    "country": "UK",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8"
+    ]
+  },
+  {
+    "id": "KICCTV.uk@SD",
+    "name": "KICC TV (720p)",
+    "country": "UK",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.mdc.akamaized.net/live/ngrp:kicctv_web/playlist.m3u8",
+      "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8"
     ]
   }
 ]

@@ -3547,5 +3547,29 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nickelodeon/index.m3u8"
     ]
+  },
+  {
+    "id": "VSportFootball.se@SD",
+    "name": "V Sport Football (720p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_football/index.m3u8"
+    ]
+  },
+  {
+    "id": "VSportExtra.se@SD",
+    "name": "V Sport Extra (1080p)",
+    "country": "SE",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_extra/index.m3u8"
+    ]
   }
 ]

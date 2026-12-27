@@ -306,7 +306,8 @@
     "visible": true,
     "urls": [
       "https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8",
-      "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8"
+      "https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8",
+      "https://s5.hopslan.com/ARD0/index.m3u8"
     ]
   },
   {
@@ -795,7 +796,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8"
+      "https://mdrtvsahls.akamaized.net/hls/live/2016879/mdrtvsa/index.m3u8",
+      "https://mdr-live.ard-mcdn.de/mdr/sa/hls/de/master360p1200.m3u8"
     ]
   },
   {
@@ -808,6 +810,7 @@
     "visible": true,
     "urls": [
       "https://mdrtvthhls.akamaized.net/hls/live/2016880/mdrtvth/index.m3u8",
+      "https://mdr-live.ard-mcdn.de/mdr/th/hls/de/master360p1200.m3u8",
       "https://dash4.antik.sk/live/test_mdr_tizen/playlist.m3u8"
     ]
   },
@@ -887,7 +890,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8"
+      "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+      "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master_540m3u8"
     ]
   },
   {
@@ -1283,7 +1287,8 @@
     "visible": false,
     "urls": [
       "https://cldf-hlsgw.r53.cdn.tv1.eu/1000153copo/hk1.m3u8",
-      "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1/_definst_/live/video/hk1_de.smil/playlist.m3u8"
+      "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1/_definst_/live/video/hk1_de.smil/playlist.m3u8",
+      "https://bttv-live-z.r53.cdn.tv1.eu/13014bundestag-hk1-abr/live_or/13014bundestag-hk1/live_or_8000/chunks_dvr.m3u8"
     ]
   },
   {
@@ -1452,7 +1457,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8"
+      "https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8",
+      "https://rbb-live.ard-mcdn.de/rbb/berlin/hls/de/master540p1600.m3u8"
     ]
   },
   {
@@ -4064,13 +4070,14 @@
   },
   {
     "id": "hrfernsehen.de@HD",
-    "name": "hr-fernsehen HD",
+    "name": "hr-fernsehen HD (576p) [Geo-blocked]",
     "country": "DE",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://hr-live.ard-mcdn.de/hr/live/hls/de/master540p1600.m3u8",
       "https://dash4.antik.sk/live/test_hr_tizen/playlist.m3u8"
     ]
   },
@@ -4088,13 +4095,14 @@
   },
   {
     "id": "KiKA.de@HD",
-    "name": "KiKA HD",
+    "name": "KiKA HD (576p) [Geo-blocked]",
     "country": "DE",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "https://kika-live.ard-mcdn.de/kika/live/hls/de/master540p1600.m3u8",
       "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8"
     ]
   },
@@ -4867,6 +4875,50 @@
     "visible": true,
     "urls": [
       "https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8"
+    ]
+  },
+  {
+    "id": "One.de@HD",
+    "name": "One HD (360p) [Geo-blocked]",
+    "country": "DE",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8"
+    ]
+  },
+  {
+    "id": "SRFernsehen.de@HD",
+    "name": "SR Fernsehen HD (576p) [Geo-blocked]",
+    "country": "DE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8"
+    ]
+  },
+  {
+    "id": "ARDalpha.de@HD",
+    "name": "ARD-alpha HD (576p) [Geo-blocked]",
+    "country": "DE",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
+    ]
+  },
+  {
+    "id": "SWRFernsehenRheinlandPfalz.de@HD",
+    "name": "SWR Fernsehen Rheinland-Pfalz HD (576p) [Geo-blocked]",
+    "country": "DE",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8"
     ]
   }
 ]

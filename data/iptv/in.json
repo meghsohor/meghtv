@@ -11358,5 +11358,65 @@
     "urls": [
       "http://45.251.32.131:8096/TLC_HD/index.m3u8"
     ]
+  },
+  {
+    "id": "ZeeTV.in@SD",
+    "name": "Zee TV (576p)",
+    "country": "IN",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeClassic.in@SD",
+    "name": "Zee Classic (576p)",
+    "country": "IN",
+    "categories": [
+      "classic"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeBollywood.in@SD",
+    "name": "Zee Bollywood (576p)",
+    "country": "IN",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeTalkies.in@SD",
+    "name": "Zee Talkies (1080p)",
+    "country": "IN",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8"
+    ]
+  },
+  {
+    "id": "ZeeBanglaSonar.in@SD",
+    "name": "Zee Bangla Sonar (576p)",
+    "country": "IN",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8"
+    ]
   }
 ]

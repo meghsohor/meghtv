@@ -1972,8 +1972,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+      "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
@@ -2802,6 +2802,90 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryChannel.ro@SD",
+    "name": "Discovery Channel (576i)",
+    "country": "RO",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8"
+    ]
+  },
+  {
+    "id": "BalcanMusicTV.ro@HD",
+    "name": "Balcan Music TV (576i)",
+    "country": "RO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/balkmus/usergenko4x0g.m3u8"
+    ]
+  },
+  {
+    "id": "ViasatNature.ro@SD",
+    "name": "Viasat Nature (576i)",
+    "country": "RO",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vnature/usergenrnd2g9eqk.m3u8"
+    ]
+  },
+  {
+    "id": "ViasatHistory.ro@SD",
+    "name": "Viasat History (576i)",
+    "country": "RO",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vhis/usergenrnd4v6g8eigt.m3u8"
+    ]
+  },
+  {
+    "id": "ViasatExplore.ro@SD",
+    "name": "Viasat Explore (576i)",
+    "country": "RO",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.doloresmanga.xyz/vexplr/usergenrnd7ke5lgt.m3u8"
+    ]
+  },
+  {
+    "id": "Diva.ro@SD",
+    "name": "Diva SD (576i)",
+    "country": "RO",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8"
+    ]
+  },
+  {
+    "id": "ChristmasMagic.ro@SD",
+    "name": "Christmas Magic (720p)",
+    "country": "RO",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8"
     ]
   }
 ]
