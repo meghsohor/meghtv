@@ -2527,30 +2527,6 @@
     ]
   },
   {
-    "id": "DigiAnimalWorld.ro@SD",
-    "name": "Digi Animal World (480p)",
-    "country": "RO",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.colatvromania.com/digianimalw/manifest",
-      "https://dokagents.site/live/digianimalw/mono.m3u8"
-    ]
-  },
-  {
-    "id": "DigiLife.ro@SD",
-    "name": "Digi Life (480p)",
-    "country": "RO",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://live.colatvromania.com/digilife/manifest",
-      "https://dokagents.site/live/digilife/mono.m3u8"
-    ]
-  },
-  {
     "id": "RepublikaNewsTV.ro@SD",
     "name": "RepublikaNews TV",
     "country": "RO",
@@ -2560,32 +2536,6 @@
     "visible": true,
     "urls": [
       "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8"
-    ]
-  },
-  {
-    "id": "DigiWorld.ro@SD",
-    "name": "Digi World (480p)",
-    "country": "RO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.colatvromania.com/digiworld/manifest",
-      "https://dokagents.site/live/digiworld/mono.m3u8"
-    ]
-  },
-  {
-    "id": "PrimaComedy.ro@SD",
-    "name": "Prima Comedy (480p)",
-    "country": "RO",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.colatvromania.com/primacomedy/manifest",
-      "https://dokagents.site/live/primacomedy/mono.m3u8"
     ]
   },
   {
@@ -2886,6 +2836,18 @@
     "visible": true,
     "urls": [
       "https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoMix.ro@SD",
+    "name": "Disco Mix",
+    "country": "RO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8002/play/a07w/index.m3u8"
     ]
   }
 ]

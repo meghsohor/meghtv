@@ -537,57 +537,57 @@
   },
   {
     "id": "IRIB1.ir@SD",
-    "name": "IRIB 1 (576p)",
+    "name": "IRIB1 (1080p)",
     "country": "IR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8",
       "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_1/index.m3u8"
     ]
   },
   {
     "id": "IRIB2.ir@SD",
-    "name": "IRIB 2 (1082p)",
+    "name": "IRIB2 (1080p)",
     "country": "IR",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
       "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8"
     ]
   },
   {
     "id": "IRIB3.ir@SD",
-    "name": "IRIB 3 (1082p)",
+    "name": "IRIB3 (1082p)",
     "country": "IR",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
       "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8"
     ]
   },
   {
     "id": "IRIB4.ir@SD",
-    "name": "IRIB 4 (576p)",
+    "name": "IRIB4 (576p)",
     "country": "IR",
     "categories": [
       "culture"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
       "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8"
     ]
   },
@@ -759,29 +759,29 @@
   },
   {
     "id": "NamayeshTV.ir@SD",
-    "name": "Namayesh TV (576p)",
+    "name": "Namayesh (1080p)",
     "country": "IR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
       "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_namayesh/index.m3u8"
     ]
   },
   {
     "id": "Nasim.ir@SD",
-    "name": "Nasim (576p)",
+    "name": "Nasim (1080p)",
     "country": "IR",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8",
       "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_5/index.m3u8"
     ]
   },
@@ -809,15 +809,15 @@
   },
   {
     "id": "IRIBOmid.ir@SD",
-    "name": "IRIB Omid (1082p)",
+    "name": "Omid (1080p)",
     "country": "IR",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8"
     ]
   },
@@ -986,15 +986,15 @@
   },
   {
     "id": "Tamasha.ir@SD",
-    "name": "Tamasha (1082p)",
+    "name": "Tamasha (1080p)",
     "country": "IR",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8"
     ]
   },
@@ -1210,16 +1210,6 @@
     ]
   },
   {
-    "id": "DejTV.ir@HD",
-    "name": "Dej TV",
-    "country": "IR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://rdejhls.wns.live/hls/stream.m3u8"
-    ]
-  },
-  {
     "id": "EPlanetTV.ir@SD",
     "name": "EPlanet TV",
     "country": "IR",
@@ -1359,16 +1349,6 @@
     "visible": true,
     "urls": [
       "https://itnhls.wns.live/hls/stream.m3u8"
-    ]
-  },
-  {
-    "id": "ZedTV.ir@HD",
-    "name": "Zed TV",
-    "country": "IR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://zedhls.wns.live/hls/stream.m3u8"
     ]
   },
   {

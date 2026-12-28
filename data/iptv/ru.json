@@ -1910,20 +1910,20 @@
   },
   {
     "id": "RTenEspanol.ru@SD",
-    "name": "RT en Espanol (1080p)",
+    "name": "RT en Espanol (720p)",
     "country": "RU",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://168.196.127.137:6001/play/a0a9/index.m3u8",
       "https://live-evg10.tv360.bitel.com.pe/bitel/rt/playlist.m3u8",
       "https://streaming.thestream.cyou/live/46.m3u8",
       "https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8",
       "https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8",
       "https://rt-esp.rttv.com/dvr/rtesp/playlist.m3u8",
       "https://rt-esp.rttv.com/live/rtesp/playlist.m3u8",
+      "http://168.196.127.137:6001/play/a0a9/index.m3u8",
       "http://15.204.246.24:8080/RTHD/index.m3u8"
     ]
   },
@@ -1999,14 +1999,13 @@
   },
   {
     "id": "Russia1.ru@SD",
-    "name": "Russia-1 (1080p)",
+    "name": "Russia-1 SD (576p)",
     "country": "RU",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8",
       "http://109.207.243.18/2/index.m3u8",
       "https://live-gtrk.smotrim.ru/vgtrk/abakan/russia1-sd/index.m3u8",
       "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8",
@@ -2092,6 +2091,7 @@
       "https://live-gtrk.smotrim.ru/vgtrk/yaroslavl/russia1-sd/index.m3u8",
       "https://streaming.televizor-24-tochka.ru/live/5.m3u8",
       "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8",
+      "http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8",
       "http://31.148.5.241/kanal_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8",
       "https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8",
@@ -2687,20 +2687,6 @@
     "visible": true,
     "urls": [
       "https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8"
-    ]
-  },
-  {
-    "id": "SmileTV.ru@SD",
-    "name": "Smile TV (720p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8",
-      "https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8",
-      "https://stream8.cinerama.uz/1425/tracks-v1a1/mono.m3u8"
     ]
   },
   {

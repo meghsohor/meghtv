@@ -165,18 +165,6 @@
     ]
   },
   {
-    "id": "ORF2.at@HD",
-    "name": "ORF 2 (720p)",
-    "country": "AT",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://orf2-247.mdn.ors.at/orf/orf2/qxa-247/manifest.m3u8"
-    ]
-  },
-  {
     "id": "ORFIII.at@HD",
     "name": "ORF III HD (720p)",
     "country": "AT",
@@ -360,15 +348,15 @@
   },
   {
     "id": "ServusTV.at@SD",
-    "name": "ServusTV (576p)",
+    "name": "ServusTV (1080p) [Geo-blocked]",
     "country": "AT",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "https://wer.hopslan.com/servuz1/index.m3u8",
       "https://stv-live.akamaized.net/hls/live/20001604/lingeoSTVATwebPri-MSL5/master.m3u8",
+      "https://wer.hopslan.com/servuz1/index.m3u8",
       "https://s6.hopslan.com/servuz1/index.m3u8",
       "https://stv-live.akamaized.net/hls/live/2031011/lingeoSTVATwebPri/master.m3u8"
     ]

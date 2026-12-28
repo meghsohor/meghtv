@@ -1571,18 +1571,6 @@
     ]
   },
   {
-    "id": "ETVMusic.in@HD",
-    "name": "ETV Music (1080p)",
-    "country": "IN",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ETVNews.in@HD",
     "name": "ETV News (1080p)",
     "country": "IN",
@@ -2054,19 +2042,6 @@
       "https://cdn.pishow.tv/ott/live/1043/master.m3u8",
       "https://fta.ektv.in/live/586/master.m3u8",
       "https://streams.tangotv.in/INDIATV/ORIGIN/index.m3u8"
-    ]
-  },
-  {
-    "id": "IndiaTVAapKiAdalat.in@SD",
-    "name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
-    "country": "IN",
-    "categories": [
-      "documentary",
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8"
     ]
   },
   {
@@ -2793,7 +2768,6 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
       "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8",
       "https://mumbai-edge.smartplaytv.in/NDTVIndia/index.m3u8",
       "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTVIndia.m3u8",
@@ -2802,6 +2776,7 @@
       "https://mumt03.tangotv.in/Dsly5z3HNDTVINDIA/index.m3u8",
       "https://samitaorigin.tangotv.in/NDTVINDIA/SAMITAORIGIN/index.m3u8",
       "https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8",
+      "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8",
       "http://edge01.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8"
     ]
   },
@@ -11287,13 +11262,14 @@
   },
   {
     "id": "DiscoveryScience.in@SD",
-    "name": "Discovery Science (1080p)",
+    "name": "Discovery Science (576p)",
     "country": "IN",
     "categories": [
       "science"
     ],
     "visible": true,
     "urls": [
+      "http://45.251.32.131:8096/DISCOVERY_SCIENCE/index.m3u8",
       "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8",
       "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
     ]
@@ -11417,6 +11393,78 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8"
+    ]
+  },
+  {
+    "id": "AnimalPlanet.in@SD",
+    "name": "Animal Planet (576p)",
+    "country": "IN",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8"
+    ]
+  },
+  {
+    "id": "AnimalPlanet.in@HD",
+    "name": "Animal Planet HD (1080p)",
+    "country": "IN",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryTurbo.in@SD",
+    "name": "Discovery Turbo (576p)",
+    "country": "IN",
+    "categories": [
+      "auto"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8"
+    ]
+  },
+  {
+    "id": "InvestigationDiscovery.in@SD",
+    "name": "Investigation Discovery (576p)",
+    "country": "IN",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8"
+    ]
+  },
+  {
+    "id": "InvestigationDiscovery.in@HD",
+    "name": "Investigation Discovery HD (1080p)",
+    "country": "IN",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryKids.in@SD",
+    "name": "Discovery Kids (576p)",
+    "country": "IN",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8"
     ]
   }
 ]

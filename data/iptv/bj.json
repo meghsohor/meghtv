@@ -73,18 +73,6 @@
     ]
   },
   {
-    "id": "ORTBTV.bj@HD",
-    "name": "ORTB TV (1080i)",
-    "country": "BJ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8"
-    ]
-  },
-  {
     "id": "SpeedlineTV.bj@SD",
     "name": "Speedline TV",
     "country": "BJ",

@@ -83,19 +83,6 @@
     ]
   },
   {
-    "id": "AzTV.az@HD",
-    "name": "Az TV HD [Geo-blocked]",
-    "country": "AZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.32.44.154/aztv/index.m3u8",
-      "http://185.32.44.154:80/aztv/index.m3u8"
-    ]
-  },
-  {
     "id": "AzadTV.az@HD",
     "name": "Azad TV HD",
     "country": "AZ",
@@ -119,32 +106,6 @@
       "https://az.tvstream.az/hls/stream5/stream.m3u8",
       "https://operativmm.az/tvs/arb24/stream/index.m3u8",
       "http://185.32.44.154/arb24/index.m3u8"
-    ]
-  },
-  {
-    "id": "ARB24.az@HD",
-    "name": "ARB 24 HD [Geo-blocked]",
-    "country": "AZ",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.32.44.154/arb24/index.m3u8",
-      "http://185.32.44.154:80/arb24/index.m3u8"
-    ]
-  },
-  {
-    "id": "CBC.az@HD",
-    "name": "CBC [Geo-blocked]",
-    "country": "AZ",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "http://185.118.50.218/cbc/video.m3u8",
-      "http://185.118.50.218:80/cbc/video.m3u8"
     ]
   },
   {

@@ -441,18 +441,6 @@
     ]
   },
   {
-    "id": "MCOTHD.th@HD",
-    "name": "MCOT HD",
-    "country": "TH",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "MONO29.th@SD",
     "name": "MONO 29 (576p)",
     "country": "TH",

@@ -13,16 +13,16 @@
   },
   {
     "id": "APlusTV.pk@SD",
-    "name": "A-Plus TV (576p)",
+    "name": "A-Plus TV",
     "country": "PK",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
       "http://115.42.65.142:9981/stream/channelid/113328724",
-      "http://103.86.135.164:9981/stream/channelid/1522598263?profile=pass&ticket=8F210F02E7EF3471D45EFD9B293E0E07CE3532BF",
-      "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8"
+      "http://103.86.135.164:9981/stream/channelid/1522598263?profile=pass&ticket=8F210F02E7EF3471D45EFD9B293E0E07CE3532BF"
     ]
   },
   {
@@ -63,15 +63,15 @@
   },
   {
     "id": "ABNNews.pk@SD",
-    "name": "ABN News (1080p)",
+    "name": "ABN News (360p)",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://115.42.65.142:9981/stream/channelid/966869781",
-      "https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8"
+      "https://vodzong.mjunoon.tv:8087/streamtest/ABN-161/playlist.m3u8",
+      "http://115.42.65.142:9981/stream/channelid/966869781"
     ]
   },
   {
@@ -453,8 +453,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://119.156.228.231:9983/stream/channelid/1893273325?profile=pass&ticket=B3DB50D5930411D593B973B8404789C46D3559B8",
       "https://vodzong.mjunoon.tv:8087/streamtest/JalwaTV-135/live/135M/chunks.m3u8",
+      "http://119.156.228.231:9983/stream/channelid/1893273325?profile=pass&ticket=B3DB50D5930411D593B973B8404789C46D3559B8",
       "http://116.90.120.149:8000/play/a0tv/index.m3u8"
     ]
   },
@@ -645,28 +645,28 @@
   },
   {
     "id": "MasalaTV.pk@SD",
-    "name": "Masala TV (576p)",
+    "name": "Masala TV",
     "country": "PK",
     "categories": [
       "cooking"
     ],
     "visible": true,
     "urls": [
-      "http://103.250.28.74:8000/play/a02x/index.m3u8",
-      "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8"
+      "https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8",
+      "http://103.250.28.74:8000/play/a02x/index.m3u8"
     ]
   },
   {
     "id": "MashriqTV.pk@SD",
-    "name": "Mashriq TV (576p)",
+    "name": "Mashriq TV",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "http://103.250.28.74:8000/play/a02s/index.m3u8",
-      "https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8"
+      "https://cdn4.mjunoon.tv:8087/streamtest/108M/chunks.m3u8",
+      "http://103.250.28.74:8000/play/a02s/index.m3u8"
     ]
   },
   {
@@ -714,8 +714,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://103.250.28.74:8000/play/a01p/index.m3u8",
-      "https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8"
+      "https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8",
+      "http://103.250.28.74:8000/play/a01p/index.m3u8"
     ]
   },
   {
@@ -906,8 +906,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://103.250.28.74:8000/play/a022/index.m3u8",
-      "https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8"
+      "https://vodzong.mjunoon.tv:8087/streamtest/SAMAA-173/playlist.m3u8",
+      "http://103.250.28.74:8000/play/a022/index.m3u8"
     ]
   },
   {

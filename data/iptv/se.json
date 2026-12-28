@@ -2184,16 +2184,6 @@
     ]
   },
   {
-    "id": "SVTBarnSVT24.se@HD",
-    "name": "SVT Barn/SVT24 (1080p) [Geo-blocked]",
-    "country": "SE",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://svt-live-channel.akamaized.net/l6/se/svtb/master-fmp4.m3u8?defaultSubLang=1&format=hls"
-    ]
-  },
-  {
     "id": "7thHeaven.se@SE",
     "name": "7th Heaven",
     "country": "SE",

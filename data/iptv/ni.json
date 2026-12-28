@@ -231,18 +231,6 @@
     ]
   },
   {
-    "id": "Canal12.ni@SD",
-    "name": "Canal 12 (576p)",
-    "country": "NI",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.228.234.9:8000/play/a06s/index.m3u8"
-    ]
-  },
-  {
     "id": "NicaPlus.ni@HD",
     "name": "Nica+ (720p) [Not 24/7]",
     "country": "NI",

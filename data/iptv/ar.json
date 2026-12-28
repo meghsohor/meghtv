@@ -945,21 +945,6 @@
     ]
   },
   {
-    "id": "DisneyChannelLatinAmerica.ar@PanregionalHD",
-    "name": "Disney Channel Latin America Panregional HD (1080p)",
-    "country": "AR",
-    "categories": [
-      "animation",
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://138.59.227.20:8000/play/a06w/index.m3u8",
-      "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8",
-      "http://190.11.225.124:5000/live/disney_hd/playlist.m3u8"
-    ]
-  },
-  {
     "id": "DisneyJrLatinAmerica.ar@Panregional",
     "name": "Disney Jr. Latin America (576p)",
     "country": "AR",
@@ -1848,18 +1833,6 @@
     ]
   },
   {
-    "id": "TelePosadas.ar@HD",
-    "name": "Tele Posadas HD (576p) [Not 24/7]",
-    "country": "AR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://lbgo.bozztv.com/giatv/giatv-teleposadastv/teleposadastv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Volver.ar@SD",
     "name": "Volver (1080p)",
     "country": "AR",
@@ -2000,19 +1973,6 @@
     ]
   },
   {
-    "id": "Encuentro.ar@SD",
-    "name": "Encuentro (720p)",
-    "country": "AR",
-    "categories": [
-      "culture"
-    ],
-    "visible": true,
-    "urls": [
-      "http://138.59.227.20:8000/play/a05s/index.m3u8",
-      "http://190.128.214.97:64333/play/a014/index.m3u8"
-    ]
-  },
-  {
     "id": "Telefe.ar@SD",
     "name": "Telefe (720p)",
     "country": "AR",
@@ -2036,19 +1996,6 @@
     "visible": true,
     "urls": [
       "https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8"
-    ]
-  },
-  {
-    "id": "Pakapaka.ar@SD",
-    "name": "Pakapaka (1080p)",
-    "country": "AR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://138.59.227.20:8000/play/a05t/index.m3u8",
-      "http://190.128.214.97:64333/play/a02r/index.m3u8"
     ]
   },
   {
@@ -2102,19 +2049,6 @@
       "http://190.121.140.222:8081/SPACE/index.m3u8",
       "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8",
       "https://cdnbarinas.tvzamora.com/space/index.m3u8"
-    ]
-  },
-  {
-    "id": "FoxSports.ar@SD",
-    "name": "Fox Sports (1080p)",
-    "country": "AR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://138.59.227.20:8000/play/a085/index.m3u8",
-      "http://158.172.155.130:8000/play/a09x/index.m3u8"
     ]
   },
   {

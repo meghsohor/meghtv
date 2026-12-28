@@ -653,12 +653,12 @@
     "urls": [
       "http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8",
       "http://38.19.41.46:8081/MTV/index.m3u8",
-      "http://168.196.127.137:6001/play/a06y/index.m3u8",
       "http://181.224.200.5:2277/play/a0do/index.m3u8",
       "http://190.121.140.222:8081/GOLDEN/index.m3u8",
       "http://138.121.15.230:9002/GOLDEN/index.m3u8",
       "https://streaming.onnethn.com/GOLDEN_HD/index.m3u8",
       "https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8",
+      "http://168.196.127.137:6001/play/a06y/index.m3u8",
       "http://209.14.115.253:8081/GOLDEN/index.m3u8"
     ]
   },
@@ -672,8 +672,8 @@
       "http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8",
       "http://38.19.41.46:8081/GOLDENEDGE/index.m3u8",
       "http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8",
-      "http://168.196.127.137:6001/play/a09p/index.m3u8",
       "http://181.224.200.5:2277/play/a0bd/index.m3u8",
+      "http://168.196.127.137:6001/play/a09p/index.m3u8",
       "http://181.78.12.119:16123/play/ch47/index.m3u8",
       "http://209.14.115.253:8081/GOLDEN-EDGE/index.m3u8"
     ]
@@ -1239,7 +1239,9 @@
     "id": "Teleritmo.mx@SD",
     "name": "Teleritmo (720p) [Not 24/7]",
     "country": "MX",
-    "categories": [],
+    "categories": [
+      "music"
+    ],
     "visible": true,
     "urls": [
       "https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8"
@@ -1709,11 +1711,11 @@
     ],
     "visible": true,
     "urls": [
-      "http://168.196.127.137:6001/play/a08o/index.m3u8",
       "http://200.115.120.1:8000/play/ca129/index.m3u8",
       "http://206.135.11.174:8010/play/a0lq/index.m3u8",
       "https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8",
-      "http://200.115.96.61:9090/play/a0i5/index.m3u8"
+      "http://200.115.96.61:9090/play/a0i5/index.m3u8",
+      "http://168.196.127.137:6001/play/a08o/index.m3u8"
     ]
   },
   {
@@ -1793,8 +1795,8 @@
     "visible": true,
     "urls": [
       "http://45.171.64.30:6060/play/a00w/index.m3u8",
-      "http://168.196.127.137:6001/play/a08r/index.m3u8",
       "https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8",
+      "http://168.196.127.137:6001/play/a08r/index.m3u8",
       "http://45.228.234.9:8000/play/a06i/index.m3u8"
     ]
   },
@@ -1836,15 +1838,15 @@
   },
   {
     "id": "MC.mx@SD",
-    "name": "MC (1080p)",
+    "name": "MC (720p)",
     "country": "MX",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "http://168.196.127.137:6001/play/a070/index.m3u8",
-      "http://45.5.118.152:8000/play/a03r/index.m3u8"
+      "http://45.5.118.152:8000/play/a03r/index.m3u8",
+      "http://168.196.127.137:6001/play/a070/index.m3u8"
     ]
   },
   {
@@ -1873,7 +1875,10 @@
     "id": "CanalOnce.mx@HD",
     "name": "Canal Once (1080p)",
     "country": "MX",
-    "categories": [],
+    "categories": [
+      "culture",
+      "education"
+    ],
     "visible": true,
     "urls": [
       "https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8"
@@ -2093,18 +2098,6 @@
     "visible": true,
     "urls": [
       "http://15.204.142.109:22880/DIRECTV-ARGENTINA-AZMUNDO/INTERNACIONAL/video.m3u8"
-    ]
-  },
-  {
-    "id": "SkySports1.mx@SD",
-    "name": "Sky Sports 1 (1080p)",
-    "country": "MX",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://45.228.234.9:8000/play/a06b/index.m3u8"
     ]
   },
   {

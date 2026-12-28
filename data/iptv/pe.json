@@ -355,18 +355,6 @@
     ]
   },
   {
-    "id": "Canal21Huancayo.pe@SD",
-    "name": "Canal 21 Huancayo (720p)",
-    "country": "PE",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Canal21Huancayo.pe@HD",
     "name": "Canal 21 Huancayo (720p)",
     "country": "PE",

@@ -2038,5 +2038,17 @@
     "urls": [
       "https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8"
     ]
+  },
+  {
+    "id": "Cine5TV.tr@SD",
+    "name": "Cine 5 TV (1080p)",
+    "country": "TR",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8"
+    ]
   }
 ]

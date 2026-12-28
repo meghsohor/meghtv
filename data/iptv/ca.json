@@ -305,7 +305,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8"
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8",
+      "http://204.15.194.229:5004/auto/v5.1"
     ]
   },
   {
@@ -805,6 +806,7 @@
     "visible": true,
     "urls": [
       "https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8",
+      "http://204.15.194.229:5004/auto/v25.1",
       "https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8"
     ]
   },
@@ -856,7 +858,9 @@
     "visible": false,
     "urls": [
       "https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
-      "https://temp2.isilive.ca/live/_definst_/ontla/house-en-cc/playlist.m3u8"
+      "https://temp2.isilive.ca/live/_definst_/ontla/house-en-cc/playlist.m3u8",
+      "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
+      "https://origin-http-delivery.isilive.ca/live/_definst_/ontla/house-fr/playlist.m3u8"
     ]
   },
   {
@@ -1530,18 +1534,6 @@
     ]
   },
   {
-    "id": "StingrayRockAlternative.ca@SD",
-    "name": "Stingray Rock Alternative (1080p)",
-    "country": "CA",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8"
-    ]
-  },
-  {
     "id": "StingrayRomanceLatino.ca@SD",
     "name": "Stingray Romance Latino (1080p)",
     "country": "CA",
@@ -2095,6 +2087,18 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8"
+    ]
+  },
+  {
+    "id": "Citytv.ca@HD",
+    "name": "Citytv",
+    "country": "CA",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://204.15.194.229:5004/auto/v57.1"
     ]
   }
 ]

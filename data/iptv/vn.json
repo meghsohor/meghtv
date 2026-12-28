@@ -133,16 +133,6 @@
     ]
   },
   {
-    "id": "DakLakTV.vn@HD",
-    "name": "Đắk Lắk TV (720p)",
-    "country": "VN",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8"
-    ]
-  },
-  {
     "id": "DienBienTV.vn@SD",
     "name": "Dien Bien TV (1080p)",
     "country": "VN",
@@ -249,30 +239,6 @@
     ]
   },
   {
-    "id": "LaoCaiTV.vn@HD",
-    "name": "Lào Cai TV (1080p)",
-    "country": "VN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.baolaocai.vn/channel2/stream.m3u8"
-    ]
-  },
-  {
-    "id": "NgheAnTV.vn@HD",
-    "name": "Nghệ An TV (1080p)",
-    "country": "VN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8"
-    ]
-  },
-  {
     "id": "ONKids.vn@SD",
     "name": "ON Kids (720p)",
     "country": "VN",
@@ -317,16 +283,6 @@
     "urls": [
       "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8",
       "https://qpvn.vn/live/qpvn/master.m3u8"
-    ]
-  },
-  {
-    "id": "QuangNgaiTV.vn@HD",
-    "name": "Quảng Ngãi TV1 (1080p)",
-    "country": "VN",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8"
     ]
   },
   {
@@ -509,7 +465,7 @@
   },
   {
     "id": "VietnamToday.vn@HD",
-    "name": "Vietnam Today (1080p)",
+    "name": "Vietnam Today (1080p) [Geo-blocked]",
     "country": "VN",
     "categories": [],
     "visible": true,
@@ -517,19 +473,6 @@
       "https://amagi-live.ondemandkorea.com/amgplt0456.m3u8",
       "https://live.tvon.vn/s8/hls/vntoday/index.m3u8",
       "https://vips-livecdn.fptplay.net/live/media/vietnamtoday/live-hls-avc/index.m3u8"
-    ]
-  },
-  {
-    "id": "VinhLongTV1.vn@HD",
-    "name": "Vinh Long TV 1 (576p) [Not 24/7]",
-    "country": "VN",
-    "categories": [
-      "news",
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8"
     ]
   },
   {
@@ -1106,18 +1049,6 @@
     "visible": true,
     "urls": [
       "https://vmttv.dpdns.org/tv360?id=187"
-    ]
-  },
-  {
-    "id": "HTV7.vn@HD",
-    "name": "HTV7 (1080p)",
-    "country": "VN",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=193"
     ]
   },
   {

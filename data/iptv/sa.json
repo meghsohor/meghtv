@@ -1,17 +1,5 @@
 [
   {
-    "id": "MBCMood.sa@SD",
-    "name": "MBC Mood (1080p)",
-    "country": "SA",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8"
-    ]
-  },
-  {
     "id": "MakkahTV.sa@SD",
     "name": "Makkah [Geo-blocked]",
     "country": "SA",
@@ -422,8 +410,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
       "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
+      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8"
     ]
   },

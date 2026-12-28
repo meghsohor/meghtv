@@ -72,41 +72,6 @@
     ]
   },
   {
-    "id": "MTV3.fi@SD",
-    "name": "MTV3 (720p)",
-    "country": "FI",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live-fi.tvkaista.net/mtv3/live.m3u8",
-      "http://195.222.7.17:8002/ch352"
-    ]
-  },
-  {
-    "id": "MTVAva.fi@SD",
-    "name": "MTV Ava (720p)",
-    "country": "FI",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live-fi.tvkaista.net/ava/live.m3u8"
-    ]
-  },
-  {
-    "id": "MTVSub.fi@SD",
-    "name": "MTV Sub (720p)",
-    "country": "FI",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://live-fi.tvkaista.net/sub/live.m3u8"
-    ]
-  },
-  {
     "id": "MTVUutiset.fi@SD",
     "name": "MTV Uutiset (720p)",
     "country": "FI",
@@ -228,42 +193,42 @@
   },
   {
     "id": "YleTV1.fi@SD",
-    "name": "Yle TV1 (720p)",
+    "name": "YLE TV 1 (1080p) [Not 24/7]",
     "country": "FI",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8",
       "https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8",
       "https://live-fi.tvkaista.net/yle-tv1/live.m3u8",
-      "https://yletv.akamaized.net/hls/live/622365/yletv1fin/playlist.m3u8"
+      "https://yletv.akamaized.net/hls/live/622365/yletv1fin/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8"
     ]
   },
   {
     "id": "YleTV2.fi@SD",
-    "name": "Yle TV2 (1080p)",
+    "name": "YLE TV 2 (1080p) [Not 24/7]",
     "country": "FI",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8",
       "https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8",
       "https://live-fi.tvkaista.net/yle-tv2/live.m3u8",
       "https://yletv.akamaized.net/hls/live/622366/yletv2fin/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8"
     ]
   },
   {
     "id": "YleTeemaFem.fi@SD",
-    "name": "Yle Teema & Fem (1080p)",
+    "name": "YLE TV Teema & Fem (1080p) [Not 24/7]",
     "country": "FI",
     "categories": [],
     "visible": true,
     "urls": [
-      "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8",
       "https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8",
       "https://live-fi.tvkaista.net/yle-teema-fem/live.m3u8",
       "https://yletv.akamaized.net/hls/live/622367/yletvteemafemfin/playlist.m3u8",
+      "http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8"
     ]
   },

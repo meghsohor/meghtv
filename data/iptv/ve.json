@@ -793,18 +793,6 @@
     ]
   },
   {
-    "id": "UN24.ve@untv720",
-    "name": "UN24 (720p)",
-    "country": "VE",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://59d39900ebfb8.streamlock.net/untv-720/untv-720/playlist.m3u8"
-    ]
-  },
-  {
     "id": "UniTV.ve@SD",
     "name": "UniTV (720p)",
     "country": "VE",

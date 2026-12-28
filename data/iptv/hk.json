@@ -70,7 +70,9 @@
     "id": "HOYInfotainment.hk@HD",
     "name": "HOY Infotainment (1080p) [Geo-blocked]",
     "country": "HK",
-    "categories": [],
+    "categories": [
+      "news"
+    ],
     "visible": true,
     "urls": [
       "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8"

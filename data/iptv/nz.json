@@ -37,16 +37,6 @@
     ]
   },
   {
-    "id": "KordiaTV.nz@SD",
-    "name": "Kordia TV (1080p)",
-    "country": "NZ",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8"
-    ]
-  },
-  {
     "id": "ParliamentTV.nz@SD",
     "name": "Parliament TV (1080p)",
     "country": "NZ",
@@ -136,6 +126,60 @@
     "visible": true,
     "urls": [
       "https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8"
+    ]
+  },
+  {
+    "id": "Three.nz@SD",
+    "name": "Three (576p) [Geo-blocked]",
+    "country": "NZ",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://sky-three-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-three-prod-v1/03b4d8aa-0335-4565-b68f-acff084906c3/2.m3u8"
+    ]
+  },
+  {
+    "id": "SkyOpen.nz@SD",
+    "name": "Sky Open (576p) [Geo-blocked]",
+    "country": "NZ",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://sky-sky-open-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-sky-open-prod-v1/8407b73a-e2fe-4f93-b8f6-c08b01739675/0.m3u8"
+    ]
+  },
+  {
+    "id": "Bravo.nz@SD",
+    "name": "Bravo (576p) [Geo-blocked]",
+    "country": "NZ",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://sky-bravo-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-bravo-prod-v1/751c01e0-26a3-4ede-b230-c6f707f9a9a0/0.m3u8"
+    ]
+  },
+  {
+    "id": "Rush.nz@SD",
+    "name": "Rush (576p) [Geo-blocked]",
+    "country": "NZ",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://sky-rush-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-rush-prod-v1/87d528c4-aa34-40c6-a827-29420b7e625d/0.m3u8"
+    ]
+  },
+  {
+    "id": "eden.nz@SD",
+    "name": "eden (576p) [Geo-blocked]",
+    "country": "NZ",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://sky-eden-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-eden-prod-v1/42b13924-8352-492e-8c72-de300a27efa9/1.m3u8"
     ]
   }
 ]

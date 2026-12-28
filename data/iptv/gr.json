@@ -752,16 +752,6 @@
     ]
   },
   {
-    "id": "ZouglaTV.gr@HD",
-    "name": "Zougla TV (720p)",
-    "country": "GR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ERTKids.gr@HD",
     "name": "ERT Kids (1080p) [Geo-blocked]",
     "country": "GR",

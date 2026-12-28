@@ -400,7 +400,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://193.24.244.60:1001/udp/239.254.4.122:6060"
+      "http://193.24.244.60:1001/udp/239.254.4.122:6060",
+      "https://edge06.cdn.emitel.pl/bpk-tv/Puls2_HD/hbbtv-hls/index.m3u8"
     ]
   },
   {
