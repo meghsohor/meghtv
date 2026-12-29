@@ -6188,7 +6188,8 @@
     ],
     "visible": false,
     "urls": [
-      "https://bloomberg.com/media-manifest/streams/eu.m3u8"
+      "https://bloomberg.com/media-manifest/streams/eu.m3u8",
+      "http://94.130.33.171:8089/78/index.m3u8"
     ]
   },
   {
@@ -10730,7 +10731,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://212.5.144.156:8080/natgeo/index.m3u8"
+      "http://212.5.144.156:8080/natgeo/index.m3u8",
+      "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8"
     ]
   },
   {
@@ -26003,7 +26005,7 @@
   },
   {
     "id": "DisneyXD.us@East",
-    "name": "Disney XD (1080p)",
+    "name": "Disney XD (720p)",
     "country": "US",
     "categories": [
       "kids"
@@ -26960,6 +26962,29 @@
     "visible": true,
     "urls": [
       "https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8"
+    ]
+  },
+  {
+    "id": "StudioUniversalLatinAmerica.us@Mexico",
+    "name": "Studio Universal Latin America Mexico (720p)",
+    "country": "US",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/STUDIO_UNIVERSAL_HD/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Fite.us@SD",
+    "name": "Fite (720p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8",
+      "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
     ]
   }
 ]

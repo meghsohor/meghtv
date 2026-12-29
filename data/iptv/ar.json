@@ -1507,7 +1507,9 @@
     "id": "TelefeInternacional.ar@SD",
     "name": "Telefe Internacional (1080p)",
     "country": "AR",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://200.115.120.1:8000/play/ca016/index.m3u8",

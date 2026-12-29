@@ -20,8 +20,9 @@
     ],
     "visible": true,
     "urls": [
-      "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
+      "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
       "https://cdn-globecast.akamaized.net/live/eds/kuwait_tv1/hls_roku/index.m3u8",
+      "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8"
     ]
@@ -36,6 +37,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
       "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8"
@@ -50,6 +52,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist_b4000000_t64MTA4MHA=.m3u8",
       "https://kwtktvaqta.cdn.mangomolo.com/ktvaq/smil:tktvaq.stream.smil/chunklist.m3u8"
     ]
   },
@@ -62,6 +65,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
       "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8"
     ]
   },
@@ -74,6 +78,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
       "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist.m3u8"
     ]
   },
@@ -86,9 +91,11 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+      "https://kwtktvata.cdn.mangomolo.com/ktva/smil:ktva.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
+      "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8",
       "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
-      "https://kwtktvata.cdn.mangomolo.com/ktva/smil:ktva.stream.smil/chunklist.m3u8",
-      "https://cdn-globecast.akamaized.net/live/eds/ktv_al_akhbar/hls_roku/ktv_al_akhbar.m3u8"
+      "https://kwtktvata.cdn.mangomolo.com/ktva/smil:ktva.stream.smil/chunklist.m3u8"
     ]
   },
   {
@@ -100,6 +107,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
       "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8"
     ]
   },
@@ -112,6 +120,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
       "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8"
     ]
   },

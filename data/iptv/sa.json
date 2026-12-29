@@ -141,7 +141,8 @@
       "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
       "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
       "https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8",
-      "https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8"
+      "https://list.iptvcat.com/my_list/s/c40a8dcdb403912a5a3d6a2a7b6be679.m3u8",
+      "https://live.msnetworks.net/saudi-tv/master.m3u8"
     ]
   },
   {
@@ -769,6 +770,18 @@
     "visible": true,
     "urls": [
       "https://m3u8-byte.alwaysdata.net/live/17.m3u8"
+    ]
+  },
+  {
+    "id": "MPlus.sa@SD",
+    "name": "M+ (1080p)",
+    "country": "SA",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8"
     ]
   }
 ]

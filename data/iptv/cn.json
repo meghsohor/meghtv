@@ -2209,7 +2209,9 @@
     "id": "FujianStraitsTV.cn@SD",
     "name": "Fujian Straits TV",
     "country": "CN",
-    "categories": [],
+    "categories": [
+      "general"
+    ],
     "visible": true,
     "urls": [
       "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8"

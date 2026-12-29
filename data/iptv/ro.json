@@ -1089,6 +1089,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/porkynema/usergenrnd0ek16ane0rfkew4l.m3u8",
       "http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
       "https://live.colatvromania.com/procinema/manifest",
@@ -1972,6 +1973,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
       "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
@@ -1989,6 +1991,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp",
       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8",
       "http://92.83.151.161:8808/play/a04d/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk4%2Fusergendk9g3ks42t3n-got.htm",
@@ -2058,13 +2061,14 @@
   },
   {
     "id": "DigiSport2.ro@SD",
-    "name": "Digi Sport 2 (1080i)",
+    "name": "Digi Sport 2 (576i)",
     "country": "RO",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp",
       "http://92.83.151.161:8808/play/a046/index.m3u8",
       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fkuruk1.xn--okq6e.shop%2Fkuk2%2Fusergendx0ul1ltsDx9lgcdwqrnd-got.htm"
     ]
@@ -2715,6 +2719,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp",
       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8"
     ]
   },
@@ -2848,6 +2853,42 @@
     "visible": true,
     "urls": [
       "http://91.235.165.117:8002/play/a07w/index.m3u8"
+    ]
+  },
+  {
+    "id": "DigiSport1.ro@SD",
+    "name": "Digi Sport 1 (576i)",
+    "country": "RO",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp"
+    ]
+  },
+  {
+    "id": "ComedyCentral.ro@SD",
+    "name": "Comedy Central (576i)",
+    "country": "RO",
+    "categories": [
+      "comedy"
+    ],
+    "visible": true,
+    "urls": [
+      "https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8"
+    ]
+  },
+  {
+    "id": "MarosvasarhelyiRadioRomania.ro@SD",
+    "name": "Marosvasarhelyi Radio Romania (576p)",
+    "country": "RO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream3.srr.ro/live/radio-muresm/playlist.m3u8"
     ]
   }
 ]

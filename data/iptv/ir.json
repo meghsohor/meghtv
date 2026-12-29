@@ -1383,5 +1383,18 @@
       "http://fa.imamhossaintv.com/live/ih1.m3u8",
       "https://live.imamhossaintv.com/live/ih1.m3u8"
     ]
+  },
+  {
+    "id": "ImamHusseinTV1Farsi.ir@HD",
+    "name": "Imam Hussein TV1 Farsi (1080p)",
+    "country": "IR",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://fa.imamhossaintv.com/live/ih1.m3u8",
+      "https://live.imamhossaintv.com/live/ih1.m3u8"
+    ]
   }
 ]

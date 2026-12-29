@@ -818,6 +818,8 @@
     "urls": [
       "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8",
       "http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8",
+      "http://94.130.33.171:8089/4/index.m3u8",
+      "http://94.130.33.171:8089/5/index.m3u8",
       "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.mpd",
       "https://vs-cmaf-push-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_two_hd/pc_hd_abr_v2.mpd",
       "https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/mobile_wifi_main_hd_abr_v2.m3u8",
@@ -1318,25 +1320,31 @@
   },
   {
     "id": "MTA1World.uk@SD",
-    "name": "MTA1 World (720p)",
+    "name": "MTA1 World (1080p)",
     "country": "UK",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
+      "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8",
+      "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8",
+      "https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8",
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta1_world_main/prod_mta1_world_main-origin-v1/index-hls.m3u8",
       "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8"
     ]
   },
   {
     "id": "MTA2Europe.uk@SD",
-    "name": "MTA2 Europe (720p)",
+    "name": "MTA2 Europe (1080p)",
     "country": "UK",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8",
       "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8"
     ]
   },
@@ -1349,6 +1357,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta3_alarabia/prod_mta3_alarabia-origin-v1/index-hls.m3u8",
       "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8"
     ]
   },
@@ -1361,6 +1370,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8",
       "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8"
     ]
   },
@@ -1373,6 +1383,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8",
       "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8"
     ]
   },
@@ -1385,6 +1396,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8",
       "https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8"
     ]
   },
@@ -1397,6 +1409,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8",
       "https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8"
     ]
   },
@@ -1409,6 +1422,7 @@
     ],
     "visible": true,
     "urls": [
+      "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8",
       "https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8"
     ]
   },
@@ -1839,6 +1853,7 @@
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8",
       "http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8",
+      "http://94.130.33.171:8089/34/index.m3u8",
       "https://vs-cmaf-pushb-uk.live.fastly.md.bbci.co.uk/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.mpd",
       "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/mobile_wifi_main_hd_abr_v2.m3u8",
       "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/pc_hd_abr_v2.m3u8",
@@ -1856,6 +1871,11 @@
     "visible": true,
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
+      "http://94.130.33.171:8089/1/index.m3u8",
+      "http://94.130.33.171:8089/2/index.m3u8",
+      "http://94.130.33.171:8089/97/index.m3u8",
+      "http://94.130.33.171:8089/98/index.m3u8",
+      "http://94.130.33.171:8089/99/index.m3u8",
       "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/iptv_hd_abr_v1.mpd",
       "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/pc_hd_abr_v2.mpd",
       "https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/mobile_wifi_main_hd_abr_v2.m3u8",
@@ -2631,13 +2651,14 @@
   },
   {
     "id": "TrueCrime.uk@SD",
-    "name": "True Crime UK (720p)",
+    "name": "True Crime (1080p)",
     "country": "UK",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
+      "http://94.130.33.171:8089/49/index.m3u8",
       "https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8",
       "https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8"
     ]
@@ -2741,6 +2762,8 @@
     "visible": true,
     "urls": [
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
+      "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8",
+      "http://94.130.33.171:8089/9/index.m3u8",
       "https://lb.iptvnetwork.net/ls28/10104/playlist.m3u8"
     ]
   },
@@ -3188,7 +3211,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8",
+      "http://94.130.33.171:8089/72/index.m3u8"
     ]
   },
   {
@@ -3226,7 +3250,9 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8",
+      "http://94.130.33.171:8089/6/index.m3u8",
+      "http://94.130.33.171:8089/7/index.m3u8"
     ]
   },
   {
@@ -3250,7 +3276,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8",
+      "http://94.130.33.171:8089/23/index.m3u8"
     ]
   },
   {
@@ -3262,7 +3289,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8",
+      "http://94.130.33.171:8089/24/index.m3u8"
     ]
   },
   {
@@ -3274,7 +3302,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8",
+      "http://94.130.33.171:8089/25/index.m3u8"
     ]
   },
   {
@@ -3739,7 +3768,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8"
+      "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8",
+      "http://94.130.33.171:8089/45/index.m3u8"
     ]
   },
   {
@@ -3752,6 +3782,201 @@
     "visible": true,
     "urls": [
       "http://94.130.33.171:8089/37/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyMix.uk@SD",
+    "name": "Sky Mix (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/43/index.m3u8"
+    ]
+  },
+  {
+    "id": "AMCEurope.uk@UK",
+    "name": "AMC Europe (1080p)",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "Channel5.uk@SD",
+    "name": "Channel 5 (1080p)",
+    "country": "UK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8",
+      "http://94.130.33.171:8089/12/index.m3u8"
+    ]
+  },
+  {
+    "id": "E4.uk@SD",
+    "name": "E4 (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/E4/index.m3u8",
+      "http://94.130.33.171:8089/27/index.m3u8"
+    ]
+  },
+  {
+    "id": "Really.uk@SD",
+    "name": "Really (576p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/55/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyArts.uk@SD",
+    "name": "Sky Arts (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/20/index.m3u8"
+    ]
+  },
+  {
+    "id": "More4.uk@SD",
+    "name": "More4 (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/28/index.m3u8"
+    ]
+  },
+  {
+    "id": "4seven.uk@SD",
+    "name": "4seven (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/29/index.m3u8"
+    ]
+  },
+  {
+    "id": "UW.uk@SD",
+    "name": "U&W (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/30/index.m3u8",
+      "http://94.130.33.171:8089/46/index.m3u8"
+    ]
+  },
+  {
+    "id": "5STAR.uk@SD",
+    "name": "5STAR (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/31/index.m3u8"
+    ]
+  },
+  {
+    "id": "5USA.uk@SD",
+    "name": "5USA (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/32/index.m3u8"
+    ]
+  },
+  {
+    "id": "UYesterday.uk@SD",
+    "name": "U&Yesterday (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/44/index.m3u8"
+    ]
+  },
+  {
+    "id": "5Action.uk@SD",
+    "name": "5Action (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/54/index.m3u8"
+    ]
+  },
+  {
+    "id": "Challenge.uk@SD",
+    "name": "Challenge (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/56/index.m3u8"
+    ]
+  },
+  {
+    "id": "GREATtv.uk@SD",
+    "name": "GREAT! tv (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/60/index.m3u8"
+    ]
+  },
+  {
+    "id": "UDrama.uk@SD",
+    "name": "U&Drama (1080p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/61/index.m3u8"
+    ]
+  },
+  {
+    "id": "KMTV.uk@SD",
+    "name": "KMTV (720p)",
+    "country": "UK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8"
     ]
   }
 ]

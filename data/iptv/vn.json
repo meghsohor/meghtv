@@ -37,13 +37,13 @@
   },
   {
     "id": "AnNinhTV.vn@HD",
-    "name": "An Ninh TV HD (1080p)",
+    "name": "ANTV (1080p)",
     "country": "VN",
     "categories": [],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=20",
       "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=20",
       "https://live.tvon.vn/g2/vtv1/video_hd_compat/playlist.m3u8",
       "https://live.fptplay53.net/fnxhd2/anninhtv_vhls.smil/chunklist.m3u8"
     ]
@@ -156,9 +156,9 @@
     "visible": true,
     "urls": [
       "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=53",
       "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
-      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8"
+      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=53"
     ]
   },
   {
@@ -727,7 +727,7 @@
   },
   {
     "id": "HTV3.vn@SD",
-    "name": "HTV3 (1080p)",
+    "name": "HTV3 (720p)",
     "country": "VN",
     "categories": [
       "series",
@@ -736,27 +736,27 @@
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=192",
-      "https://dethich.pw/htv3/index.m3u8"
+      "https://dethich.pw/htv3/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=192"
     ]
   },
   {
     "id": "HTV7.vn@SD",
-    "name": "HTV7 (1080p)",
+    "name": "HTV7 (720p)",
     "country": "VN",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=193",
       "https://dethich.pw/htv7/index.m3u8",
-      "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8"
+      "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=193"
     ]
   },
   {
     "id": "HTV9.vn@SD",
-    "name": "HTV9 (1080p)",
+    "name": "HTV9 (720p)",
     "country": "VN",
     "categories": [
       "news",
@@ -764,8 +764,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=194",
-      "https://dethich.pw/htv9/index.m3u8"
+      "https://dethich.pw/htv9/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=194"
     ]
   },
   {
@@ -864,15 +864,15 @@
   },
   {
     "id": "ONVieGiaiTri.vn@HD",
-    "name": "ON Vie Giai Tri (1080p)",
+    "name": "ON Vie Giai Tri (1080i)",
     "country": "VN",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=180",
-      "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd"
+      "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=180"
     ]
   },
   {
@@ -901,15 +901,15 @@
   },
   {
     "id": "ONVieDramas.vn@SD",
-    "name": "ON Vie Dramas (1080i)",
+    "name": "ON Vie Dramas (1080p)",
     "country": "VN",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=177",
-      "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd"
+      "https://tv.vietanhtv.top/vieon/vieon.php?id=vie-dramas-hd",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=177"
     ]
   },
   {
@@ -1001,7 +1001,7 @@
   },
   {
     "id": "VinhLongTV5.vn@SD",
-    "name": "Vinh Long TV 5 (1080p)",
+    "name": "Vinh Long TV 5 (720p)",
     "country": "VN",
     "categories": [
       "culture",
@@ -1011,8 +1011,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=91",
-      "https://dethich.pw/thvl5/index.m3u8"
+      "https://dethich.pw/thvl5/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=91"
     ]
   },
   {
@@ -1053,7 +1053,7 @@
   },
   {
     "id": "HTV2.vn@HD",
-    "name": "HTV2 (1080p)",
+    "name": "HTV2 (720p)",
     "country": "VN",
     "categories": [
       "entertainment",
@@ -1061,21 +1061,21 @@
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=191",
-      "https://dethich.pw/htv2/index.m3u8"
+      "https://dethich.pw/htv2/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=191"
     ]
   },
   {
     "id": "HTV4.vn@HD",
-    "name": "HTV4 (1080p)",
+    "name": "HTV4 (720p)",
     "country": "VN",
     "categories": [
       "education"
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=9",
-      "https://dethich.pw/htv4/index.m3u8"
+      "https://dethich.pw/htv4/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=9"
     ]
   },
   {

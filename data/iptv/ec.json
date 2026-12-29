@@ -560,8 +560,8 @@
     "visible": true,
     "urls": [
       "http://45.224.97.181:9999/Teleamazonas/index.m3u8",
-      "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
       "https://teleamazonas-live.cdn.vustreams.com/live/fd4ab346-b4e3-4628-abf0-b5a1bc192428/live.isml/fd4ab346-b4e3-4628-abf0-b5a1bc192428.m3u8",
+      "http://157.100.248.242:8080/TeleamazonasHD/index.m3u8",
       "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8"
     ]
   },

@@ -2050,5 +2050,17 @@
     "urls": [
       "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8"
     ]
+  },
+  {
+    "id": "AlZahraTVTurkish.tr@SD",
+    "name": "Al Zahra TV Turkish (720p)",
+    "country": "TR",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.al-zahratv.com/live/playlist.m3u8"
+    ]
   }
 ]

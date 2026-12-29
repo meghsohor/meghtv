@@ -691,5 +691,44 @@
     "urls": [
       "https://andam.uk/ytlive/nrtsport/index.m3u8"
     ]
+  },
+  {
+    "id": "ImamHusseinTV2Arabic.iq@SD",
+    "name": "Imam Hussein TV2 Arabic (1080p)",
+    "country": "IQ",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://ar.imamhossaintv.com/live/ih2.m3u8",
+      "https://live.imamhossaintv.com/live/ih2.m3u8"
+    ]
+  },
+  {
+    "id": "ImamHusseinTV3English.iq@SD",
+    "name": "Imam Hussein TV3 English (1080p)",
+    "country": "IQ",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://en.imamhossaintv.com/live/ih3.m3u8",
+      "https://live.imamhossaintv.com/live/ih3.m3u8"
+    ]
+  },
+  {
+    "id": "ImamHusseinTV4Urdu.iq@SD",
+    "name": "Imam Hussein TV4 Urdu (1080p)",
+    "country": "IQ",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://ur.imamhossaintv.com/live/ih4.m3u8",
+      "https://live.imamhossaintv.com/live/ih4.m3u8"
+    ]
   }
 ]

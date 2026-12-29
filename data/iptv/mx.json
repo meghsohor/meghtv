@@ -1303,6 +1303,7 @@
     "visible": true,
     "urls": [
       "https://streaming.alwaysdata.net/tudn.php",
+      "https://streaming.onnethn.com/TUDN_HD/playlist.m3u8",
       "http://45.5.118.152:8000/play/a08n/index.m3u8"
     ]
   },
@@ -1802,13 +1803,14 @@
   },
   {
     "id": "MultiPremier.mx@SD",
-    "name": "MultiPremier (1080p)",
+    "name": "MultiPremier (720p)",
     "country": "MX",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
+      "https://streaming.onnethn.com/MULTIPREMIER/playlist.m3u8",
       "http://168.196.127.137:6001/play/a08n/index.m3u8"
     ]
   },
@@ -2256,6 +2258,18 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8"
+    ]
+  },
+  {
+    "id": "CineMexicano.mx@SD",
+    "name": "Cine Mexicano (720p)",
+    "country": "MX",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8"
     ]
   }
 ]

@@ -124,13 +124,14 @@
   },
   {
     "id": "AVTKhyber.pk@SD",
-    "name": "AVT Khyber (1080p)",
+    "name": "AVT Khyber (720p)",
     "country": "PK",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/avy-khyber/master.m3u8",
       "http://115.42.65.142:9981/stream/channelid/1380586642"
     ]
   },
@@ -181,6 +182,7 @@
     "visible": true,
     "urls": [
       "https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8",
+      "https://live.msnetworks.net/discover-pk/master.m3u8",
       "http://103.86.135.164:9981/stream/channelid/2073419458?profile=pass&ticket=461AC76A96B0E3DC1FCFBFCF318709B61B2D3F5B",
       "http://103.86.135.164:9981/stream/channelid/2089283490?profile=pass&ticket=BB7D99860884A453E7DEA789EDFB5114621FEDED",
       "http://116.90.120.149:8000/play/a0s8/index.m3u8",
@@ -197,7 +199,8 @@
     "visible": true,
     "urls": [
       "https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
-      "https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8"
+      "https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8",
+      "https://live.msnetworks.net/dunya-news/master.m3u8"
     ]
   },
   {
@@ -209,7 +212,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8"
+      "https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8",
+      "https://live.msnetworks.net/express-ent/master.m3u8"
     ]
   },
   {
@@ -497,13 +501,14 @@
   },
   {
     "id": "Kay2HD.pk@SD",
-    "name": "Kay2 HD (1080p)",
+    "name": "Kay2 HD (720p)",
     "country": "PK",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/kay-2/master.m3u8",
       "http://103.250.28.74:8000/play/a027/index.m3u8"
     ]
   },
@@ -828,25 +833,27 @@
   },
   {
     "id": "PTVNews.pk@SD",
-    "name": "PTV News (1080p)",
+    "name": "PTV News (720p)",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/ptv-news/master.m3u8",
       "http://103.250.28.74:8000/play/a017/index.m3u8"
     ]
   },
   {
     "id": "PTVSports.pk@SD",
-    "name": "PTV Sports (1080p)",
+    "name": "PTV Sports (720p)",
     "country": "PK",
     "categories": [
       "sports"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/ptv-sports/master.m3u8",
       "http://103.250.28.74:8000/play/a019/index.m3u8",
       "https://tvsen7.aynascope.net/Sports1/index.m3u8"
     ]
@@ -1007,7 +1014,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://121.91.61.106:8000/play/a04h/index.m3u8"
+      "http://121.91.61.106:8000/play/a04h/index.m3u8",
+      "https://live.msnetworks.net/ten-sports/master.m3u8"
     ]
   },
   {
@@ -1081,7 +1089,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8"
+      "https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8",
+      "https://live.msnetworks.net/ary-news/master.m3u8"
     ]
   },
   {
@@ -1236,7 +1245,56 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62"
+      "http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62",
+      "https://live.msnetworks.net/ptv-home/master.m3u8"
+    ]
+  },
+  {
+    "id": "GeoNews.pk@SD",
+    "name": "Geo News (720p)",
+    "country": "PK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/geo-news/master.m3u8"
+    ]
+  },
+  {
+    "id": "HumSitaray.pk@SD",
+    "name": "Hum Sitaray (480p)",
+    "country": "PK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/hum-sitaray/master.m3u8"
+    ]
+  },
+  {
+    "id": "PTVGlobal.pk@SD",
+    "name": "PTV Global (720p)",
+    "country": "PK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/ptv-global/master.m3u8"
+    ]
+  },
+  {
+    "id": "ASports.pk@SD",
+    "name": "A Sports (720p)",
+    "country": "PK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/a-sports/master.m3u8"
     ]
   }
 ]
