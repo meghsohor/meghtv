@@ -48,31 +48,34 @@
     "visible": true,
     "urls": [
       "https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8",
+      "http://stream.smashmalta.com:25461/smash/public/1",
       "http://80.79.6.221:25461/smash/public/1"
     ]
   },
   {
     "id": "TVM.mt@SD",
-    "name": "TVM [Geo-blocked]",
+    "name": "TVM (720p) [Geo-blocked]",
     "country": "MT",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "http://stream.smashmalta.com:25461/smash/public/19",
       "http://80.79.6.221:25461/smash/public/19",
       "https://stream.smashmalta.com:25463/live/webplayer/livestream/19.m3u8"
     ]
   },
   {
     "id": "TVMnewsPlus.mt@SD",
-    "name": "TVM News+ [Geo-blocked]",
+    "name": "TVMnews+ (720p) [Geo-blocked]",
     "country": "MT",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "http://stream.smashmalta.com:25461/smash/public/20",
       "http://80.79.6.221:25461/smash/public/20"
     ]
   },
@@ -86,6 +89,18 @@
     "visible": true,
     "urls": [
       "https://med-tv-it.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-medtv-1-restreaming/bitok/eyJzdGlkIjoiMGUzYjU2OWQtYTY3NC00ZDQxLThmZmMtNjA2NWU5YzMwNTViIiwibWt0IjoiaXQiLCJjaCI6IjUiLCJwdGYiOjV9/hls/main.m3u8"
+    ]
+  },
+  {
+    "id": "TVMsportPlus.mt@SD",
+    "name": "TVMsport+ (720p) [Geo-blocked]",
+    "country": "MT",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://stream.smashmalta.com:25461/smash/public/29"
     ]
   }
 ]

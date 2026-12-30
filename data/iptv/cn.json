@@ -65,7 +65,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://go.bkpcp.top/mg/bjws"
+      "http://go.bkpcp.top/mg/bjws",
+      "http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR"
     ]
   },
   {
@@ -1051,7 +1052,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8"
+      "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
+      "http://27.41.251.17:1080/hls/523/index.m3u8"
     ]
   },
   {
@@ -1162,7 +1164,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8"
+      "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8",
+      "http://27.41.251.17:1080/hls/525/index.m3u8"
     ]
   },
   {
@@ -2264,6 +2267,28 @@
     "visible": true,
     "urls": [
       "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8"
+    ]
+  },
+  {
+    "id": "ChaozhouComprehensiveChannel.cn@SD",
+    "name": "Chaozhou Comprehensive Channel",
+    "country": "CN",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://27.41.251.17:1080/hls/503/index.m3u8"
+    ]
+  },
+  {
+    "id": "GlobalTravelChannel.cn@SD",
+    "name": "Global Travel Channel",
+    "country": "CN",
+    "categories": [
+      "travel"
+    ],
+    "visible": true,
+    "urls": [
+      "http://120.76.248.139/live/bfgd/4200000147.m3u8"
     ]
   }
 ]

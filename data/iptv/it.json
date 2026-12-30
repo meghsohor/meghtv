@@ -3575,7 +3575,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8"
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8",
+      "http://stream.smashmalta.com:25461/smash/public/50"
     ]
   },
   {
@@ -4012,6 +4013,18 @@
     "visible": true,
     "urls": [
       "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "MatchMusic.it@HD",
+    "name": "Match Music (1080p)",
+    "country": "IT",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8"
     ]
   }
 ]

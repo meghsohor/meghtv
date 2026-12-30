@@ -2201,18 +2201,6 @@
     ]
   },
   {
-    "id": "DiscoveryHomeHealthLatinAmerica.mx@Panregional",
-    "name": "Discovery Home & Health Latin America (1080p)",
-    "country": "MX",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/homehealth/index.m3u8"
-    ]
-  },
-  {
     "id": "FOXCentral.mx@Pamana",
     "name": "FOX Central Pamana (1080p)",
     "country": "MX",
@@ -2270,6 +2258,30 @@
     "visible": true,
     "urls": [
       "https://streaming.onnethn.com/CINE_MEXICANO/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "AzClic.mx@SD",
+    "name": "Az Clic (1080p)",
+    "country": "MX",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a02s/index.m3u8"
+    ]
+  },
+  {
+    "id": "FOXCentral.mx@Costa",
+    "name": "FOX Central (1080p)",
+    "country": "MX",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a039/index.m3u8"
     ]
   }
 ]

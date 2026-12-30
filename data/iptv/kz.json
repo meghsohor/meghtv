@@ -37,19 +37,6 @@
     ]
   },
   {
-    "id": "AstanaTV.kz@SD",
-    "name": "Astana TV (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/astana/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/28/index.m3u8"
-    ]
-  },
-  {
     "id": "Balapan.kz@HD",
     "name": "Balapan HD (1080p)",
     "country": "KZ",
@@ -74,19 +61,6 @@
     ]
   },
   {
-    "id": "Channel7.kz@SD",
-    "name": "Channel 7 (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/27/index.m3u8"
-    ]
-  },
-  {
     "id": "JibekJoly.kz@HD",
     "name": "Jibek Joly HD (1080p)",
     "country": "KZ",
@@ -96,19 +70,6 @@
     "visible": true,
     "urls": [
       "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "KTK.kz@SD",
-    "name": "KTK (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/ktk/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/26/index.m3u8"
     ]
   },
   {
@@ -147,19 +108,6 @@
     "visible": true,
     "urls": [
       "https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8"
-    ]
-  },
-  {
-    "id": "NTK.kz@SD",
-    "name": "NTK (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/389/index.m3u8"
     ]
   },
   {
@@ -289,42 +237,6 @@
     ]
   },
   {
-    "id": "24KZ.kz@SD",
-    "name": "24KZ (576p)",
-    "country": "KZ",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "AlmatyTV.kz@SD",
-    "name": "Almaty TV (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/almaty/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "Khabar.kz@SD",
-    "name": "Khabar (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/habar/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
     "id": "Qazaqstan.kz@SD",
     "name": "Qazaqstan (1080p)",
     "country": "KZ",
@@ -337,88 +249,6 @@
       "https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv",
       "http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?authid=0&key=txiptv&playlive=0",
       "http://120.70.60.179:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=0&authid=0"
-    ]
-  },
-  {
-    "id": "Balapan.kz@SD",
-    "name": "Balapan (576p)",
-    "country": "KZ",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "TuranTV.kz@SD",
-    "name": "Turan TV (576p)",
-    "country": "KZ",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/turan_tv/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "ChannelOneEurasia.kz@SD",
-    "name": "Channel One Eurasia (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/perviy_kanal_evrasia/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "JibekJoly.kz@SD",
-    "name": "Jibek Joly (576p)",
-    "country": "KZ",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/jibek_joly/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "Mirovoekino.kz@SD",
-    "name": "Mirovoe kino (1080p)",
-    "country": "KZ",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "KinoBoevik.kz@SD",
-    "name": "KinoBoevik (1080p)",
-    "country": "KZ",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "SportPlusQazaqstan.kz@SD",
-    "name": "Sport+ Qazaqstan (1080p)",
-    "country": "KZ",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv"
     ]
   }
 ]

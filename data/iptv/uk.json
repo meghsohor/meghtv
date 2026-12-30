@@ -31,6 +31,7 @@
       "https://live-gbnews-ssai-test.simplestreamcdn.com/v1/master/82267e84b9e5053b3fd0ade12cb1a146df74169a/gbnews-live-TEST/index.m3u8",
       "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
       "https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8",
+      "http://94.130.33.171:8089/178/index.m3u8",
       "https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8",
       "https://amg01076-lightningintern-gbnews-samsunguk-0lu52.amagi.tv/playlist.m3u8",
       "https://a-cdn.klowdtv.com/live3/gbnews_720p/playlist.m3u8",
@@ -516,19 +517,6 @@
     ]
   },
   {
-    "id": "Jail.uk@SD",
-    "name": "Jail",
-    "country": "UK",
-    "categories": [
-      "documentary",
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://e85541db4ae943d9b5a09477d6b1d8ab.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Jail/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Now70s.uk@Poland",
     "name": "NOW 70s (720p)",
     "country": "UK",
@@ -651,7 +639,7 @@
   },
   {
     "id": "AkaalChannel.uk@SD",
-    "name": "Akaal Channel (396p) [Geo-blocked]",
+    "name": "Akaal Channel (396p)",
     "country": "UK",
     "categories": [
       "religious"
@@ -887,6 +875,7 @@
     "visible": true,
     "urls": [
       "https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8",
+      "http://94.130.33.171:8089/202/index.m3u8",
       "https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8"
     ]
   },
@@ -915,18 +904,6 @@
     "urls": [
       "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8",
       "https://ap02.iqplay.tv:8082/iqb8002/d33ntv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "DerTV.uk@SD",
-    "name": "Der TV",
-    "country": "UK",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.berosat.live/hls/der-tv/der-tv.m3u8"
     ]
   },
   {
@@ -1060,18 +1037,6 @@
     "visible": true,
     "urls": [
       "https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "FMTV.uk@SD",
-    "name": "Frecuencia Musical TV [Not 24/7]",
-    "country": "UK",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://s2.tvdatta.com:3307/hybrid/play.m3u8"
     ]
   },
   {
@@ -1222,7 +1187,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8"
+      "https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8",
+      "https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8"
     ]
   },
   {
@@ -1814,18 +1780,6 @@
     "urls": [
       "http://41.180.140.146:4202/bysid/6972",
       "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd"
-    ]
-  },
-  {
-    "id": "CBeebies.uk@HD",
-    "name": "CBeebies HD",
-    "country": "UK",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd"
     ]
   },
   {
@@ -2764,6 +2718,7 @@
       "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
       "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8",
       "http://94.130.33.171:8089/9/index.m3u8",
+      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(c4)/manifest_sd.mpd",
       "https://lb.iptvnetwork.net/ls28/10104/playlist.m3u8"
     ]
   },
@@ -2873,18 +2828,6 @@
     ]
   },
   {
-    "id": "GODTVAsia.uk@SD",
-    "name": "GOD TV Asia (576p)",
-    "country": "UK",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "PBSAmerica.uk@SD",
     "name": "PBS America (576p)",
     "country": "UK",
@@ -2942,6 +2885,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://45.130.161.15:8000/play/a019/index.m3u8",
       "http://45.186.240.164:9000/stream/54/index.m3u8"
     ]
   },
@@ -3017,7 +2961,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8"
+      "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8",
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444175"
     ]
   },
   {
@@ -3053,7 +2998,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8"
+      "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8",
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444035"
     ]
   },
   {
@@ -3829,7 +3775,8 @@
     "visible": true,
     "urls": [
       "http://85.237.89.70:9590/uk-s/E4/index.m3u8",
-      "http://94.130.33.171:8089/27/index.m3u8"
+      "http://94.130.33.171:8089/27/index.m3u8",
+      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest_sd.mpd"
     ]
   },
   {
@@ -3861,7 +3808,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://94.130.33.171:8089/28/index.m3u8"
+      "http://94.130.33.171:8089/28/index.m3u8",
+      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd"
     ]
   },
   {
@@ -3873,7 +3821,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://94.130.33.171:8089/29/index.m3u8"
+      "http://94.130.33.171:8089/29/index.m3u8",
+      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest_sd.mpd"
     ]
   },
   {
@@ -3977,6 +3926,90 @@
     "visible": true,
     "urls": [
       "https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8"
+    ]
+  },
+  {
+    "id": "5Drama.uk@SD",
+    "name": "5Drama (1080p)",
+    "country": "UK",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/33/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsMainEvent.uk@SD",
+    "name": "Sky Sports Main Event (1080p)",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://94.130.33.171:8089/115/index.m3u8"
+    ]
+  },
+  {
+    "id": "EDGEsport.uk@SD",
+    "name": "EDGEsport",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tinyurl.com/EDGSASIA"
+    ]
+  },
+  {
+    "id": "Film4.uk@SD",
+    "name": "Film4 (576p) [Geo-blocked]",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd"
+    ]
+  },
+  {
+    "id": "JimJamMEA.uk@SD",
+    "name": "JimJam MEA",
+    "country": "UK",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://204.152.198.164:520/stream/pruebas/jimjamme/master.m3u8"
+    ]
+  },
+  {
+    "id": "AnimalPlanetEurope.uk@Romania",
+    "name": "Animal Planet Europe Romania (1080i)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444152"
+    ]
+  },
+  {
+    "id": "BBCEarth.uk@RomaniaHD",
+    "name": "BBC Earth Romania HD (1080i)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174"
     ]
   }
 ]

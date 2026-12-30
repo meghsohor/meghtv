@@ -658,20 +658,6 @@
     ]
   },
   {
-    "id": "DumDum.br@SD",
-    "name": "DumDum (720p)",
-    "country": "BR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "http://186.219.52.187/zoomoo/index.m3u8",
-      "http://45.162.64.114/ZOOMOO_KIDS/index.m3u8",
-      "http://168.197.104.22/ZOOMOO/index.m3u8"
-    ]
-  },
-  {
     "id": "ElementalChannel.br@SD",
     "name": "Elemental Channel (1080p)",
     "country": "BR",
@@ -1032,18 +1018,6 @@
     "visible": true,
     "urls": [
       "https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "NSports.br@SD",
-    "name": "N Sports (1080p)",
-    "country": "BR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt.m3u8"
     ]
   },
   {
@@ -3262,220 +3236,6 @@
     ]
   },
   {
-    "id": "RedeTV.br@HD",
-    "name": "Rede TV! (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/REDE_TV_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Cinemax.br@SD",
-    "name": "Cinemax (720p)",
-    "country": "BR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "DiscoveryTheater.br@SD",
-    "name": "Discovery Theater (720p)",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "InvestigationDiscovery.br@SD",
-    "name": "Investigation Discovery (720p)",
-    "country": "BR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ESPN.br@HD",
-    "name": "ESPN HD (720p)",
-    "country": "BR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ESPN3.br@HD",
-    "name": "ESPN 3 HD (720p)",
-    "country": "BR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ESPN4.br@HD",
-    "name": "ESPN 4 HD (720p)",
-    "country": "BR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBO.br@HD",
-    "name": "HBO HD (720p)",
-    "country": "BR",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBO2.br@SD",
-    "name": "HBO 2 (720p)",
-    "country": "BR",
-    "categories": [
-      "movies",
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO2/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBOPlus.br@SD",
-    "name": "HBO+ (720p)",
-    "country": "BR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO_PLUS/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBOSignature.br@SD",
-    "name": "HBO Signature (720p)",
-    "country": "BR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO_SIGNATURE/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBOFamily.br@SD",
-    "name": "HBO Family (720p)",
-    "country": "BR",
-    "categories": [
-      "family"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO_FAMILY/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBOMundi.br@SD",
-    "name": "HBO Mundi (720p)",
-    "country": "BR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO_MUNDI_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HBOPop.br@SD",
-    "name": "HBO Pop (720p)",
-    "country": "BR",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HBO_POP_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "AnimalPlanet.br@HD",
-    "name": "Animal Planet HD (720p)",
-    "country": "BR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "UrbanKids.br@SD",
-    "name": "Urban Kids (720p)",
-    "country": "BR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "UrbanDocs.br@SD",
-    "name": "Urban Docs (720p)",
-    "country": "BR",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVEscola.br@SD",
-    "name": "TV Escola (720p)",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/TV_ESCOLA/playlist.m3u8"
-    ]
-  },
-  {
     "id": "RecordTVSaoPaulo.br@SD",
     "name": "RecordTV Sao Paulo (720p)",
     "country": "BR",
@@ -3485,30 +3245,6 @@
     "visible": true,
     "urls": [
       "https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8"
-    ]
-  },
-  {
-    "id": "FashionTV.br@SD",
-    "name": "FashionTV (720p)",
-    "country": "BR",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "BandRS.br@SD",
-    "name": "Band RS (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/BAND_RS_HD/playlist.m3u8"
     ]
   },
   {
@@ -3535,6 +3271,19 @@
     "visible": true,
     "urls": [
       "https://video01.brascast.com/rede1250/rede1250/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "NERYTV.br@SD",
+    "name": "NERY TV (360p)",
+    "country": "BR",
+    "categories": [
+      "news",
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stmv8.samcast.com.br/neryfm/neryfm/playlist.m3u8"
     ]
   }
 ]

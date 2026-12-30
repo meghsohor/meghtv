@@ -39,13 +39,14 @@
   },
   {
     "id": "AajNews.pk@SD",
-    "name": "Aaj News (576p)",
+    "name": "Aaj News (480p)",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/aaj-news/master.m3u8",
       "http://115.42.65.142:9981/stream/channelid/750987367"
     ]
   },
@@ -112,13 +113,14 @@
   },
   {
     "id": "aurLifeHD.pk@SD",
-    "name": "aurLife HD (614p)",
+    "name": "aurLife HD (720p)",
     "country": "PK",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/aur-life/master.m3u8",
       "http://124.109.47.101/hls/stream1.m3u8"
     ]
   },
@@ -426,13 +428,14 @@
   },
   {
     "id": "HumNews.pk@SD",
-    "name": "Hum News",
+    "name": "Hum News (720p)",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/hum-news/master.m3u8",
       "http://103.86.135.164:9981/stream/channelid/2024790699?profile=pass&ticket=CAC87CD3CF8747A13FB03B91C9BE860F93CD615C"
     ]
   },
@@ -860,13 +863,14 @@
   },
   {
     "id": "PublicNews.pk@SD",
-    "name": "Public News (1080p)",
+    "name": "Public News (720p)",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/public-tv/master.m3u8",
       "http://103.250.28.74:8000/play/a04g/index.m3u8"
     ]
   },
@@ -995,13 +999,14 @@
   },
   {
     "id": "SunoNewsHD.pk@SD",
-    "name": "Suno News HD (1080p)",
+    "name": "Suno News HD (720p)",
     "country": "PK",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
+      "https://live.msnetworks.net/suno-news/master.m3u8",
       "http://103.250.28.74:8000/play/a02a/index.m3u8"
     ]
   },
@@ -1295,6 +1300,64 @@
     "visible": true,
     "urls": [
       "https://live.msnetworks.net/a-sports/master.m3u8"
+    ]
+  },
+  {
+    "id": "PTVWorld.pk@SD",
+    "name": "PTV World (1080p) [Geo-blocked]",
+    "country": "PK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "https://ptvstream1.nayatel.com:8096/transcoder/ptvworldtrc_source/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "City42.pk@SD",
+    "name": "City 42 (720p)",
+    "country": "PK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/city-42/master.m3u8"
+    ]
+  },
+  {
+    "id": "ExpressNews.pk@SD",
+    "name": "Express News (480p)",
+    "country": "PK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/express-news/master.m3u8"
+    ]
+  },
+  {
+    "id": "ARYDigital.pk@SD",
+    "name": "ARY Digital (720p)",
+    "country": "PK",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/ary-digital/master.m3u8"
+    ]
+  },
+  {
+    "id": "InPlusPakistan.pk@SD",
+    "name": "InPlus Pakistan (720p)",
+    "country": "PK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.msnetworks.net/in-plus/master.m3u8"
     ]
   }
 ]

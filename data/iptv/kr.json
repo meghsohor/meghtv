@@ -65,18 +65,6 @@
     ]
   },
   {
-    "id": "ArirangUN.kr@SD",
-    "name": "Arirang TV UN (1080p)",
-    "country": "KR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"
-    ]
-  },
-  {
     "id": "BBSTV.kr@SD",
     "name": "BBS Buddhist Broadcasting (1080p)",
     "country": "KR",

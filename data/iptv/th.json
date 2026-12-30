@@ -746,16 +746,6 @@
     ]
   },
   {
-    "id": "ZeeNung.th@SD",
-    "name": "Zee Nung (1080p) [Geo-blocked]",
-    "country": "TH",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://amg17931-zee-amg17931c4-samsung-th-5592.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeenung-samsungth/playlist.m3u8"
-    ]
-  },
-  {
     "id": "NBTTVChiangMai.th@SD",
     "name": "NBT TV Chiang Mai",
     "country": "TH",

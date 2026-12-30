@@ -691,5 +691,17 @@
     "urls": [
       "https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8"
     ]
+  },
+  {
+    "id": "ABCAustralia.au@SD",
+    "name": "ABC Australia",
+    "country": "AU",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tinyurl.com/ABCAPAC"
+    ]
   }
 ]

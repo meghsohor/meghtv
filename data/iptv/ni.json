@@ -239,5 +239,17 @@
     "urls": [
       "https://cdn.kift.live/live/nica/index.m3u8"
     ]
+  },
+  {
+    "id": "Canal4.ni@SD",
+    "name": "Canal 4",
+    "country": "NI",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a041/index.m3u8"
+    ]
   }
 ]

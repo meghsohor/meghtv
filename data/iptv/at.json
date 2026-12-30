@@ -450,18 +450,6 @@
     ]
   },
   {
-    "id": "TheCyclingChannel.at@SD",
-    "name": "The Cycling Channel",
-    "country": "AT",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8"
-    ]
-  },
-  {
     "id": "Okto.at@SD",
     "name": "Okto TV (1080p)",
     "country": "AT",

@@ -5986,18 +5986,6 @@
     ]
   },
   {
-    "id": "Cops.us@Poland",
-    "name": "COPS",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://a7d6af1c184e465db4f39316a5181c1f.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_COPS/playlist.m3u8"
-    ]
-  },
-  {
     "id": "FailArmy.us@Poland",
     "name": "Fail Army (720p)",
     "country": "US",
@@ -6477,19 +6465,6 @@
     ]
   },
   {
-    "id": "KetchupTV.us@SD",
-    "name": "Ketchup TV (720p)",
-    "country": "US",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
-      "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8"
-    ]
-  },
-  {
     "id": "MovieSphere.us@UK",
     "name": "MovieSphere UK (1080p)",
     "country": "US",
@@ -6963,18 +6938,6 @@
     "visible": true,
     "urls": [
       "https://iptv.almahditv.com/almahditv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "AlabamaWeatherNetwork.us@SD",
-    "name": "Alabama Weather Network (720p)",
-    "country": "US",
-    "categories": [
-      "weather"
-    ],
-    "visible": true,
-    "urls": [
-      "https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8"
     ]
   },
   {
@@ -8168,6 +8131,7 @@
     "visible": true,
     "urls": [
       "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinepremium.stream/playlist.m3u8",
+      "http://45.130.161.15:8000/play/a031/index.m3u8",
       "http://190.61.90.17:40000/play/a02i/index.m3u8",
       "http://45.167.1.138:8000/play/a06s"
     ]
@@ -8260,18 +8224,6 @@
     "visible": true,
     "urls": [
       "https://cloudflare.tv/hls/live.m3u8"
-    ]
-  },
-  {
-    "id": "ClubbingTV.us@France",
-    "name": "Clubbing TV France",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8"
     ]
   },
   {
@@ -12414,19 +12366,6 @@
     ]
   },
   {
-    "id": "TelemundoAlDia.us@HD",
-    "name": "Telemundo Al Dia (720p)",
-    "country": "US",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573",
-      "https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/10a44c37-f976-4d2b-ab23-8637a7a094ca/3.m3u8"
-    ]
-  },
-  {
     "id": "TelemundoInternacional.us@South",
     "name": "Telemundo Internacional (1080p)",
     "country": "US",
@@ -14534,6 +14473,7 @@
     "visible": true,
     "urls": [
       "http://45.167.1.138:8000/play/a06m",
+      "http://45.130.161.15:8000/play/a038/index.m3u8",
       "http://168.196.127.137:6001/play/a09b/index.m3u8"
     ]
   },
@@ -14577,13 +14517,14 @@
   },
   {
     "id": "ESNETV.us@SD",
-    "name": "ESNE TV (720p)",
+    "name": "ESNE TV",
     "country": "US",
     "categories": [
       "religious"
     ],
     "visible": true,
     "urls": [
+      "http://45.130.161.15:8000/play/a01n/index.m3u8",
       "http://168.196.127.137:6001/play/a071/index.m3u8",
       "http://132.255.210.69:8000/play/a02v/index.m3u8",
       "http://190.217.66.92:8000/play/a0fp/index.m3u8"
@@ -18137,31 +18078,6 @@
     ]
   },
   {
-    "id": "Docurama.us@SD",
-    "name": "Docurama (1080p)",
-    "country": "US",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
-      "https://docurama-tcl.amagi.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "FreebieTV.us@SD",
-    "name": "Freebie TV (720p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8"
-    ]
-  },
-  {
     "id": "HiYAH.us@SD",
     "name": "Hi-YAH! (1080p)",
     "country": "US",
@@ -18172,30 +18088,6 @@
     "urls": [
       "https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8",
       "https://linear-59.frequency.stream/dist/xumo/59/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "PopstarTV.us@SD",
-    "name": "Popstar! TV (1080p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "RevryNews.us@SD",
-    "name": "Revry News (720p) [Not 24/7]",
-    "country": "US",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://linear-44.frequency.stream/dist/plex/44/hls/master/playlist.m3u8"
     ]
   },
   {
@@ -21580,7 +21472,9 @@
     "id": "FastTV.us@SD",
     "name": "MotorTrend FAST TV (720p)",
     "country": "US",
-    "categories": [],
+    "categories": [
+      "auto"
+    ],
     "visible": true,
     "urls": [
       "https://live-manifest.production-public.tubi.io/live/e7be5ad5-9044-4151-95d4-a9aae10ab0a5/playlist.m3u8"
@@ -22479,18 +22373,6 @@
     ]
   },
   {
-    "id": "EKeepingUp.us@SD",
-    "name": "E! Keeping Up (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8"
-    ]
-  },
-  {
     "id": "JoelOsteenNetwork.us@HD",
     "name": "Joel Osteen Network (1080p)",
     "country": "US",
@@ -22537,18 +22419,6 @@
     "visible": true,
     "urls": [
       "https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TastemadeenEspanol.us@SD",
-    "name": "Tastemade en Espanol (1080p) [Geo-blocked]",
-    "country": "US",
-    "categories": [
-      "cooking"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tastemadees16us-xumo.amagi.tv/playlist.m3u8"
     ]
   },
   {
@@ -23163,7 +23033,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://181.224.200.5:2277/play/a0bj/index.m3u8"
+      "http://181.224.200.5:2277/play/a0bj/index.m3u8",
+      "http://45.130.161.15:8000/play/a03b/index.m3u8"
     ]
   },
   {
@@ -23246,19 +23117,6 @@
     ]
   },
   {
-    "id": "ESPNLatinAmerica.us@South",
-    "name": "ESPN Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8",
-      "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8"
-    ]
-  },
-  {
     "id": "ESPN3LatinAmerica.us@South",
     "name": "ESPN 3 Latin America (1080p)",
     "country": "US",
@@ -23314,19 +23172,6 @@
       "https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
       "https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8",
       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn6-mux/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ESPN7LatinAmerica.us@SD",
-    "name": "ESPN 7 Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8",
-      "https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8"
     ]
   },
   {
@@ -24409,18 +24254,6 @@
     "visible": true,
     "urls": [
       "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8"
-    ]
-  },
-  {
-    "id": "DreamWorksChannelLatinAmerica.us@Panregional",
-    "name": "DreamWorks Channel Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "animation"
-    ],
-    "visible": true,
-    "urls": [
-      "https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8"
     ]
   },
   {
@@ -25614,66 +25447,6 @@
     ]
   },
   {
-    "id": "CinemaxLatinAmerica.us@HD",
-    "name": "Cinemax Latin America HD (1080p)",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8"
-    ]
-  },
-  {
-    "id": "HBOLatinAmerica.us@HD",
-    "name": "HBO Latin America (1080p)",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/hbohd/index.m3u8"
-    ]
-  },
-  {
-    "id": "HBOFamilyLatinAmerica.us@HD",
-    "name": "HBO Family Latin America HD (1080p)",
-    "country": "US",
-    "categories": [
-      "family"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8"
-    ]
-  },
-  {
-    "id": "SonyChannelAndes.us@HD",
-    "name": "Sony Channel Andes HD (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/sony/index.m3u8"
-    ]
-  },
-  {
-    "id": "PasionesLatinAmerica.us@HD",
-    "name": "Pasiones Latin America HD (1080p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8"
-    ]
-  },
-  {
     "id": "RaheNejatTV.us@SD",
     "name": "Rahe Nejat TV (720p)",
     "country": "US",
@@ -26095,54 +25868,6 @@
     ]
   },
   {
-    "id": "DiscoveryChannelLatinAmerica.us@Brazil",
-    "name": "Discovery Channel Latin America Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "DiscoveryScienceLatinAmerica.us@Brazil",
-    "name": "Discovery Science Latin America Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "science"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "DiscoveryTurboLatinAmerica.us@Brazil",
-    "name": "Discovery Turbo Latin America Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "auto"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "HGTVLatinAmerica.us@Brazil",
-    "name": "HGTV Latin America Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CartoonitoLatinAmerica.us@Brazil",
     "name": "Cartoonito Latin America Brazil (720p)",
     "country": "US",
@@ -26158,24 +25883,13 @@
   },
   {
     "id": "TCMLatinAmerica.us@Brazil",
-    "name": "TCM Latin America Brazil (720p)",
+    "name": "TCM Latin America Brazil (1306p)",
     "country": "US",
     "categories": [],
     "visible": true,
     "urls": [
+      "https://cdn-1.netplaygo.com.br/TCM/playlist.m3u8",
       "https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "WarnerChannel.us@Brazil",
-    "name": "Warner Channel Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8"
     ]
   },
   {
@@ -26218,30 +25932,6 @@
     ]
   },
   {
-    "id": "TNTNovelas.us@Brazil",
-    "name": "TNT Novelas Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TNTSeriesLatinAmerica.us@Brazil",
-    "name": "TNT Series Latin America Brazil (720p)",
-    "country": "US",
-    "categories": [
-      "series"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8"
-    ]
-  },
-  {
     "id": "InvestigationDiscoveryEurope.us@SD",
     "name": "Investigation Discovery Europe (1080p)",
     "country": "US",
@@ -26252,17 +25942,6 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8"
-    ]
-  },
-  {
-    "id": "TheFilipinoChannelMiddleEast.us@SD",
-    "name": "The Filipino Channel Middle East (1080p)",
-    "country": "US",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8",
-      "http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
     ]
   },
   {
@@ -26985,6 +26664,137 @@
     "urls": [
       "https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8",
       "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8"
+    ]
+  },
+  {
+    "id": "CNNHeadlinesInternational.us@SD",
+    "name": "CNN Headlines International",
+    "country": "US",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8",
+      "https://jmp2.uk/plu-66c45b36a72e7b0008a2b291.m3u8",
+      "https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8",
+      "https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8",
+      "https://sky-ptcn-lsai-prod.fullscreen.nz/v1/manifest/af7b78f320a8da8b5b96b00dca6e4e7a96896492/sky-ptcn-prod-v1/937d5bf2-a71a-45f5-9243-b3180b19162b/4.m3u8"
+    ]
+  },
+  {
+    "id": "Univision.us@KUVNDT",
+    "name": "KUVN-DT1 (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8"
+    ]
+  },
+  {
+    "id": "Univision.us@WXTVDT",
+    "name": "WXTV-DT1 (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8"
+    ]
+  },
+  {
+    "id": "AdultSwimLatinAmerica.us@Panregional",
+    "name": "Adult Swim Latin America (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a01u/index.m3u8"
+    ]
+  },
+  {
+    "id": "StarChannelLatinAmerica.us@CentralAmerica",
+    "name": "Star Channel Latin America Central America",
+    "country": "US",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a044/index.m3u8"
+    ]
+  },
+  {
+    "id": "EnlaceTBN.us@SD",
+    "name": "Enlace TBN",
+    "country": "US",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a02c/index.m3u8"
+    ]
+  },
+  {
+    "id": "UniversalPremiere.us@East",
+    "name": "Universal Premiere (1080i)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a03f/index.m3u8"
+    ]
+  },
+  {
+    "id": "UniversalReality.us@SD",
+    "name": "Universal Reality (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.130.161.15:8000/play/a03h/index.m3u8"
+    ]
+  },
+  {
+    "id": "CircleCountry.us@SD",
+    "name": "Circle Country (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00432-circletvfast-amg00432c1-cineverse-us-1112.playouts.now.amagi.tv/playlist/amg00432-circletv-circletv-cineverseus/playlist.m3u8",
+      "https://circle-klowdtv.amagi.tv/playlist.m3u8",
+      "https://circle-roku.amagi.tv/playlist.m3u8",
+      "https://circle-samsung.amagi.tv/playlist.m3u8",
+      "https://vizioaaaa-circle-vizio-ydmfg.amagi.tv/playlist/vizioAAAA-circle-vizio/playlist.m3u8",
+      "https://circle-xumo.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "WANF461.us@HD",
+    "name": "CBS 46 Atlanta GA (WANF) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general",
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8"
     ]
   }
 ]

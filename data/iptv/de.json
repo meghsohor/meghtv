@@ -4920,5 +4920,29 @@
     "urls": [
       "https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8"
     ]
+  },
+  {
+    "id": "KTVEnglish.de@SD",
+    "name": "K-TV English (1080p)",
+    "country": "DE",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hlspackager.akamaized.net/live/DB/0512_KTV_HB13_05/HLS/0512_KTV_HB13_05.m3u8"
+    ]
+  },
+  {
+    "id": "KTV.de@SD",
+    "name": "K-TV (1080p)",
+    "country": "DE",
+    "categories": [
+      "religious"
+    ],
+    "visible": true,
+    "urls": [
+      "https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8"
+    ]
   }
 ]

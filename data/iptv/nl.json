@@ -1440,12 +1440,13 @@
     "name": "Sleutelstad TV (720p)",
     "country": "NL",
     "categories": [
-      "general"
+      "music",
+      "news"
     ],
     "visible": true,
     "urls": [
-      "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8",
-      "https://tv.sleutelstad.nl/hls/stream.m3u8"
+      "https://tv.sleutelstad.nl/hls/stream.m3u8",
+      "https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8"
     ]
   },
   {
@@ -2024,6 +2025,18 @@
     "visible": true,
     "urls": [
       "http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8"
+    ]
+  },
+  {
+    "id": "DocuBox.nl@Romania",
+    "name": "DocuBox Romania (1080i)",
+    "country": "NL",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444183"
     ]
   }
 ]

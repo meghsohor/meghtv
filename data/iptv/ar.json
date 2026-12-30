@@ -2050,6 +2050,8 @@
       "http://45.171.64.30:6060/play/a04n/index.m3u8",
       "http://190.121.140.222:8081/SPACE/index.m3u8",
       "https://streaming.onnethn.com/SPACE_HD/playlist.m3u8",
+      "http://45.130.161.15:8000/play/a01x/index.m3u8",
+      "http://45.130.161.15:8000/play/a04l/index.m3u8",
       "https://cdnbarinas.tvzamora.com/space/index.m3u8"
     ]
   },
@@ -2287,16 +2289,6 @@
     ]
   },
   {
-    "id": "Space.ar@Brazil",
-    "name": "Space Brazil (720p)",
-    "country": "AR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://streaming.sattvgo.com.br/SPACE_HD/playlist.m3u8"
-    ]
-  },
-  {
     "id": "AmericaSports.ar@SD",
     "name": "America Sports (1080p)",
     "country": "AR",
@@ -2318,16 +2310,6 @@
     "visible": true,
     "urls": [
       "http://200.50.155.180:8010/play/a0h12/index.m3u8"
-    ]
-  },
-  {
-    "id": "Space.ar@Alternate",
-    "name": "Space Alternate (1080p)",
-    "country": "AR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdnbarinas.tvzamora.com/space/index.m3u8"
     ]
   },
   {

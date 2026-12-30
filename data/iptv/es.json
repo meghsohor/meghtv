@@ -1,54 +1,5 @@
 [
   {
-    "id": "RakutenTVActionMovies.es@Austria",
-    "name": "Rakuten TV Action Movies Austria (720p)",
-    "country": "ES",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://0f846627524f4dd2995e93581379db82.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenActionMovies-1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "RakutenTVComedyMovies.es@Austria",
-    "name": "Rakuten TV Comedy Movies Austria (720p)",
-    "country": "ES",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://7ed752b220a441b7b22bdf697c6c4df8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenComedyMovies-1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "RakutenTVDramaMovies.es@Austria",
-    "name": "Rakuten TV Drama Movies Austria (720p)",
-    "country": "ES",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://df1aa472ff5b4780a8d91fe319778b4d.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenTVShows-1/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "RakutenTVFamilyMovies.es@Austria",
-    "name": "Rakuten TV Family Movies Austria (720p)",
-    "country": "ES",
-    "categories": [
-      "family",
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://9fa8baba055e4a52b0a8d1ae7d78bed8.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-at_RakutenFamily-1/playlist.m3u8"
-    ]
-  },
-  {
     "id": "RealMadridTV.es@SD",
     "name": "Real Madrid TV (1080p)",
     "country": "ES",
@@ -74,19 +25,6 @@
       "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_32.m3u8",
       "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_1.m3u8",
       "https://ocshls-2-olympicchannel.akamaized.net/ocshls/OCTV_2.m3u8"
-    ]
-  },
-  {
-    "id": "RakutenTVFamilyMovies.es@Switzerland",
-    "name": "Rakuten TV Family Switzerland (720p)",
-    "country": "ES",
-    "categories": [
-      "family",
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://a24daf1125344b9cab66eed2fcff8821.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-ch_RakutenFamily-1/playlist.m3u8"
     ]
   },
   {
@@ -2874,7 +2812,8 @@
       "http://138.59.177.78:9999/play/a08q/index.m3u8",
       "http://200.115.120.1:8000/play/ca018/index.m3u8",
       "http://181.78.16.156:18000/play/a0db",
-      "http://200.115.96.61:9090/play/a0ie/index.m3u8"
+      "http://200.115.96.61:9090/play/a0ie/index.m3u8",
+      "http://45.130.161.15:8000/play/a00c/index.m3u8"
     ]
   },
   {
@@ -3527,7 +3466,8 @@
       "http://45.5.117.57:8999/play/a0gk/index.m3u8",
       "http://168.228.44.241:9997/play/a071/index.m3u8",
       "http://200.115.96.61:9090/play/a0jw/index.m3u8",
-      "http://200.115.120.1:8000/play/ca0101/index.m3u8"
+      "http://200.115.120.1:8000/play/ca0101/index.m3u8",
+      "http://45.130.161.15:8000/play/a00h/index.m3u8"
     ]
   },
   {
@@ -3564,7 +3504,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://138.59.177.78:9999/play/a0fv/index.m3u8"
+      "http://138.59.177.78:9999/play/a0fv/index.m3u8",
+      "http://45.130.161.15:8000/play/a00u/index.m3u8"
     ]
   },
   {

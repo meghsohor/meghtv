@@ -554,23 +554,6 @@
     ]
   },
   {
-    "id": "DaVinci.ru@SD",
-    "name": "Da Vinci (576p)",
-    "country": "RU",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/238/index.m3u8",
-      "http://s7.merlive.am/DaVinci/index.m3u8",
-      "http://116.90.120.149:8000/play/a0s6/index.m3u8",
-      "http://hls127.freeott.top:8080/Da_Vinci_Learning/video.m3u8"
-    ]
-  },
-  {
     "id": "DanceHits80.ru@SD",
     "name": "DanceHits80",
     "country": "RU",
@@ -617,19 +600,6 @@
       "http://88.212.15.17/live/test_dom_kino/playlist.m3u8",
       "http://88.212.15.19/live/test_dom_kino/playlist.m3u8",
       "http://str2.iptvhd.ru:8080/Dom_kino/index.m3u8"
-    ]
-  },
-  {
-    "id": "DomkinoPremium.ru@HD",
-    "name": "Dom kino Premium HD (1080p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/108/index.m3u8"
     ]
   },
   {
@@ -922,37 +892,6 @@
     ]
   },
   {
-    "id": "KinoHit.ru@SD",
-    "name": "KinoHit (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1055/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/Kinoxit/index.m3u8",
-      "http://stream.mcquack.net/126/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Kinohit/index.m3u8"
-    ]
-  },
-  {
-    "id": "Kinokomedija.ru@SD",
-    "name": "Kinokomedija (576p)",
-    "country": "RU",
-    "categories": [
-      "comedy"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv",
-      "http://s7.merlive.am/Kinokomedia/index.m3u8",
-      "http://stream.mcquack.net/265/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Komediya_TV/index.m3u8"
-    ]
-  },
-  {
     "id": "Kinomix.ru@SD",
     "name": "Kinomix (576p)",
     "country": "RU",
@@ -1011,22 +950,6 @@
       "http://s7.merlive.am/Kinoseria/index.m3u8",
       "http://hls127.freeott.top:8080/Kinoseriya_HD/video.m3u8",
       "http://str2.iptvhd.ru:8080/Mnogo_TV/index.m3u8"
-    ]
-  },
-  {
-    "id": "Kinosvidanie.ru@SD",
-    "name": "Kinosvidanie (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8",
-      "http://5.188.159.128:8070/kinosvidanie/index.m3u8",
-      "http://s7.merlive.am/Kinosvidanie/index.m3u8",
-      "http://stream.mcquack.net/171/index.m3u8"
     ]
   },
   {
@@ -1482,20 +1405,6 @@
       "http://s7.merlive.am/NationalGeographic/index.m3u8",
       "http://stream.mcquack.net/116/index.m3u8",
       "http://str2.iptvhd.ru:8080/National_Geographic/index.m3u8"
-    ]
-  },
-  {
-    "id": "NationalGeographicWild.ru@SD",
-    "name": "National Geographic Wild (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
-      "http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8",
-      "http://str2.iptvhd.ru:8080/Nat_Geo_Wild/index.m3u8"
     ]
   },
   {
@@ -3199,22 +3108,6 @@
     ]
   },
   {
-    "id": "Vgostyakhuskazki.ru@SD",
-    "name": "V gostyakh u skazki (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/vgostyaxuskazki/index.m3u8",
-      "http://stream.mcquack.net/93/index.m3u8",
-      "http://str2.iptvhd.ru:8080/v_gostyax_u_skaski/index.m3u8"
-    ]
-  },
-  {
     "id": "VestiFM.ru@HD",
     "name": "Vesti FM (720p)",
     "country": "RU",
@@ -3225,22 +3118,6 @@
     "urls": [
       "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
       "https://player.smotrim.ru/iframe/stream/live_id/0487fd79-60e6-4333-a545-909d6e015173"
-    ]
-  },
-  {
-    "id": "vijuExplore.ru@SD",
-    "name": "viju Explore (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/239/index.m3u8",
-      "http://46.53.200.153:7777/play/a01i/index.m3u8",
-      "http://116.90.120.149:8000/play/a0ar/index.m3u8",
-      "http://str2.iptvhd.ru:8080/Viasat_Explorer/index.m3u8"
     ]
   },
   {
@@ -3260,21 +3137,6 @@
     ]
   },
   {
-    "id": "vijuNature.ru@SD",
-    "name": "viju Nature (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "http://46.53.200.153:7777/play/a01k/index.m3u8",
-      "http://116.90.120.149:8000/play/a0at/index.m3u8"
-    ]
-  },
-  {
     "id": "vijuTV1000.ru@SD",
     "name": "viju TV1000 (576p)",
     "country": "RU",
@@ -3289,23 +3151,6 @@
       "http://46.53.200.153:7777/play/TV_1000/index.m3u8",
       "http://116.90.120.149:8000/play/a0ap/index.m3u8",
       "http://str2.iptvhd.ru:8080/TV1000/index.m3u8"
-    ]
-  },
-  {
-    "id": "vijuTV1000action.ru@SD",
-    "name": "viju TV1000 action (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/100/index.m3u8",
-      "http://46.53.200.153:7777/play/a01h/index.m3u8",
-      "http://116.90.120.149:8000/play/a0aq/index.m3u8",
-      "http://str2.iptvhd.ru:8080/TV1000_Action/index.m3u8"
     ]
   },
   {
@@ -3387,18 +3232,6 @@
     "urls": [
       "http://185.57.68.33/40/index.m3u8",
       "https://stream8.cinerama.uz/1044/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
-    "id": "Zoopark.ru@SD",
-    "name": "Zoopark (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/zoopark/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/zoopark/index.m3u8"
     ]
   },
   {
@@ -4386,18 +4219,6 @@
     ]
   },
   {
-    "id": "Tochkaotryva.ru@SD",
-    "name": "Tochka otryva (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1031/tracks-v1a1/mono.m3u8",
-      "http://s7.merlive.am/tochkaotriva/index.m3u8"
-    ]
-  },
-  {
     "id": "ZdorovoeTV.ru@SD",
     "name": "Здоровое ТВ (576p)",
     "country": "RU",
@@ -4409,19 +4230,6 @@
       "http://31.148.48.15/Zdorovoe_TV/index.m3u8",
       "https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8",
       "http://str2.iptvhd.ru:8080/zdorovoe_tv/index.m3u8"
-    ]
-  },
-  {
-    "id": "DomashnieZhivotnye.ru@SD",
-    "name": "Domashnie Zhivotnye (576p)",
-    "country": "RU",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8"
     ]
   },
   {
@@ -4437,18 +4245,6 @@
     ]
   },
   {
-    "id": "TNT4International.ru@SD",
-    "name": "TNT4 International (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/tnt4/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
     "id": "RTRPlaneta.ru@CIS",
     "name": "Russia RTR CIS (720p) [Geo-blocked]",
     "country": "RU",
@@ -4459,16 +4255,6 @@
     "urls": [
       "https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410",
       "https://fs.uplink.kz/rtr_planeta/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "BigPlanet.ru@SD",
-    "name": "Big Planet (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv"
     ]
   },
   {
@@ -4500,18 +4286,6 @@
       "http://31.148.48.15/Zee_TV_Russia/index.m3u8",
       "https://fs.uplink.kz/india/mono.m3u8?token=onlinetv",
       "http://str2.iptvhd.ru:8080/ZeeTV/index.m3u8"
-    ]
-  },
-  {
-    "id": "Domkino.ru@International",
-    "name": "Dom kino International (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv"
     ]
   },
   {
@@ -4559,18 +4333,6 @@
     ]
   },
   {
-    "id": "STARTWorld.ru@SD",
-    "name": "START World (576p)",
-    "country": "RU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
     "id": "Zhivi.ru@SD",
     "name": "ЖИВИ! (1080p)",
     "country": "RU",
@@ -4582,28 +4344,6 @@
       "http://31.148.48.15/Zhivi/index.m3u8",
       "https://fs.uplink.kz/zhivi/mono.m3u8?token=onlinetv",
       "http://str2.iptvhd.ru:8080/Zhivi/index.m3u8"
-    ]
-  },
-  {
-    "id": "LapkiLive.ru@SD",
-    "name": "Lapki Live (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "CarouselInternational.ru@SD",
-    "name": "Carousel International (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv"
     ]
   },
   {
@@ -4631,31 +4371,6 @@
       "https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv",
       "http://88.212.15.17/live/test_bober/playlist.m3u8",
       "http://88.212.15.19/live/test_bober/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Mult.ru@International",
-    "name": "Mult International (576p)",
-    "country": "RU",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "MatchPlaneta.ru@SD",
-    "name": "Match! Planeta (576p)",
-    "country": "RU",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv",
-      "http://s1.merlive.am/matchplaneta/index.m3u8"
     ]
   },
   {
@@ -4786,30 +4501,6 @@
     "visible": true,
     "urls": [
       "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "ChannelOneCIS.ru@SD",
-    "name": "Channel One CIS (576p)",
-    "country": "RU",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/perviy_kanal_sng/mono.m3u8?token=onlinetv"
-    ]
-  },
-  {
-    "id": "FridayInternational.ru@Kazakhstan",
-    "name": "Friday! International Kazakhstan (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv"
     ]
   },
   {
@@ -6423,18 +6114,6 @@
     "urls": [
       "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
       "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Rybalkaiokhota.ru@SD",
-    "name": "Rybalka i okhota (576p)",
-    "country": "RU",
-    "categories": [
-      "outdoor"
-    ],
-    "visible": true,
-    "urls": [
-      "https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2"
     ]
   },
   {
