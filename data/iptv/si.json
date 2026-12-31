@@ -114,16 +114,6 @@
     ]
   },
   {
-    "id": "TVSLO2.si@SD",
-    "name": "SLO 2",
-    "country": "SI",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://streamer03.xploretv.si/__cl/cg:prod/__c/A1_SI_SLO2HD_ott/__op/dash-default/__dci/__f/index.m3u8?admin=xploreTv_test_user&redirect=true"
-    ]
-  },
-  {
     "id": "TVSLO3.si@SD",
     "name": "SLO 3",
     "country": "SI",

@@ -1377,19 +1377,6 @@
     ]
   },
   {
-    "id": "RadioRomaniaResita.ro@SD",
-    "name": "Radio Romania Resita (576p) [Not 24/7]",
-    "country": "RO",
-    "categories": [
-      "general",
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream3.srr.ro/RadioResita/live/playlist.m3u8"
-    ]
-  },
-  {
     "id": "Antena3CNN.ro@SD",
     "name": "Antena 3 CNN (1080p)",
     "country": "RO",
@@ -3139,6 +3126,54 @@
     "visible": true,
     "urls": [
       "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444222"
+    ]
+  },
+  {
+    "id": "SapteTV.ro@SD",
+    "name": "Sapte TV (1080p)",
+    "country": "RO",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "LooLooKidsTV.ro@SD",
+    "name": "LooLoo Kids TV",
+    "country": "RO",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8001/play/a08v/index.m3u8"
+    ]
+  },
+  {
+    "id": "Cinethronix.ro@SD",
+    "name": "Cinethronix",
+    "country": "RO",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8001/play/a00o/index.m3u8"
+    ]
+  },
+  {
+    "id": "TezaurTV.ro@SD",
+    "name": "Tezaur TV",
+    "country": "RO",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://91.235.165.117:8001/play/a091/index.m3u8"
     ]
   }
 ]

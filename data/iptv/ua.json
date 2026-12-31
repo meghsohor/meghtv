@@ -777,26 +777,6 @@
     ]
   },
   {
-    "id": "Televsesvit.ua@SD",
-    "name": "Televsesvit (1080p)",
-    "country": "UA",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8"
-    ]
-  },
-  {
-    "id": "TISTV.ua@SD",
-    "name": "TIS TV (720p)",
-    "country": "UA",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdn10.live-tv.cloud/riood/tisod-abr/riood/tisod720/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TRKIldana.ua@SD",
     "name": "TRK Ildana (720p)",
     "country": "UA",
@@ -996,18 +976,6 @@
     "visible": true,
     "urls": [
       "http://cdn1.live-tv.od.ua:8081/31chod/31chod-abr/31chod/31chod/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "Ternopil1.ua@SD",
-    "name": "Тернопіль 1 (720p)",
-    "country": "UA",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://ott.columbus.te.ua/ternopil1/index.m3u8"
     ]
   },
   {

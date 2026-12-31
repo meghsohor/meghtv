@@ -427,13 +427,13 @@
     "urls": [
       "https://amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01644-amg01644c1-amgplt0343/playlist.m3u8",
       "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=109",
       "http://170.83.16.50/DW/index.m3u8",
       "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8",
       "https://cdn-7.pishow.tv/live/431/master.m3u8",
       "https://fta.ektv.in/live/116/116_0.m3u8",
       "https://mumt05.tangotv.in/87NeALx2DWTV/index.m3u8",
       "https://tvsen6.aynaott.com/Qq3s5WR2/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=109",
       "https://stream8.cinerama.uz/1418/tracks-v1a1/mono.m3u8",
       "http://stream.mcquack.net/440/index.m3u8",
       "https://live.fptplay53.net/fnxhd2/dwenglish_hls.smil/chunklist.m3u8"
@@ -642,18 +642,6 @@
     "visible": false,
     "urls": [
       "https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8"
-    ]
-  },
-  {
-    "id": "Kanal12SprembergTV.de@SD",
-    "name": "Kanal12 Spremberg TV (404p) [Not 24/7]",
-    "country": "DE",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://58de7a369a9c4.streamlock.net/sprembergtv/live/playlist.m3u8"
     ]
   },
   {
@@ -4943,6 +4931,30 @@
     "visible": true,
     "urls": [
       "https://a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "automotorundsportchannel.de@HD",
+    "name": "auto motor und sport channel HD",
+    "country": "DE",
+    "categories": [
+      "auto"
+    ],
+    "visible": true,
+    "urls": [
+      "http://176.65.153.99:3001/play/a005/index.m3u8"
+    ]
+  },
+  {
+    "id": "DaVinci.de@SD",
+    "name": "Da Vinci",
+    "country": "DE",
+    "categories": [
+      "education"
+    ],
+    "visible": true,
+    "urls": [
+      "http://212.70.131.37:8000/play/a03c"
     ]
   }
 ]

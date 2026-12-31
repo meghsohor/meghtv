@@ -2323,5 +2323,17 @@
     "urls": [
       "http://200.50.155.180:8010/play/a0h22/index.m3u8"
     ]
+  },
+  {
+    "id": "TN.ar@SD",
+    "name": "TN (1080p)",
+    "country": "AR",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8"
+    ]
   }
 ]

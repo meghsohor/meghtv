@@ -9797,7 +9797,8 @@
     "visible": true,
     "urls": [
       "http://50.229.129.155/0.ts",
-      "https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA"
+      "https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA",
+      "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/62e034b4-da92-4e69-92a9-6da407d3683e/4.m3u8"
     ]
   },
   {
@@ -12120,8 +12121,8 @@
     "visible": true,
     "urls": [
       "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
-      "https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8",
       "https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8",
+      "https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8",
       "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
       "http://38.252.238.18:8000/play/a01e/index.m3u8"
     ]
@@ -24438,15 +24439,15 @@
   },
   {
     "id": "ABC.us@East",
-    "name": "ABC (1080p)",
+    "name": "ABC (720p)",
     "country": "US",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8",
-      "http://23.237.104.27:8080/USA_ABC/index.m3u8"
+      "http://23.237.104.27:8080/USA_ABC/index.m3u8",
+      "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8"
     ]
   },
   {
@@ -26795,6 +26796,271 @@
     "visible": true,
     "urls": [
       "https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c28-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryTurboLatinAmerica.us@Brazil",
+    "name": "Discovery Turbo Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "auto"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-6.nxplay.com.br/DISCOVERY_TURBO/index.m3u8"
+    ]
+  },
+  {
+    "id": "DiscoveryScienceLatinAmerica.us@Brazil",
+    "name": "Discovery Science Latin America Brazil (720p)",
+    "country": "US",
+    "categories": [
+      "science"
+    ],
+    "visible": true,
+    "urls": [
+      "https://cdn-6.nxplay.com.br/DISCOVERY_SCIENCE/index.m3u8"
+    ]
+  },
+  {
+    "id": "ShowtimeExtreme.us@East",
+    "name": "Showtime Extreme (720p)",
+    "country": "US",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test"
+    ]
+  },
+  {
+    "id": "NBC.us@KNBC",
+    "name": "NBC KNBC",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8"
+    ]
+  },
+  {
+    "id": "NBC.us@WNBC",
+    "name": "NBC WNBC",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/29b94913-6f38-4c8e-bc25-5dad02d3276f/4.m3u8"
+    ]
+  },
+  {
+    "id": "NBC.us@KNSD",
+    "name": "NBC KNSD",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/85a43b7d-9bec-4ab5-85a6-6d4a02b6c733/4.m3u8"
+    ]
+  },
+  {
+    "id": "NBC5ChicagoNews.us@HD",
+    "name": "NBC Chicago News (1080p)",
+    "country": "US",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "FOX11LocalLosAngeles.us@HD",
+    "name": "FOX LOCAL Los Angeles",
+    "country": "US",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8"
+    ]
+  },
+  {
+    "id": "NBC4LosAngelesNews.us@HD",
+    "name": "NBC Los Angeles News (720p)",
+    "country": "US",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8"
+    ]
+  },
+  {
+    "id": "ABC.us@KNXVTV",
+    "name": "ABC 15 Phoenix AZ (KNXV-TV) (720p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8",
+      "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ABC.us@WFTSTV",
+    "name": "ABC 28 Tampa Bay FL (WFTS) (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CBS.us@WBTV",
+    "name": "CBS 3 Charlotte NC (WBTV) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CBS.us@KCTV",
+    "name": "CBS 5 Kansas City MO (KCTV) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CBS.us@WTVF",
+    "name": "CBS 5 Nashville TN (WTVF) (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CBS.us@KWCHDT",
+    "name": "CBS 12 Wichita KS (KWCH) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "CBS.us@WOIO",
+    "name": "CBS 19 Cleveland OH (WOIO) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Fox.us@KTVU",
+    "name": "FOX 2 San Francisco CA (KTVU) (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Fox.us@KPTV",
+    "name": "FOX 12 Portland OR (KPTV) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Fox.us@WFLD",
+    "name": "FOX 32 Chicago IL (WFLD) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Fox.us@WOFL",
+    "name": "FOX 35 Orlando FL (WOFL) (1080p)",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "NBC.us@WWBT",
+    "name": "NBC 12 Richmond VA (WWBT) (1080p) [Geo-blocked]",
+    "country": "US",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ScreamboxTV.us@SD",
+    "name": "Screambox TV (1080p)",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8"
     ]
   }
 ]

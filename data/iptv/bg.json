@@ -917,13 +917,14 @@
   },
   {
     "id": "NickJr.bg@SD",
-    "name": "Nick Jr. (1080p)",
+    "name": "Nick Jr.",
     "country": "BG",
     "categories": [
       "kids"
     ],
     "visible": true,
     "urls": [
+      "http://212.70.131.37:8000/play/a01t",
       "http://edge02.cdn.omxx.net/live/bg/bg/nickelodeon/nick_jr/index.m3u8"
     ]
   },

@@ -1065,20 +1065,6 @@
     ]
   },
   {
-    "id": "GODTV.uk@SD",
-    "name": "GOD TV (576p)",
-    "country": "UK",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.pishow.tv/ott/live/1391/master.m3u8",
-      "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8",
-      "https://fl-dvr.iptvcdn.tv/chid_1/playlist.m3u8"
-    ]
-  },
-  {
     "id": "GREATmovies.uk@UK",
     "name": "GREAT! movies (1080p) [Geo-blocked]",
     "country": "UK",
@@ -1464,16 +1450,6 @@
       "https://matchmaker.live.bidi.net.uk/vs-cmaf-pushb-uk/x=4/i=urn:bbc:pips:service:s4cpbs/pc_hd_abr_v2.mpd",
       "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/iptv_hd_abr_v1.mpd",
       "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:s4cpbs/hevc_iptv_mse_v0.mpd"
-    ]
-  },
-  {
-    "id": "SheffieldLiveTV.uk@SD",
-    "name": "Sheffield Live TV (360p) [Not 24/7]",
-    "country": "UK",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://tv.sheffieldlive.org/hls/main.m3u8"
     ]
   },
   {
@@ -2791,30 +2767,6 @@
     ]
   },
   {
-    "id": "SkySportsF1.uk@SD",
-    "name": "Sky Sports F1 (720p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8"
-    ]
-  },
-  {
-    "id": "SkySportsNFL.uk@SD",
-    "name": "Sky Sports NFL (720p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8"
-    ]
-  },
-  {
     "id": "BabyTV.uk@Turkiye",
     "name": "BabyTV Turkiye [Geo-blocked]",
     "country": "UK",
@@ -2862,18 +2814,6 @@
     "visible": true,
     "urls": [
       "http://213.91.179.28:8000/play/a0c7"
-    ]
-  },
-  {
-    "id": "SkySportsNews.uk@SD",
-    "name": "Sky Sports News (576p)",
-    "country": "UK",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8"
     ]
   },
   {
@@ -4010,6 +3950,18 @@
     "visible": true,
     "urls": [
       "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444174"
+    ]
+  },
+  {
+    "id": "DiscoveryScienceEurope.uk@UK",
+    "name": "Discovery Science Europe UK (720p)",
+    "country": "UK",
+    "categories": [
+      "science"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8"
     ]
   }
 ]

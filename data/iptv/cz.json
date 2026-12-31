@@ -507,16 +507,6 @@
     ]
   },
   {
-    "id": "RTMPlus.cz@SD",
-    "name": "RTM Plus (720p) [Not 24/7]",
-    "country": "CZ",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://www.rtmplus.cz/live/1-playlist.m3u8"
-    ]
-  },
-  {
     "id": "SlagerMuzika.cz@SD",
     "name": "Slager Muzika",
     "country": "CZ",
@@ -1114,6 +1104,66 @@
     "visible": true,
     "urls": [
       "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8"
+    ]
+  },
+  {
+    "id": "CanalPlusCesko.cz@SD",
+    "name": "Canal+ Cesko",
+    "country": "CZ",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://176.65.153.99:3001/play/a01p/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalPlusClassics.cz@SD",
+    "name": "Canal+ Classics",
+    "country": "CZ",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://176.65.153.99:3002/play/a01u/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalPlusDramaCzechia.cz@SD",
+    "name": "Canal+ Drama Czechia",
+    "country": "CZ",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://176.65.153.99:3002/play/a00v/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalPlusSport1.cz@SD",
+    "name": "Canal+ Sport 1",
+    "country": "CZ",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://176.65.153.99:3001/play/a015/index.m3u8"
+    ]
+  },
+  {
+    "id": "CanalPlusSport2.cz@HD",
+    "name": "Canal+ Sport 2",
+    "country": "CZ",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://176.65.153.99:3002/play/a01q/index.m3u8"
     ]
   }
 ]

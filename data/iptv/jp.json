@@ -44,7 +44,7 @@
   },
   {
     "id": "NHKWorldJapan.jp@HD",
-    "name": "NHK World-Japan HD (1080p)",
+    "name": "NHK World-Japan HD (720p)",
     "country": "JP",
     "categories": [
       "news",
@@ -52,9 +52,9 @@
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "http://170.83.16.50/NHK_WORLD/index.m3u8",
       "https://nhk.lls.pbs.org/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "http://51.75.127.199:3141/nhkworldjapan/index.m3u8"
     ]
   },
@@ -239,6 +239,30 @@
     "visible": true,
     "urls": [
       "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun"
+    ]
+  },
+  {
+    "id": "BSFuji.jp@SD",
+    "name": "BS Fuji (1080p)",
+    "country": "JP",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    ]
+  },
+  {
+    "id": "NHKBS.jp@SD",
+    "name": "NHK BS (1080p)",
+    "country": "JP",
+    "categories": [
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
     ]
   }
 ]

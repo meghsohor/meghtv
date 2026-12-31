@@ -179,18 +179,6 @@
     ]
   },
   {
-    "id": "GM7Digital.ec@HD",
-    "name": "GM7 Digital [Not 24/7]",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://s2.tvdatta.com:3858/live/gm7digitallive.m3u8"
-    ]
-  },
-  {
     "id": "HechosEcuador.ec@SD",
     "name": "Hechos Ecuador (1080p) [Not 24/7]",
     "country": "EC",
@@ -421,18 +409,6 @@
     "visible": true,
     "urls": [
       "https://vs20.live.opencaster.com/planetachannel_089eff6d/index.m3u8"
-    ]
-  },
-  {
-    "id": "PlusTV.ec@SD",
-    "name": "Plus TV (720p) [Not 24/7]",
-    "country": "EC",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8"
     ]
   },
   {

@@ -640,7 +640,6 @@
     "visible": true,
     "urls": [
       "https://france24.lls.pbs.org/index.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=96",
       "https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8",
       "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8",
       "http://170.83.16.50/FRANCE_24/index.m3u8",
@@ -655,6 +654,7 @@
       "https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8",
       "https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8",
       "https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=96",
       "https://liveh12.vtvprime.vn/hls/FRANCE24/03.m3u8"
     ]
   },
@@ -682,14 +682,13 @@
   },
   {
     "id": "France24.fr@French",
-    "name": "France 24 (1080p)",
+    "name": "France 24 French (1080p)",
     "country": "FR",
     "categories": [
       "news"
     ],
     "visible": true,
     "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
       "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
       "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8",
       "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_2300.m3u8",
@@ -698,7 +697,8 @@
       "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_900.m3u8",
       "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_500.m3u8",
       "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_500.m3u8",
-      "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8"
+      "https://dash4.antik.sk/live/test_france24_france/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=10007"
     ]
   },
   {
@@ -1113,7 +1113,6 @@
     "visible": true,
     "urls": [
       "http://54.37.19.157/TV5MONDE/index.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=9852",
       "http://27.131.164.187:8080/TV5_Monde/index.m3u8",
       "https://mumt03.tangotv.in/Dsly5z3HTV5MONDEASIA/index.m3u8",
       "http://103.172.187.30:12000/stream/allchannel/tv5asie",
@@ -1122,6 +1121,7 @@
       "http://202.150.165.66:8088/play/304-TV5Monde/index.m3u8",
       "https://ott.tv5monde.com/Content/HLS/Live/channel(seasie)/variant.m3u8",
       "https://op-group1-swiftservehd-1.dens.tv/h/h121/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=9852",
       "https://liveh12.vtvprime.vn/hls/TV5/03.m3u8"
     ]
   },
@@ -3370,6 +3370,20 @@
     "visible": true,
     "urls": [
       "https://canal32-lineaire.b-cdn.net/master.m3u8"
+    ]
+  },
+  {
+    "id": "ZikaTV.fr@HD",
+    "name": "ZikaTV (720p)",
+    "country": "FR",
+    "categories": [
+      "general",
+      "entertainment",
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "https://tv.zikamansle.fr/flux-direct/live.m3u8"
     ]
   }
 ]

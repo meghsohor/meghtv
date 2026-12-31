@@ -496,9 +496,9 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/vtv1/index.m3u8",
       "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
       "https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd",
+      "https://dethich.pw/vtv1/index.m3u8",
       "https://vips-livecdn.fptplay.net/live/media/vtv1/live247-hls-avc/index.m3u8",
       "https://live.fptplay53.net/fnxch2/vtv1hd_abr.smil/chunklist.m3u8",
       "https://live-a.fptplay53.net/live/media/vtv1/live247-hls-avc/index.m3u8",
@@ -541,8 +541,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/vtv4/index.m3u8",
       "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8",
+      "https://dethich.pw/vtv4/index.m3u8",
       "https://vips-livecdn.fptplay.net/live/media/vtv4/live247-hls-avc/index.m3u8",
       "https://live.fptplay53.net/fnxch2/vtv4hd_abr.smil/chunklist.m3u8",
       "https://live-a.fptplay53.net/live/media/vtv4/live247-hls-avc/index.m3u8",
@@ -609,8 +609,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/vtv7/index.m3u8",
       "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8",
+      "https://dethich.pw/vtv7/index.m3u8",
       "https://vips-livecdn.fptplay.net/live/media/vtv7/live247-hls-avc/index.m3u8",
       "https://live.fptplay53.net/fnxhd1/vtv7hd_vhls.smil/chunklist.m3u8",
       "https://live-a.fptplay53.net/live/media/vtv7/live247-hls-avc/index.m3u8",
@@ -624,8 +624,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/vtv8/index.m3u8",
       "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
+      "https://dethich.pw/vtv8/index.m3u8",
       "https://live.fptplay53.net/epzhd1/vtv8hd_vhls.smil/chunklist.m3u8",
       "https://live-a.fptplay53.net/live/media/vtv8/live247-hls-avc/index.m3u8",
       "https://live.fptplay53.net/live/media/vtv8/live247-hls-avc/index.m3u8"
@@ -638,8 +638,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/vtv9/index.m3u8",
       "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
+      "https://dethich.pw/vtv9/index.m3u8",
       "https://vips-livecdn.fptplay.net/live/media/vtv9/live247-hls-avc/index.m3u8",
       "https://live.fptplay53.net/fnxhd1/vtv9_vhls.smil/chunklist.m3u8",
       "https://live-a.fptplay53.net/live/media/vtv9/live247-hls-avc/index.m3u8",
@@ -666,13 +666,13 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/dongnai3/index.m3u8",
-      "https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3"
+      "https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3",
+      "https://dethich.pw/dongnai3/index.m3u8"
     ]
   },
   {
     "id": "VinhLongTV1.vn@SD",
-    "name": "Vinh Long TV 1 (720p)",
+    "name": "Vinh Long TV 1 (576p) [Not 24/7]",
     "country": "VN",
     "categories": [
       "news",
@@ -680,8 +680,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://dethich.pw/thvl1/index.m3u8",
-      "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8"
+      "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8",
+      "https://dethich.pw/thvl1/index.m3u8"
     ]
   },
   {
@@ -742,15 +742,15 @@
   },
   {
     "id": "HTV7.vn@SD",
-    "name": "HTV7 (720p)",
+    "name": "HTV7 (1080p) [Geo-blocked]",
     "country": "VN",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://dethich.pw/htv7/index.m3u8",
       "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
+      "https://dethich.pw/htv7/index.m3u8",
       "https://freem3u.xyz/api/live/play.m3u8?vid=193"
     ]
   },
@@ -782,13 +782,13 @@
   },
   {
     "id": "BinhThuanTV.vn@SD",
-    "name": "Binh Thuan TV (720p)",
+    "name": "Binh Thuan TV (1080p) [Geo-blocked]",
     "country": "VN",
     "categories": [],
     "visible": true,
     "urls": [
-      "https://dethich.pw/lamdong2/index.m3u8",
-      "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8"
+      "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8",
+      "https://dethich.pw/lamdong2/index.m3u8"
     ]
   },
   {

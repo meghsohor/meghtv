@@ -48,18 +48,6 @@
     ]
   },
   {
-    "id": "HRT1.hr@HD",
-    "name": "HRT 1 HD (1080p) [Geo-blocked]",
-    "country": "HR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd"
-    ]
-  },
-  {
     "id": "HRT2.hr@SD",
     "name": "HRT 2 (720p)",
     "country": "HR",

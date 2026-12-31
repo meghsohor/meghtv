@@ -156,18 +156,6 @@
     ]
   },
   {
-    "id": "HisGraceTV.ke@SD",
-    "name": "His Grace TV (480p) [Not 24/7]",
-    "country": "KE",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://goliveafrica.media:9998/live/6593c35f9c090/index.m3u8"
-    ]
-  },
-  {
     "id": "HLCTV.ke@SD",
     "name": "HLC TV (480p) [Not 24/7]",
     "country": "KE",
@@ -325,18 +313,6 @@
     ]
   },
   {
-    "id": "MwangazaTV.ke@SD",
-    "name": "Mwangaza TV (720p) [Not 24/7]",
-    "country": "KE",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://goliveafrica.media:9998/live/6516be24a6bac/index.m3u8"
-    ]
-  },
-  {
     "id": "NdurumeniTV.ke@SD",
     "name": "Ndurumeni TV (480p) [Not 24/7]",
     "country": "KE",
@@ -392,18 +368,6 @@
     "visible": true,
     "urls": [
       "https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8"
-    ]
-  },
-  {
-    "id": "SayareTV.ke@SD",
-    "name": "Sayare TV (720p) [Not 24/7]",
-    "country": "KE",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://goliveafrica.media:9998/live/636dedfa327d7/index.m3u8"
     ]
   },
   {

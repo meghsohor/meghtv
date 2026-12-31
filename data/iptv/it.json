@@ -2528,16 +2528,6 @@
     ]
   },
   {
-    "id": "TeleVenezia.it@SD",
-    "name": "TeleVenezia (576p)",
-    "country": "IT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://59d8c0cee6f3d.streamlock.net/televenezia/televenezia/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TGCom24.it@SD",
     "name": "TGCom24 (720p)",
     "country": "IT",

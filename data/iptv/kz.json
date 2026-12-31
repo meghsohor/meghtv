@@ -27,16 +27,6 @@
     ]
   },
   {
-    "id": "AlauTV.kz@SD",
-    "name": "Alau TV (576p)",
-    "country": "KZ",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://otv.wotom.net/alau/stream.m3u8"
-    ]
-  },
-  {
     "id": "Balapan.kz@HD",
     "name": "Balapan HD (1080p)",
     "country": "KZ",

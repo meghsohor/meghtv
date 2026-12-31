@@ -49,18 +49,6 @@
     ]
   },
   {
-    "id": "TDMInformation.mo@SD",
-    "name": "TDM Info. Macau (720p) [Not 24/7]",
-    "country": "MO",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TDMOuMun.mo@SD",
     "name": "TDM Ou Mun Macau Ch. 91 (720p)",
     "country": "MO",

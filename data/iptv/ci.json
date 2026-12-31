@@ -74,18 +74,6 @@
     ]
   },
   {
-    "id": "EcclesiaTV.ci@SD",
-    "name": "Ecclesia TV",
-    "country": "CI",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video1.getstreamhosting.com:1936/8294/8294/playlist.m3u8"
-    ]
-  },
-  {
     "id": "ExploitsTV.ci@SD",
     "name": "Exploits TV",
     "country": "CI",
@@ -228,6 +216,18 @@
     "visible": true,
     "urls": [
       "https://api.albayane.ci/streams/tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "BSTV.ci@SD",
+    "name": "BS TV (1080p) [Not 24/7]",
+    "country": "CI",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8"
     ]
   }
 ]

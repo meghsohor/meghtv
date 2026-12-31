@@ -28,43 +28,6 @@
     ]
   },
   {
-    "id": "ArirangTV.kr@SD",
-    "name": "Arirang TV (1080p)",
-    "country": "KR",
-    "categories": [
-      "news",
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8",
-      "https://cdn-01.bonus-tv.ru/arirang_edge/playlist.m3u8",
-      "https://liveh12.vtvprime.vn/hls/ARIRANG/03.m3u8"
-    ]
-  },
-  {
-    "id": "ArirangTV.kr@HD",
-    "name": "Arirang TV HD (1080p)",
-    "country": "KR",
-    "categories": [
-      "news",
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=111",
-      "https://dash3.antik.sk/live/test_arirang/playlist.m3u8",
-      "http://45.162.64.114/ARIRANG/index.m3u8"
-    ]
-  },
-  {
     "id": "BBSTV.kr@SD",
     "name": "BBS Buddhist Broadcasting (1080p)",
     "country": "KR",

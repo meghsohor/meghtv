@@ -848,18 +848,6 @@
     ]
   },
   {
-    "id": "FemeninaTV.do@HD",
-    "name": "Femenina TV",
-    "country": "DO",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://streamunoapp.com:3511/live/femeninatvlive.m3u8"
-    ]
-  },
-  {
     "id": "FRATATV.do@SD",
     "name": "FRATA TV (1080p) [Not 24/7]",
     "country": "DO",

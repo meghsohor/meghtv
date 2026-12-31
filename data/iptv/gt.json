@@ -612,18 +612,6 @@
     ]
   },
   {
-    "id": "CandelariaTV.gt@SD",
-    "name": "Candelaria TV (720p) [Not 24/7]",
-    "country": "GT",
-    "categories": [
-      "religious"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.streamhispanatv.net:3921/live/candetvlive.m3u8"
-    ]
-  },
-  {
     "id": "CarinosaTV.gt@SD",
     "name": "Cariñosa TV (720p) [Not 24/7]",
     "country": "GT",
@@ -705,16 +693,6 @@
     "visible": true,
     "urls": [
       "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8"
-    ]
-  },
-  {
-    "id": "Tunevision.gt@SD",
-    "name": "Tunevisión (1080p) [Not 24/7]",
-    "country": "GT",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://cdn.streamhispanatv.net:3852/live/tunevisionlive.m3u8"
     ]
   },
   {

@@ -40,15 +40,15 @@
   },
   {
     "id": "SmashTV.mt@SD",
-    "name": "Smash TV (720p)",
+    "name": "Smash TV (1080p) [Geo-blocked]",
     "country": "MT",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
-      "https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8",
       "http://stream.smashmalta.com:25461/smash/public/1",
+      "https://stream.smashmalta.com:25463/live/webplayer/livestream/47.m3u8",
       "http://80.79.6.221:25461/smash/public/1"
     ]
   },
@@ -62,6 +62,7 @@
     "visible": true,
     "urls": [
       "http://stream.smashmalta.com:25461/smash/public/19",
+      "https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8",
       "http://80.79.6.221:25461/smash/public/19",
       "https://stream.smashmalta.com:25463/live/webplayer/livestream/19.m3u8"
     ]
@@ -76,6 +77,7 @@
     "visible": true,
     "urls": [
       "http://stream.smashmalta.com:25461/smash/public/20",
+      "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8",
       "http://80.79.6.221:25461/smash/public/20"
     ]
   },
@@ -100,7 +102,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://stream.smashmalta.com:25461/smash/public/29"
+      "http://stream.smashmalta.com:25461/smash/public/29",
+      "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8"
     ]
   }
 ]

@@ -1829,18 +1829,6 @@
     ]
   },
   {
-    "id": "UchuTV.pe@SD",
-    "name": "Uchu TV (720p)",
-    "country": "PE",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitvSRT/playlist.m3u8"
-    ]
-  },
-  {
     "id": "UnicentroTV.pe@SD",
     "name": "Unicentro TV (720p)",
     "country": "PE",

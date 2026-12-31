@@ -155,18 +155,6 @@
     ]
   },
   {
-    "id": "JoeFM.be@SD",
-    "name": "Joe FM (720p) [Not 24/7]",
-    "country": "BE",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8"
-    ]
-  },
-  {
     "id": "Klara.be@SD",
     "name": "Klara (720p)",
     "country": "BE",
