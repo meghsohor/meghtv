@@ -890,5 +890,65 @@
     "urls": [
       "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8"
     ]
+  },
+  {
+    "id": "Nickelodeon.il@SD",
+    "name": "Nickelodeon",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8"
+    ]
+  },
+  {
+    "id": "NickJr.il@SD",
+    "name": "Nick Jr.",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8"
+    ]
+  },
+  {
+    "id": "TeenNick.il@SD",
+    "name": "TeenNick",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8"
+    ]
+  },
+  {
+    "id": "DisneyChannel.il@SD",
+    "name": "Disney Channel",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8"
+    ]
+  },
+  {
+    "id": "DisneyJunior.il@SD",
+    "name": "Disney Junior",
+    "country": "IL",
+    "categories": [
+      "kids"
+    ],
+    "visible": true,
+    "urls": [
+      "http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8"
+    ]
   }
 ]

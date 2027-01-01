@@ -996,20 +996,6 @@
     ]
   },
   {
-    "id": "CBeebies.pl@SD",
-    "name": "CBeebies (360p)",
-    "country": "PL",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://gist.githubusercontent.com/xykt-fix/e01ce187bbad74d0a0c5a86e0fc1b885/raw/eb00491161b819c2321733e929a27aeb2972b416/cbeeb-stream.m3u8",
-      "http://92.114.85.87:8017/play/a004/index.m3u8",
-      "http://57.128.231.171:8080/308/index.m3u8"
-    ]
-  },
-  {
     "id": "AmericanCrimeChannel.pl@Poland",
     "name": "American Crime Channel (720p)",
     "country": "PL",
@@ -1311,18 +1297,6 @@
     ]
   },
   {
-    "id": "Polsat2.pl@SD",
-    "name": "Polsat 2 (1080p)",
-    "country": "PL",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "http://57.128.210.196:8080/208/index.m3u8"
-    ]
-  },
-  {
     "id": "FILMBOXPlusAction.pl@HD",
     "name": "FILMBOX+ Action (720p)",
     "country": "PL",
@@ -1486,19 +1460,6 @@
     "visible": true,
     "urls": [
       "https://bingbang.kotmiuaczek.workers.dev/?id=1594464"
-    ]
-  },
-  {
-    "id": "Polsat1.pl@SD",
-    "name": "Polsat 1 [Not 24/7]",
-    "country": "PL",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://raw.githubusercontent.com/yaskar661-lgtm/poland-iptv/refs/heads/main/test/polsat1.m3u8",
-      "https://kotmruk.github.io/polish-potato/polsat1.m3u8"
     ]
   },
   {

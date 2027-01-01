@@ -229,18 +229,6 @@
     ]
   },
   {
-    "id": "BR8TV.br@SD",
-    "name": "BR8 TV",
-    "country": "BR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8"
-    ]
-  },
-  {
     "id": "CaboFrioTV.br@SD",
     "name": "Cabo Frio TV (720p)",
     "country": "BR",
@@ -299,18 +287,6 @@
     "visible": true,
     "urls": [
       "https://607d2a1a47b1f.streamlock.net/crur/smil:canaldocriador.smil/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "CanaldoInter.br@SD",
-    "name": "Canal do Inter (720p) [Not 24/7]",
-    "country": "BR",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video01.soultv.com.br/internacional/internacional/playlist.m3u8"
     ]
   },
   {
@@ -833,18 +809,6 @@
     "visible": true,
     "urls": [
       "http://45.235.0.78/Gloob/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "GloobWeb.br@SD",
-    "name": "Gloob Web [Not 24/7]",
-    "country": "BR",
-    "categories": [
-      "kids"
-    ],
-    "visible": true,
-    "urls": [
-      "https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8"
     ]
   },
   {
@@ -1749,18 +1713,6 @@
     ]
   },
   {
-    "id": "TVAFolha.br@SD",
-    "name": "TV A Folha (720p)",
-    "country": "BR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVAldeia.br@SD",
     "name": "TV Aldeia (720p)",
     "country": "BR",
@@ -1971,16 +1923,6 @@
     ]
   },
   {
-    "id": "TVCidadedePetropolis.br@SD",
-    "name": "TV Cidade de Petrópolis (1080p) [Not 24/7]",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVCidadeVerdeCuiaba.br@SD",
     "name": "TV Cidade Verde Cuiaba",
     "country": "BR",
@@ -2083,18 +2025,6 @@
     ]
   },
   {
-    "id": "TVDifusoraLeste.br@SD",
-    "name": "TV Difusora Leste (1080p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8"
-    ]
-  },
-  {
     "id": "TVDigitalBirigui.br@SD",
     "name": "TV Digital Biriguí (640p)",
     "country": "BR",
@@ -2146,28 +2076,6 @@
       "https://cdn-tiva-tvevangelizar-brasilstream-com-br.smartbit.co/hls/tvevangelizar/index.m3u8",
       "http://45.162.64.114/EVANGELIZAR/index.m3u8",
       "http://168.197.104.22/EVANGELIZAR/index.m3u8"
-    ]
-  },
-  {
-    "id": "TVFronteira.br@SD",
-    "name": "TV Fronteira (480i)",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8"
-    ]
-  },
-  {
-    "id": "TVFuturo.br@SD",
-    "name": "TV Futuro (1080p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8"
     ]
   },
   {
@@ -2223,18 +2131,6 @@
     ]
   },
   {
-    "id": "TVGraoPara.br@SD",
-    "name": "TV Grao Pará (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVGuara.br@SD",
     "name": "TV Guará (720p) [Not 24/7]",
     "country": "BR",
@@ -2269,16 +2165,6 @@
     ]
   },
   {
-    "id": "TVLiberdade.br@SD",
-    "name": "TV Liberdade (720p) [Not 24/7]",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVLifeAmerica.br@HD",
     "name": "TV Life America (720p)",
     "country": "BR",
@@ -2288,18 +2174,6 @@
     "visible": true,
     "urls": [
       "https://streaming.cloudecast.com/hls/tvlifeamerica/index.m3u8"
-    ]
-  },
-  {
-    "id": "TVLitoralRN.br@SD",
-    "name": "TV Litoral RN (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8"
     ]
   },
   {
@@ -2389,31 +2263,6 @@
       "https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8",
       "http://45.162.64.114/TV_PAI_ETERNO/index.m3u8",
       "http://168.197.104.22/TV_PAI_ETERNO/index.m3u8"
-    ]
-  },
-  {
-    "id": "TVPantanalMS.br@SD",
-    "name": "TV Pantanal MS (360p) [Not 24/7]",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVParaense.br@HD",
-    "name": "TV Paraense (720p)",
-    "country": "BR",
-    "categories": [
-      "general",
-      "family",
-      "entertainment",
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u"
     ]
   },
   {
@@ -2528,62 +2377,6 @@
     ]
   },
   {
-    "id": "TVSimCachoeiro.br@SD",
-    "name": "TV Sim Cachoeiro (720p)",
-    "country": "BR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVSimSaoMateus.br@SD",
-    "name": "TV Sim São Mateus (720p)",
-    "country": "BR",
-    "categories": [
-      "news"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVSolComunidade.br@SD",
-    "name": "TV Sol Comunidade (480p) [Not 24/7]",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVSulBahia.br@SD",
-    "name": "TV Sul Bahia (320p)",
-    "country": "BR",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVSuldeMinas.br@SD",
-    "name": "TV Sul de Minas (720p)",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8"
-    ]
-  },
-  {
     "id": "TVTerceiroAnjo.br@SD",
     "name": "TV Terceiro Anjo (360p)",
     "country": "BR",
@@ -2593,30 +2386,6 @@
     "visible": true,
     "urls": [
       "https://streamer1.streamhost.org/salive/GMI3anjoh/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVThathi.br@SD",
-    "name": "TV Thathi (720p) [Not 24/7]",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVUFG.br@SD",
-    "name": "TV UFG (720p) [Not 24/7]",
-    "country": "BR",
-    "categories": [
-      "education"
-    ],
-    "visible": true,
-    "urls": [
-      "http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8"
     ]
   },
   {
@@ -2690,18 +2459,6 @@
     "visible": true,
     "urls": [
       "https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "TVCRio.br@SD",
-    "name": "TVC-Rio",
-    "country": "BR",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8"
     ]
   },
   {
@@ -3087,18 +2844,6 @@
     "visible": true,
     "urls": [
       "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
-    ]
-  },
-  {
-    "id": "RetroCartoon.br@SD",
-    "name": "Retro Cartoon (720p)",
-    "country": "BR",
-    "categories": [
-      "classic"
-    ],
-    "visible": true,
-    "urls": [
-      "https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8"
     ]
   },
   {

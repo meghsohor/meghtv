@@ -1841,30 +1841,6 @@
     ]
   },
   {
-    "id": "CinemaxCentralEurope.hu@SD",
-    "name": "Cinemax Central Europe",
-    "country": "HU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://193.33.39.108:9023/play/a01b"
-    ]
-  },
-  {
-    "id": "Cinemax2CentralEurope.hu@SD",
-    "name": "Cinemax 2 Central Europe",
-    "country": "HU",
-    "categories": [
-      "movies"
-    ],
-    "visible": true,
-    "urls": [
-      "http://193.33.39.108:9009/play/a024"
-    ]
-  },
-  {
     "id": "ViasatNature.hu@SD",
     "name": "Viasat Nature",
     "country": "HU",

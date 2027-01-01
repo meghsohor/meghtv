@@ -448,13 +448,14 @@
   },
   {
     "id": "KurdistanTV.iq@SD",
-    "name": "Kurdistan TV (720p) [Not 24/7]",
+    "name": "Kurdistan TV (1080p)",
     "country": "IQ",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
       "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8"
     ]
   },
@@ -729,6 +730,18 @@
     "urls": [
       "http://ur.imamhossaintv.com/live/ih4.m3u8",
       "https://live.imamhossaintv.com/live/ih4.m3u8"
+    ]
+  },
+  {
+    "id": "Zagros24.iq@SD",
+    "name": "Zagros 24 (1080p)",
+    "country": "IQ",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8"
     ]
   }
 ]

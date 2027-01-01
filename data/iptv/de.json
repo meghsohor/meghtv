@@ -4580,17 +4580,6 @@
     ]
   },
   {
-    "id": "RTLSuper.de@HD",
-    "name": "RTL Super HD (576p)",
-    "country": "DE",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "https://wer.hopslan.com/superX/index.m3u8",
-      "https://s6.hopslan.com/superX/index.m3u8"
-    ]
-  },
-  {
     "id": "RTLZwei.de@HD",
     "name": "RTL Zwei HD (576p)",
     "country": "DE",
@@ -4749,19 +4738,6 @@
       "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8",
       "https://wer.hopslan.com/2/index.m3u8",
       "https://s6.hopslan.com/rtltupz/index.m3u8"
-    ]
-  },
-  {
-    "id": "DMAX.de@HD",
-    "name": "DMAX HD (576p)",
-    "country": "DE",
-    "categories": [
-      "lifestyle"
-    ],
-    "visible": true,
-    "urls": [
-      "https://wer.hopslan.com/dmaxX/index.m3u8",
-      "https://s6.hopslan.com/dmaxX/index.m3u8"
     ]
   },
   {

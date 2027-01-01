@@ -89,9 +89,9 @@
       "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8",
       "https://fta.ektv.in/live/318/master.m3u8",
       "https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8",
-      "https://cdn-7.pishow.tv/live/429/master.m3u8",
       "https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8",
       "https://amg00222-amg00222c4-amgplt0002.playout.now3.amagi.tv/aljazeera-noscte/playlist.m3u8",
+      "https://cdn-7.pishow.tv/live/429/master.m3u8",
       "https://live-hls-web-aje-gcp.thehlive.com/AJE/04.m3u8",
       "http://103.151.60.162:2122/play/a0ff/index.m3u8?hls"
     ]
@@ -198,8 +198,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
       "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
+      "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
       "https://streamer1.qna.org.qa/148133273_live/148133273_63.sdp/playlist.m3u8",
       "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8",
       "http://edge01.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8"
@@ -244,8 +244,8 @@
     ],
     "visible": true,
     "urls": [
-      "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
-      "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8"
+      "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8",
+      "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8"
     ]
   },
   {

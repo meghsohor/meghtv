@@ -3767,5 +3767,65 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8"
     ]
+  },
+  {
+    "id": "RTVESaberyGanar.es@SD",
+    "name": "RTVE Saber y Ganar (1080p) [Geo-blocked]",
+    "country": "ES",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg02282-rtve-amg02282c4-samsung-es-5841.playouts.now.amagi.tv/playlist/amg02282-rtve-playsaberyganar-samsunges/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RTVESomosCine.es@SD",
+    "name": "RTVE Somos Cine (1080p) [Geo-blocked]",
+    "country": "ES",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg02282-rtve-amg02282c5-samsung-es-5842.playouts.now.amagi.tv/playlist/amg02282-rtve-playsomoscine-samsunges/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RTVELaModerna.es@SD",
+    "name": "RTVE La Moderna (1080p) [Geo-blocked]",
+    "country": "ES",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg02282-rtve-amg02282c2-samsung-es-5839.playouts.now.amagi.tv/playlist/amg02282-rtve-playdocs-samsunges/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RTVELaPromesa.es@SD",
+    "name": "RTVE La Promesa (1080p) [Geo-blocked]",
+    "country": "ES",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg02282-rtve-amg02282c6-samsung-es-5843.playouts.now.amagi.tv/playlist/amg02282-rtve-playepoca-samsunges/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RTVECocina.es@SD",
+    "name": "RTVE Cocina (1080p) [Geo-blocked]",
+    "country": "ES",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "https://amg02282-rtve-amg02282c3-samsung-es-5840.playouts.now.amagi.tv/playlist/amg02282-rtve-playcrimen-samsunges/playlist.m3u8"
+    ]
   }
 ]

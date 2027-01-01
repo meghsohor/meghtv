@@ -1093,18 +1093,6 @@
     ]
   },
   {
-    "id": "EntelGolPlus.bo@SD",
-    "name": "Entel Gol+ (1080p)",
-    "country": "BO",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://186.33.57.100:8000/play/a2il/index.m3u8"
-    ]
-  },
-  {
     "id": "Unitel.bo@Tarija",
     "name": "Unitel Tarija (1080p)",
     "country": "BO",

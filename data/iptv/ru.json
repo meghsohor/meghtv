@@ -1588,19 +1588,6 @@
     ]
   },
   {
-    "id": "OkkoFutbol.ru@SD",
-    "name": "Okko Futbol (576p)",
-    "country": "RU",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://178.124.179.122:8080/Setanta1/index.m3u8",
-      "http://stream.mcquack.net/491/index.m3u8"
-    ]
-  },
-  {
     "id": "Patriot.ru@SD",
     "name": "Patriot (720p)",
     "country": "RU",
@@ -3066,18 +3053,6 @@
     ]
   },
   {
-    "id": "TV3.ru@Belarus",
-    "name": "TV-3 (576p)",
-    "country": "RU",
-    "categories": [
-      "entertainment"
-    ],
-    "visible": true,
-    "urls": [
-      "http://178.124.179.122:8080/TB-3/index.m3u8"
-    ]
-  },
-  {
     "id": "U.ru@SD",
     "name": "U (720p)",
     "country": "RU",
@@ -3121,22 +3096,6 @@
     ]
   },
   {
-    "id": "vijuHistory.ru@SD",
-    "name": "viju History (576p)",
-    "country": "RU",
-    "categories": [
-      "documentary"
-    ],
-    "visible": true,
-    "urls": [
-      "http://178.124.179.122:8080/HistoryHD/index.m3u8",
-      "https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv",
-      "http://stream.mcquack.net/101/index.m3u8",
-      "http://46.53.200.153:7777/play/a01j/index.m3u8",
-      "http://116.90.120.149:8000/play/a0as/index.m3u8"
-    ]
-  },
-  {
     "id": "vijuTV1000.ru@SD",
     "name": "viju TV1000 (576p)",
     "country": "RU",
@@ -3169,23 +3128,6 @@
       "https://stream8.cinerama.uz/1059/tracks-v1a1/mono.m3u8",
       "http://46.53.200.153:7777/play/a01g/index.m3u8",
       "http://str2.iptvhd.ru:8080/TV1000russkoekino/index.m3u8"
-    ]
-  },
-  {
-    "id": "vijuPlusSport.ru@SD",
-    "name": "viju+ Sport (576p)",
-    "country": "RU",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://31.148.5.241/Viasat_Sport/index.m3u8",
-      "https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv",
-      "https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8",
-      "http://stream.mcquack.net/333/index.m3u8",
-      "http://46.53.200.153:7777/play/Viasat_Sport/index.m3u8",
-      "http://116.90.120.149:8000/play/a0au/index.m3u8"
     ]
   },
   {
@@ -4765,16 +4707,6 @@
     "urls": [
       "http://91.224.16.9:7779/Oplot_2/index.m3u8",
       "http://iptv.mega.net.ru:8888/Oplot_2/index.m3u8"
-    ]
-  },
-  {
-    "id": "Rus.ru@SD",
-    "name": "Rus (576p)",
-    "country": "RU",
-    "categories": [],
-    "visible": true,
-    "urls": [
-      "http://31.148.5.241/kanal_21/index.m3u8"
     ]
   },
   {
@@ -6764,6 +6696,18 @@
     "visible": true,
     "urls": [
       "http://200.234.100.204:8791/channel.m3u"
+    ]
+  },
+  {
+    "id": "SetantaSports1.ru@SD",
+    "name": "Setanta Sports 1",
+    "country": "RU",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://45.195.139.56:8000/playlist.m3u8"
     ]
   }
 ]

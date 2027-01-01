@@ -196,18 +196,6 @@
     ]
   },
   {
-    "id": "Channel5.sg@SD",
-    "name": "Channel 5 (720p)",
-    "country": "SG",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://cdn.qd.je/163189/ch5"
-    ]
-  },
-  {
     "id": "AsianFoodNetwork.sg@Vietnam",
     "name": "Asian Food Network Vietnam (1080p)",
     "country": "SG",

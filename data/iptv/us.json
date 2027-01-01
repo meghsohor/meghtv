@@ -14479,18 +14479,6 @@
     ]
   },
   {
-    "id": "MiMusicaReggaeton.us@SD",
-    "name": "Mi Musica Reggaeton (1080p)",
-    "country": "US",
-    "categories": [
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "http://181.78.12.119:16123/play/ch53/index.m3u8"
-    ]
-  },
-  {
     "id": "MiMusicaRomantica.us@SD",
     "name": "Mi Musica Romantica (1080p)",
     "country": "US",
@@ -25259,19 +25247,6 @@
     ]
   },
   {
-    "id": "Freeform.us@East",
-    "name": "Freeform (480p)",
-    "country": "US",
-    "categories": [
-      "family"
-    ],
-    "visible": true,
-    "urls": [
-      "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8",
-      "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9"
-    ]
-  },
-  {
     "id": "WarnerChannel.us@Panregional",
     "name": "Warner Channel (1080p)",
     "country": "US",
@@ -25700,19 +25675,6 @@
     "visible": true,
     "urls": [
       "https://hls.botflix.tv/bnn/index.m3u8"
-    ]
-  },
-  {
-    "id": "PleasantProgramming.us@HD",
-    "name": "Pleasant Programming (1080p)",
-    "country": "US",
-    "categories": [
-      "relax",
-      "music"
-    ],
-    "visible": true,
-    "urls": [
-      "https://hls.botflix.tv/pleasant-programming/index.m3u8"
     ]
   },
   {
@@ -27061,6 +27023,60 @@
     "visible": true,
     "urls": [
       "https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "RAINPORT.us@HD",
+    "name": "RAINPORT (720p)",
+    "country": "US",
+    "categories": [
+      "relax"
+    ],
+    "visible": true,
+    "urls": [
+      "https://r7ai.xyz/rainport/live.m3u8"
+    ]
+  },
+  {
+    "id": "ParamountPluswithShowtime.us@East",
+    "name": "Paramount+ with Showtime (720p)",
+    "country": "US",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://4.30.180.36:8420/showtime/index.m3u8?token=test"
+    ]
+  },
+  {
+    "id": "ESPN7LatinAmerica.us@SD",
+    "name": "ESPN 7 Latin America (1080p)",
+    "country": "US",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://190.60.32.178:8178/play/a0hs/index.m3u8",
+      "http://190.60.37.115:8001/play/a0l7/index.m3u8",
+      "http://190.234.242.218:9000/play/a0go/index.m3u8",
+      "http://45.5.59.237:8000/play/a0a9/index.m3u8",
+      "http://190.60.48.151:8010/play/a079/index.m3u8"
+    ]
+  },
+  {
+    "id": "HBO.us@East",
+    "name": "HBO (720p)",
+    "country": "US",
+    "categories": [
+      "movies",
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://tvsen7.aynascope.net/hbo/index.m3u8"
     ]
   }
 ]

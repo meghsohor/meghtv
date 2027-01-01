@@ -587,18 +587,6 @@
     ]
   },
   {
-    "id": "SportyTV.cz@SD",
-    "name": "Sporty TV",
-    "country": "CZ",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "https://dash2.antik.sk/live/sporty_tv/index.m3u8"
-    ]
-  },
-  {
     "id": "TelevizePrerov.cz@SD",
     "name": "Televize Prerov (1080p) [Geo-blocked]",
     "country": "CZ",

@@ -365,15 +365,15 @@
   },
   {
     "id": "CinePlusClassic.fr@SD",
-    "name": "Cine+ Classic (1080p)",
+    "name": "Cine+ Classic",
     "country": "FR",
     "categories": [
       "movies"
     ],
     "visible": true,
     "urls": [
-      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-      "http://99.27.51.147/CineClassic/index.m3u8"
+      "http://99.27.51.147/CineClassic/index.m3u8",
+      "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027"
     ]
   },
   {
@@ -3384,6 +3384,20 @@
     "visible": true,
     "urls": [
       "https://tv.zikamansle.fr/flux-direct/live.m3u8"
+    ]
+  },
+  {
+    "id": "Zenith.fr@HD",
+    "name": "Zenith (1080p)",
+    "country": "FR",
+    "categories": [
+      "entertainment",
+      "general"
+    ],
+    "visible": true,
+    "urls": [
+      "https://live.azenagroup.com/zenith/index.ll.m3u8",
+      "https://live.azenagroup.com/zenith/index.m3u8"
     ]
   }
 ]

@@ -86,19 +86,6 @@
     ]
   },
   {
-    "id": "Belarus5.by@HD",
-    "name": "Belarus-5 HD (1080p)",
-    "country": "BY",
-    "categories": [
-      "sports"
-    ],
-    "visible": true,
-    "urls": [
-      "http://178.124.179.122:8080/BT5/index.m3u8",
-      "http://stream.mcquack.net/33/index.m3u8"
-    ]
-  },
-  {
     "id": "Belarus24.by@SD",
     "name": "Belarus-24 (576p)",
     "country": "BY",
