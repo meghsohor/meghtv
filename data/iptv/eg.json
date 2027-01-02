@@ -384,5 +384,29 @@
     "urls": [
       "http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8"
     ]
+  },
+  {
+    "id": "PNCFood.eg@SD",
+    "name": "PNC Food (576p)",
+    "country": "EG",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "http://185.9.2.18/chid_367/index.m3u8"
+    ]
+  },
+  {
+    "id": "NileCinema.eg@SD",
+    "name": "Nile Cinema (576p)",
+    "country": "EG",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://185.9.2.18/chid_706/index.m3u8"
+    ]
   }
 ]

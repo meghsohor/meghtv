@@ -1760,13 +1760,14 @@
   },
   {
     "id": "BBCAlba.uk@SD",
-    "name": "BBC Alba (1080p) (HEVC) [Geo-blocked]",
+    "name": "BBC Alba (1080p)",
     "country": "UK",
     "categories": [
       "general"
     ],
     "visible": true,
     "urls": [
+      "http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8",
       "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_alba/hevc_iptv_mse_v0.mpd",
       "https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd"
     ]
@@ -1806,6 +1807,7 @@
       "http://94.130.33.171:8089/97/index.m3u8",
       "http://94.130.33.171:8089/98/index.m3u8",
       "http://94.130.33.171:8089/99/index.m3u8",
+      "http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8",
       "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/iptv_hd_abr_v1.mpd",
       "https://vs-cmaf-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/pc_hd_abr_v2.mpd",
       "https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_london/mobile_wifi_main_hd_abr_v2.m3u8",
@@ -2581,16 +2583,16 @@
   },
   {
     "id": "TrueCrime.uk@SD",
-    "name": "True Crime (1080p)",
+    "name": "True Crime UK (720p)",
     "country": "UK",
     "categories": [
       "series"
     ],
     "visible": true,
     "urls": [
-      "http://94.130.33.171:8089/49/index.m3u8",
       "https://jmp2.uk/plu-6304fb268bd95300072d2198.m3u8",
-      "https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8"
+      "https://b6cca454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9UcnVlQ3JpbWVVS2Zyb21DQlNSZWFsaXR5X0hMUw/playlist.m3u8",
+      "http://94.130.33.171:8089/49/index.m3u8"
     ]
   },
   {
@@ -3667,6 +3669,7 @@
     ],
     "visible": true,
     "urls": [
+      "http://85.237.89.70:9590/uk-s/TLC/index.m3u8",
       "http://94.130.33.171:8089/37/index.m3u8"
     ]
   },
@@ -3741,15 +3744,15 @@
   },
   {
     "id": "More4.uk@SD",
-    "name": "More4 (1080p)",
+    "name": "More4 (576p) [Geo-blocked]",
     "country": "UK",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
-      "http://94.130.33.171:8089/28/index.m3u8",
-      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd"
+      "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd",
+      "http://94.130.33.171:8089/28/index.m3u8"
     ]
   },
   {
@@ -3772,8 +3775,8 @@
     "categories": [],
     "visible": true,
     "urls": [
-      "http://94.130.33.171:8089/30/index.m3u8",
-      "http://94.130.33.171:8089/46/index.m3u8"
+      "http://94.130.33.171:8089/46/index.m3u8",
+      "http://94.130.33.171:8089/30/index.m3u8"
     ]
   },
   {
@@ -3974,6 +3977,300 @@
     "visible": true,
     "urls": [
       "https://one.st23.lol/hls/bbc/index.m3u8"
+    ]
+  },
+  {
+    "id": "TNTSports1.uk@SD",
+    "name": "TNT Sports 1",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://57.128.184.116:80/stream/729/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsGolf.uk@SD",
+    "name": "Sky Sports Golf",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117:80/stream/839/index.m3u8"
+    ]
+  },
+  {
+    "id": "TNTSports2.uk@SD",
+    "name": "TNT Sports 2",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://57.128.184.116/stream/730/index.m3u8"
+    ]
+  },
+  {
+    "id": "TNTSports3.uk@SD",
+    "name": "TNT Sports 3",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://57.128.184.116/stream/731/index.m3u8"
+    ]
+  },
+  {
+    "id": "TNTSports4.uk@SD",
+    "name": "TNT Sports 4",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://57.128.184.116/stream/732/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsCricket.uk@SD",
+    "name": "Sky Sports Cricket",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/838/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsFootball.uk@SD",
+    "name": "Sky Sports Football",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/837/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsRacing.uk@UK",
+    "name": "Sky Sports Racing",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/845/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsNFL.uk@SD",
+    "name": "Sky Sports NFL",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/843/index.m3u8"
+    ]
+  },
+  {
+    "id": "FoodNetwork.uk@SD",
+    "name": "Food Network (576p)",
+    "country": "UK",
+    "categories": [
+      "cooking"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyHistory.uk@SD",
+    "name": "Sky History (720p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "QuestRed.uk@SD",
+    "name": "Quest Red (576p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "UAlibi.uk@SD",
+    "name": "U&Alibi (1080p)",
+    "country": "UK",
+    "categories": [
+      "series"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "UGold.uk@SD",
+    "name": "U&Gold (576p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Gold/index.m3u8"
+    ]
+  },
+  {
+    "id": "ITVQuiz.uk@SD",
+    "name": "ITV Quiz (720p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8"
+    ]
+  },
+  {
+    "id": "S4C.uk@HD",
+    "name": "S4C HD (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/S4C/index.m3u8"
+    ]
+  },
+  {
+    "id": "Film4.uk@HD",
+    "name": "Film4 HD (720p)",
+    "country": "UK",
+    "categories": [
+      "movies"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "More4.uk@HD",
+    "name": "More4 HD (576p)",
+    "country": "UK",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySciFi.uk@SD",
+    "name": "Sky Sci-Fi (1080p)",
+    "country": "UK",
+    "categories": [],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/SYFY/index.m3u8"
+    ]
+  },
+  {
+    "id": "BBCNews.uk@UK",
+    "name": "BBC News (576p)",
+    "country": "UK",
+    "categories": [
+      "news"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8"
+    ]
+  },
+  {
+    "id": "NationalGeographicWild.uk@HD",
+    "name": "National Geographic Wild HD (720p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkyNature.uk@SD",
+    "name": "Sky Nature (1080p)",
+    "country": "UK",
+    "categories": [
+      "documentary"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsPlus.uk@HD",
+    "name": "Sky Sports+",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/1531/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsF1.uk@SD",
+    "name": "Sky Sports F1",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/840/index.m3u8"
+    ]
+  },
+  {
+    "id": "SkySportsNews.uk@SD",
+    "name": "Sky Sports News",
+    "country": "UK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://15.204.22.117/stream/1530/index.m3u8"
     ]
   }
 ]

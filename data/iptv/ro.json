@@ -1221,13 +1221,14 @@
   },
   {
     "id": "Insulanonstop.ro@SD",
-    "name": "Insula non stop (576i)",
+    "name": "Insula non stop (720p)",
     "country": "RO",
     "categories": [
       "entertainment"
     ],
     "visible": true,
     "urls": [
+      "https://live77cdn2.antenaplay.ro/live2_srt8/live2_srt8.m3u8",
       "https://live77cdn2.antenaplay.ro/live2_sdi05/live2_sdi05.m3u8",
       "https://live4dai.antenaplay.ro/live2_sdi05/live2_sdi05_600k.m3u8"
     ]

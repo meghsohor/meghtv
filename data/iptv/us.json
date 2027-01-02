@@ -8585,6 +8585,7 @@
     "urls": [
       "http://212.5.144.156/disneyjr/index.m3u8",
       "http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8",
+      "https://sxcce.dpdns.org/live/31956.m3u8",
       "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9",
       "http://tvsen5.aynascope.net/disney/index.m3u8",
@@ -23088,6 +23089,7 @@
       "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8",
       "https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1",
       "http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8",
+      "http://85.237.89.70:9590/uk-s/CNN/mono.m3u8",
       "http://116.90.120.149:8000/play/a01b/index.m3u8",
       "http://88.212.15.17/live/test_cnn_1200_atk/playlist.m3u8"
     ]
@@ -23407,7 +23409,7 @@
   },
   {
     "id": "CartoonNetwork.us@East",
-    "name": "Cartoon Network East (720p) [Not 24/7;Geo-blocked]",
+    "name": "Cartoon Network",
     "country": "US",
     "categories": [
       "animation",
@@ -23415,12 +23417,12 @@
     ],
     "visible": true,
     "urls": [
+      "http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
       "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
       "https://tvnow.hostless.app/cartoon-network.m3u8",
-      "http://212.5.144.156:8080/cartoon/index.m3u8",
-      "http://tvsen7.aynascope.net/cartoonnetwork/index.m3u8"
+      "http://212.5.144.156:8080/cartoon/index.m3u8"
     ]
   },
   {
@@ -24126,6 +24128,7 @@
     "visible": true,
     "urls": [
       "http://212.5.144.156:8080/disney/index.m3u8",
+      "https://sxcce.dpdns.org/live/31962.m3u8",
       "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
       "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
       "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
@@ -24340,7 +24343,8 @@
     ],
     "visible": true,
     "urls": [
-      "http://23.237.104.106:8080/USA_VH1/index.m3u8"
+      "http://23.237.104.106:8080/USA_VH1/index.m3u8",
+      "http://85.237.89.70:9590/uk-s/VH1/index.m3u8"
     ]
   },
   {
@@ -24427,7 +24431,7 @@
   },
   {
     "id": "ABC.us@East",
-    "name": "ABC (720p)",
+    "name": "ABC (720p) [Not 24/7]",
     "country": "US",
     "categories": [
       "general"
@@ -25749,6 +25753,7 @@
     "visible": true,
     "urls": [
       "http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8",
+      "https://sxcce.dpdns.org/live/31957.m3u8",
       "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
       "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
       "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9",
@@ -27077,6 +27082,54 @@
     "visible": true,
     "urls": [
       "http://tvsen7.aynascope.net/hbo/index.m3u8"
+    ]
+  },
+  {
+    "id": "Inspiranime.us@HD",
+    "name": "Inspiranime (720p)",
+    "country": "US",
+    "categories": [
+      "animation"
+    ],
+    "visible": true,
+    "urls": [
+      "https://stream.inspiranime.com/anime/sakura.m3u8"
+    ]
+  },
+  {
+    "id": "MTVClassic.us@East",
+    "name": "MTV Classic (480p)",
+    "country": "US",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8"
+    ]
+  },
+  {
+    "id": "MTVLive.us@HD",
+    "name": "MTV Live HD (720p)",
+    "country": "US",
+    "categories": [
+      "music"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8"
+    ]
+  },
+  {
+    "id": "Pop.us@East",
+    "name": "Pop",
+    "country": "US",
+    "categories": [
+      "entertainment"
+    ],
+    "visible": true,
+    "urls": [
+      "http://85.237.89.70:9590/uk-s/POP/index.m3u8"
     ]
   }
 ]

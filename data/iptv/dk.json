@@ -129,5 +129,17 @@
     "urls": [
       "https://cdn.jwplayer.com/live/broadcast/igp9r9oc.mpd"
     ]
+  },
+  {
+    "id": "TV2Sport.dk@SD",
+    "name": "TV 2 Sport",
+    "country": "DK",
+    "categories": [
+      "sports"
+    ],
+    "visible": true,
+    "urls": [
+      "http://57.128.184.116/stream/2586/index.m3u8"
+    ]
   }
 ]

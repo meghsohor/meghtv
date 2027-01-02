@@ -524,20 +524,6 @@
     ]
   },
   {
-    "id": "ChannelOne.ru@HD",
-    "name": "Channel One HD (720p)",
-    "country": "RU",
-    "categories": [
-      "general"
-    ],
-    "visible": true,
-    "urls": [
-      "https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd",
-      "http://94.250.255.172/ptv/vitrina/ch.php?id=aHR0cHM6Ly9tZWRpYS5tZWRpYXZpdHJpbmEucnUvYmFsYW5jZXIvdjMvMXR2LzF0dmNoL3N0cmVhbXMuanNvbg",
-      "https://stream8.cinerama.uz/1214/tracks-v1a1/mono.m3u8"
-    ]
-  },
-  {
     "id": "Cinema.ru@SD",
     "name": "Cinema",
     "country": "RU",
@@ -2541,6 +2527,7 @@
       "https://streaming.thestream.cyou/live/7009.m3u8",
       "https://uiptv.do.am/1ufc/602079679/playlist.m3u8",
       "http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8",
+      "http://85.237.89.70:9590/uk-s/MTV-Club/index.m3u8",
       "https://hls-shansontv.cdnvideo.ru/shansontv/smil:shansontv.smil/playlist.m3u8",
       "https://fs.uplink.kz/shanson/mono.m3u8?token=onlinetv",
       "http://46.53.200.153:7777/play/Shanson_TV/index.m3u8",
